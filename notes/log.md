@@ -15,3 +15,4 @@
 - Checked backups (notes/backup-plans.md): PIT is public under Apache 2.0, in 4B and 1B sizes. A missing reply from the DatedGPT authors does not block week 1. Plan unchanged.
 - Compared small modern models (notes/modern-model.md). SmolLM2-1.7B recommended, not yet approved or downloaded. Found that the 120 yearly questions give a modern model no 'after' events.
 - SmolLM2-1.7B approved, downloaded (3.42 GB) and tested: answers Paris, peak 3.44 GB. First test failed because a download filter skipped .gitattributes; filter removed. DatedGPT 2024 rechecked, still passes.
+- Plan changed with approval: 20 later-events questions (2025, 2026) for the modern model only, same 10 series and wording as the yearly set. No questions written yet.

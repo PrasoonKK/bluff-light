@@ -27,4 +27,4 @@ Sources: Hugging Face pages and file history. TriviaQA from the SmolLM2 paper (a
 - 3.42 GB on a 4 GB card is tight. Use small batches; if it fails, Colab.
 - Runner-up: OLMo-2-0425-1B, which has an official release date and a stated data cutoff, but knows fewer facts.
 
-**Gap in the plan, needs a decision before Day 1.** The 120 yearly questions stop at 2023, so every candidate here would have no "after" questions. Suggested: 20 extra questions (10 series, 2025 and 2026), used only for the modern model.
+**Gap in the plan, settled 25 Dec 2026.** The 120 yearly questions stop at 2023, so the modern model had no "after" questions. Approved: 20 later events (the same 10 series, 2025 and 2026), worded exactly like the yearly ones, for the modern model only.

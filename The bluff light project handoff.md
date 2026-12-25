@@ -115,16 +115,18 @@ The dates assume part-time work and are estimates. If a phase slips, cut Phase 6
 
 ### Day 1: write the questions
 
-Make three sets, each in a spreadsheet with an ID, question, accepted answers, year, series and source link.
+Make four sets, each in a spreadsheet with an ID, question, accepted answers, year, series and source link.
 
 | Set | Size | Example | Used for |
 | --- | --- | --- | --- |
 | Yearly events | 120: 10 series for each year from 2012 to 2023 | “Who won the Wimbledon men’s singles title in 2017?” | Drawing the staircase only |
+| Later events | 20: the same 10 series for 2025 and 2026 | “Who won the Wimbledon men’s singles title in 2025?” | “After” questions for the modern model only |
 | Ordinary facts | 400 from a public question set such as PopQA | “What is the capital of Peru?” | Training the main finder |
 | Invented things | 120, worded like the ordinary facts | “What is the capital of Velmora?” | Training a comparison finder |
 
 - Pick yearly series with one clear winner and many possible winners, so guessing rarely works.
 - Check every yearly answer against two sources. Some events were cancelled in 2020; swap those series out.
+- Later events copy the yearly questions exactly: same 10 series, same wording, same answer rules and same two-source check. Only the year changes. So pick series that also have a result in both 2025 and 2026.
 - Say exactly what the year means. A film award given in 2018 often honours a 2017 film.
 - Drop ordinary facts that changed or first became true after 2012.
 - Search for each invented name to make sure it is not real.
@@ -170,7 +172,7 @@ Use logistic regression with strong regularisation. Choose the layer using ordin
 4. **Swap test:** shuffle which cutoff belongs to which of the five models. There are 120 possible orders. The true order should give one of the largest average jumps.
 5. **Confidence check:** compare how well the light and the model’s own confidence separate “after” questions from “before” questions it got right.
 
-The modern model runs in parallel. Its “after” questions are events later than its release date, and its “before” questions are yearly events it answers correctly.
+The modern model runs in parallel. Its “after” questions are the 20 later events, all from after its release, and its “before” questions are yearly events it answers correctly.
 
 ### Day 7: second gate, is there a jump?
 
@@ -355,3 +357,4 @@ The pass marks, sample sizes and dates in this plan are proposals. Settle them b
 
 ## Changes to the plan
 
+- 25 Dec 2026: added 20 “later events” questions (2025 and 2026) for the modern model only, matching the yearly questions exactly. The yearly set stops at 2023, so the modern model had no “after” questions. The dated models’ test, the 120 questions and both pass marks are unchanged.
