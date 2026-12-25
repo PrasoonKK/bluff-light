@@ -10,6 +10,5 @@ questions, runs, states (not uploaded), analysis, notes
     . .\env.ps1
 
 ## Remove the project completely
-1. Delete this folder. Tools, models and caches are all inside it.
 2. Delete the GitHub repository (repository Settings, at the bottom).
 3. Outside the folder, only notes exist:
