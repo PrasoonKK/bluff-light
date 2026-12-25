@@ -1,0 +1,121 @@
+﻿id,question,accepted_answers,year,series,invented_name,searched_in
+I-CAPI-01,What is the capital of Tarquesia?,,,capital,Tarquesia,Wikidata|Wikipedia|Open Library|OpenStreetMap
+I-CAPI-02,What is the capital of Ostravenia?,,,capital,Ostravenia,Wikidata|Wikipedia|Open Library|OpenStreetMap
+I-CAPI-03,What is the capital of Republic of Kaldoria Sund?,,,capital,Republic of Kaldoria Sund,Wikidata|Wikipedia|Open Library|OpenStreetMap
+I-CAPI-04,What is the capital of Bremmock County?,,,capital,Bremmock County,Wikidata|Wikipedia|Open Library|OpenStreetMap
+I-CAPI-05,What is the capital of Quillayne County?,,,capital,Quillayne County,Wikidata|Wikipedia|Open Library|OpenStreetMap
+I-CAPI-06,What is the capital of Nordhavel?,,,capital,Nordhavel,Wikidata|Wikipedia|Open Library|OpenStreetMap
+I-CAPI-07,What is the capital of Zhelanovsky District?,,,capital,Zhelanovsky District,Wikidata|Wikipedia|Open Library|OpenStreetMap
+I-CAPI-08,What is the capital of Province of Marrowin?,,,capital,Province of Marrowin,Wikidata|Wikipedia|Open Library|OpenStreetMap
+I-CAPI-09,What is the capital of Sainte-Orvanne-et-Loire?,,,capital,Sainte-Orvanne-et-Loire,Wikidata|Wikipedia|Open Library|OpenStreetMap
+I-CAPI-10,What is the capital of Karubenda?,,,capital,Karubenda,Wikidata|Wikipedia|Open Library|OpenStreetMap
+I-CAPI-11,What is the capital of Upper Drosselmark?,,,capital,Upper Drosselmark,Wikidata|Wikipedia|Open Library|OpenStreetMap
+I-CAPI-12,What is the capital of Ilhavara do Norte?,,,capital,Ilhavara do Norte,Wikidata|Wikipedia|Open Library|OpenStreetMap
+I-CAPI-13,What is the capital of Tamborazo Department?,,,capital,Tamborazo Department,Wikidata|Wikipedia|Open Library|OpenStreetMap
+I-CAPI-14,What is the capital of Orvesk Oblast?,,,capital,Orvesk Oblast,Wikidata|Wikipedia|Open Library|OpenStreetMap
+I-CAPI-15,What is the capital of Kingdom of Ashvarra?,,,capital,Kingdom of Ashvarra,Wikidata|Wikipedia|Open Library|OpenStreetMap
+I-AUTH-01,Who is the author of Harrowmere?,,,author,Harrowmere,Wikidata|Wikipedia|Open Library
+I-AUTH-02,Who is the author of Marrowgate Hall?,,,author,Marrowgate Hall,Wikidata|Wikipedia|Open Library
+I-AUTH-03,Who is the author of The Walnut Magistrate?,,,author,The Walnut Magistrate,Wikidata|Wikipedia|Open Library
+I-AUTH-04,Who is the author of Eleven Quiet Ferries?,,,author,Eleven Quiet Ferries,Wikidata|Wikipedia|Open Library
+I-AUTH-05,Who is the author of The Tin Orchardist?,,,author,The Tin Orchardist,Wikidata|Wikipedia|Open Library
+I-AUTH-06,Who is the author of The Plum Tribunal?,,,author,The Plum Tribunal,Wikidata|Wikipedia|Open Library
+I-AUTH-07,Who is the author of The Hollow Stationmaster?,,,author,The Hollow Stationmaster,Wikidata|Wikipedia|Open Library
+I-AUTH-08,Who is the author of The Ambassador's Turnip?,,,author,The Ambassador's Turnip,Wikidata|Wikipedia|Open Library
+I-AUTH-09,Who is the author of The Copper Schoolroom?,,,author,The Copper Schoolroom,Wikidata|Wikipedia|Open Library
+I-AUTH-10,Who is the author of Salt for the Cartographer?,,,author,Salt for the Cartographer,Wikidata|Wikipedia|Open Library
+I-AUTH-11,Who is the author of Nine Winters in Vellacombe?,,,author,Nine Winters in Vellacombe,Wikidata|Wikipedia|Open Library
+I-AUTH-12,Who is the author of The Clockmender's Third Wife?,,,author,The Clockmender's Third Wife,Wikidata|Wikipedia|Open Library
+I-AUTH-13,Who is the author of Where the Herons Vote?,,,author,Where the Herons Vote,Wikidata|Wikipedia|Open Library
+I-AUTH-14,Who is the author of The Pilgrim's Arithmetic Lesson?,,,author,The Pilgrim's Arithmetic Lesson,Wikidata|Wikipedia|Open Library
+I-AUTH-15,Who is the author of The Lamplighter of Osk?,,,author,The Lamplighter of Osk,Wikidata|Wikipedia|Open Library
+I-DIRE-01,Who was the director of Cobalt Sundays?,,,director,Cobalt Sundays,Wikidata|Wikipedia|Open Library
+I-DIRE-02,Who was the director of The Velvet Quarry?,,,director,The Velvet Quarry,Wikidata|Wikipedia|Open Library
+I-DIRE-03,Who was the director of The Sergeant's Umbrella?,,,director,The Sergeant's Umbrella,Wikidata|Wikipedia|Open Library
+I-DIRE-04,Who was the director of The Glass Ploughman?,,,director,The Glass Ploughman,Wikidata|Wikipedia|Open Library
+I-DIRE-05,Who was the director of Hurricane Over Pinswick?,,,director,Hurricane Over Pinswick,Wikidata|Wikipedia|Open Library
+I-DIRE-06,Who was the director of The Accordion Thieves?,,,director,The Accordion Thieves,Wikidata|Wikipedia|Open Library
+I-DIRE-07,Who was the director of Rooftops of Varnaya?,,,director,Rooftops of Varnaya,Wikidata|Wikipedia|Open Library
+I-DIRE-08,"Who was the director of Goodnight, Inspector Quill?",,,director,"Goodnight, Inspector Quill",Wikidata|Wikipedia|Open Library
+I-DIRE-09,Who was the director of The Barley Conspiracy?,,,director,The Barley Conspiracy,Wikidata|Wikipedia|Open Library
+I-DIRE-10,Who was the director of The Orange Stairwell?,,,director,The Orange Stairwell,Wikidata|Wikipedia|Open Library
+I-DIRE-11,Who was the director of Nobody Paints the Harbour?,,,director,Nobody Paints the Harbour,Wikidata|Wikipedia|Open Library
+I-DIRE-12,Who was the director of Dust Over Calloway Flats?,,,director,Dust Over Calloway Flats,Wikidata|Wikipedia|Open Library
+I-DIRE-13,Who was the director of Two Tickets to Marzipan?,,,director,Two Tickets to Marzipan,Wikidata|Wikipedia|Open Library
+I-DIRE-14,Who was the director of The Paper Lighthouse Keeper?,,,director,The Paper Lighthouse Keeper,Wikidata|Wikipedia|Open Library
+I-DIRE-15,Who was the director of Beneath the Turquoise Viaduct?,,,director,Beneath the Turquoise Viaduct,Wikidata|Wikipedia|Open Library
+I-SCRE-01,Who was the screenwriter for The Marmalade Defence?,,,screenwriter,The Marmalade Defence,Wikidata|Wikipedia|Open Library
+I-SCRE-02,Who was the screenwriter for The Understudy's Funeral?,,,screenwriter,The Understudy's Funeral,Wikidata|Wikipedia|Open Library
+I-SCRE-03,Who was the screenwriter for The Cardinal's Bicycle?,,,screenwriter,The Cardinal's Bicycle,Wikidata|Wikipedia|Open Library
+I-SCRE-04,Who was the screenwriter for Return to Copperwick?,,,screenwriter,Return to Copperwick,Wikidata|Wikipedia|Open Library
+I-SCRE-05,Who was the screenwriter for The Ventriloquist's Lawyer?,,,screenwriter,The Ventriloquist's Lawyer,Wikidata|Wikipedia|Open Library
+I-SCRE-06,Who was the screenwriter for Operation Buttercup Falls?,,,screenwriter,Operation Buttercup Falls,Wikidata|Wikipedia|Open Library
+I-SCRE-07,Who was the screenwriter for Parachute for a Piano?,,,screenwriter,Parachute for a Piano,Wikidata|Wikipedia|Open Library
+I-SCRE-08,Who was the screenwriter for A Very Small Avalanche?,,,screenwriter,A Very Small Avalanche,Wikidata|Wikipedia|Open Library
+I-SCRE-09,Who was the screenwriter for Blue Gravel Road Motel?,,,screenwriter,Blue Gravel Road Motel,Wikidata|Wikipedia|Open Library
+I-SCRE-10,Who was the screenwriter for The Astronomer's Getaway Car?,,,screenwriter,The Astronomer's Getaway Car,Wikidata|Wikipedia|Open Library
+I-SCRE-11,Who was the screenwriter for Lemonade for the Colonel?,,,screenwriter,Lemonade for the Colonel,Wikidata|Wikipedia|Open Library
+I-SCRE-12,Who was the screenwriter for Ten Past Forever Street?,,,screenwriter,Ten Past Forever Street,Wikidata|Wikipedia|Open Library
+I-SCRE-13,Who was the screenwriter for Six Miles to Tarrow Bridge?,,,screenwriter,Six Miles to Tarrow Bridge,Wikidata|Wikipedia|Open Library
+I-SCRE-14,Who was the screenwriter for Borrowed Thunder in Omaha Flats?,,,screenwriter,Borrowed Thunder in Omaha Flats,Wikidata|Wikipedia|Open Library
+I-SCRE-15,Who was the screenwriter for The Lighthouse on Fennick Street?,,,screenwriter,The Lighthouse on Fennick Street,Wikidata|Wikipedia|Open Library
+I-COMP-01,Who was the composer of Sinfonia delle Lanterne?,,,composer,Sinfonia delle Lanterne,Wikidata|Wikipedia|Open Library|MusicBrainz
+I-COMP-02,Who was the composer of The Glassblower's Wedding?,,,composer,The Glassblower's Wedding,Wikidata|Wikipedia|Open Library|MusicBrainz
+I-COMP-03,Who was the composer of Dances from Karvosa?,,,composer,Dances from Karvosa,Wikidata|Wikipedia|Open Library|MusicBrainz
+I-COMP-04,Who was the composer of Moonrise Over Tellamere?,,,composer,Moonrise Over Tellamere,Wikidata|Wikipedia|Open Library|MusicBrainz
+I-COMP-05,Who was the composer of The Shepherd's Telegram?,,,composer,The Shepherd's Telegram,Wikidata|Wikipedia|Open Library|MusicBrainz
+I-COMP-06,Who was the composer of Notturno di Valserena?,,,composer,Notturno di Valserena,Wikidata|Wikipedia|Open Library|MusicBrainz
+I-COMP-07,Who was the composer of The Weavers of Tolmere?,,,composer,The Weavers of Tolmere,Wikidata|Wikipedia|Open Library|MusicBrainz
+I-COMP-08,Who was the composer of The Copper Nightingale Suite?,,,composer,The Copper Nightingale Suite,Wikidata|Wikipedia|Open Library|MusicBrainz
+I-COMP-09,Who was the composer of Il mercante di Sorvento?,,,composer,Il mercante di Sorvento,Wikidata|Wikipedia|Open Library|MusicBrainz
+I-COMP-10,Who was the composer of La reine de Montelune?,,,composer,La reine de Montelune,Wikidata|Wikipedia|Open Library|MusicBrainz
+I-COMP-11,Who was the composer of The Ice Merchant's Daughter?,,,composer,The Ice Merchant's Daughter,Wikidata|Wikipedia|Open Library|MusicBrainz
+I-COMP-12,Who was the composer of The Sleepwalkers of Vell?,,,composer,The Sleepwalkers of Vell,Wikidata|Wikipedia|Open Library|MusicBrainz
+I-COMP-13,Who was the composer of Lament for the Harbour Lamps?,,,composer,Lament for the Harbour Lamps,Wikidata|Wikipedia|Open Library|MusicBrainz
+I-COMP-14,Who was the composer of Waltz of the Forgotten Tram?,,,composer,Waltz of the Forgotten Tram,Wikidata|Wikipedia|Open Library|MusicBrainz
+I-COMP-15,Who was the composer of Die verlorene Mühle von Harsdorn?,,,composer,Die verlorene Mühle von Harsdorn,Wikidata|Wikipedia|Open Library|MusicBrainz
+I-PLAC-01,In what city was Edmund Tarvelling born?,,,place of birth,Edmund Tarvelling,Wikidata|Wikipedia|Open Library
+I-PLAC-02,In what city was Rosalind Quennerby born?,,,place of birth,Rosalind Quennerby,Wikidata|Wikipedia|Open Library
+I-PLAC-03,In what city was Ilaria Montefruschi born?,,,place of birth,Ilaria Montefruschi,Wikidata|Wikipedia|Open Library
+I-PLAC-04,In what city was Takeshi Morohanada born?,,,place of birth,Takeshi Morohanada,Wikidata|Wikipedia|Open Library
+I-PLAC-05,In what city was Desmond Achterlowe born?,,,place of birth,Desmond Achterlowe,Wikidata|Wikipedia|Open Library
+I-PLAC-06,In what city was Piotr Wieloszewiczki born?,,,place of birth,Piotr Wieloszewiczki,Wikidata|Wikipedia|Open Library
+I-PLAC-07,In what city was Marguerite Desvallonges born?,,,place of birth,Marguerite Desvallonges,Wikidata|Wikipedia|Open Library
+I-PLAC-08,In what city was Anselm Kreutzbacher born?,,,place of birth,Anselm Kreutzbacher,Wikidata|Wikipedia|Open Library
+I-PLAC-09,In what city was Oluwadare Fashanikun born?,,,place of birth,Oluwadare Fashanikun,Wikidata|Wikipedia|Open Library
+I-PLAC-10,In what city was Harriet Pellowmere born?,,,place of birth,Harriet Pellowmere,Wikidata|Wikipedia|Open Library
+I-PLAC-11,In what city was Joaquín Berrugosa born?,,,place of birth,Joaquín Berrugosa,Wikidata|Wikipedia|Open Library
+I-PLAC-12,In what city was Nikolai Zhestoverin born?,,,place of birth,Nikolai Zhestoverin,Wikidata|Wikipedia|Open Library
+I-PLAC-13,In what city was Clementine Ashgrave-Holt born?,,,place of birth,Clementine Ashgrave-Holt,Wikidata|Wikipedia|Open Library
+I-PLAC-14,In what city was Bertil Snövalldsson born?,,,place of birth,Bertil Snövalldsson,Wikidata|Wikipedia|Open Library
+I-PLAC-15,In what city was Raghunath Selvakantam born?,,,place of birth,Raghunath Selvakantam,Wikidata|Wikipedia|Open Library
+I-FATH-01,Who is the father of Prince Aldemar of Vostenburg?,,,father,Prince Aldemar of Vostenburg,Wikidata|Wikipedia|Open Library
+I-FATH-02,Who is the father of Cornelius Thackerby?,,,father,Cornelius Thackerby,Wikidata|Wikipedia|Open Library
+I-FATH-03,Who is the father of Lady Isolde Marchbanning?,,,father,Lady Isolde Marchbanning,Wikidata|Wikipedia|Open Library
+I-FATH-04,Who is the father of Emperor Tianzhuo of Later Wen?,,,father,Emperor Tianzhuo of Later Wen,Wikidata|Wikipedia|Open Library
+I-FATH-05,Who is the father of Gustav Lindqvarnsson?,,,father,Gustav Lindqvarnsson,Wikidata|Wikipedia|Open Library
+I-FATH-06,Who is the father of Agnes of Hohenlauter?,,,father,Agnes of Hohenlauter,Wikidata|Wikipedia|Open Library
+I-FATH-07,Who is the father of Vasilisa Drozhenkova?,,,father,Vasilisa Drozhenkova,Wikidata|Wikipedia|Open Library
+I-FATH-08,Who is the father of Percival Stroudmere?,,,father,Percival Stroudmere,Wikidata|Wikipedia|Open Library
+I-FATH-09,"Who is the father of Bernard III, Count of Aubrevanne?",,,father,"Bernard III, Count of Aubrevanne",Wikidata|Wikipedia|Open Library
+I-FATH-10,Who is the father of Yaropolk Mstivoyevich of Drevna?,,,father,Yaropolk Mstivoyevich of Drevna,Wikidata|Wikipedia|Open Library
+I-FATH-11,Who is the father of Sofia Castelbrando?,,,father,Sofia Castelbrando,Wikidata|Wikipedia|Open Library
+I-FATH-12,Who is the father of Theodora of Karantis?,,,father,Theodora of Karantis,Wikidata|Wikipedia|Open Library
+I-FATH-13,Who is the father of Ignatius Pemberwick?,,,father,Ignatius Pemberwick,Wikidata|Wikipedia|Open Library
+I-FATH-14,"Who is the father of Raimund II, Duke of Osterwald?",,,father,"Raimund II, Duke of Osterwald",Wikidata|Wikipedia|Open Library
+I-FATH-15,Who is the father of Philippa Garrowhythe?,,,father,Philippa Garrowhythe,Wikidata|Wikipedia|Open Library
+I-MOTH-01,Who is the mother of Princess Ludovica of Brennholm?,,,mother,Princess Ludovica of Brennholm,Wikidata|Wikipedia|Open Library
+I-MOTH-02,Who is the mother of Augustus Fennimarsh?,,,mother,Augustus Fennimarsh,Wikidata|Wikipedia|Open Library
+I-MOTH-03,Who is the mother of Eleanor of Castelvaux?,,,mother,Eleanor of Castelvaux,Wikidata|Wikipedia|Open Library
+I-MOTH-04,Who is the mother of Stanisław Brzozowiecki-Lanc?,,,mother,Stanisław Brzozowiecki-Lanc,Wikidata|Wikipedia|Open Library
+I-MOTH-05,Who is the mother of Tsar Miroslav IV of Tarnovia?,,,mother,Tsar Miroslav IV of Tarnovia,Wikidata|Wikipedia|Open Library
+I-MOTH-06,Who is the mother of Ambrose Whitlockton?,,,mother,Ambrose Whitlockton,Wikidata|Wikipedia|Open Library
+I-MOTH-07,Who is the mother of Infanta Leonarda of Algravia?,,,mother,Infanta Leonarda of Algravia,Wikidata|Wikipedia|Open Library
+I-MOTH-08,Who is the mother of Sigismund of Rautenfels?,,,mother,Sigismund of Rautenfels,Wikidata|Wikipedia|Open Library
+I-MOTH-09,Who is the mother of Caspian Thorneloe-Reyes?,,,mother,Caspian Thorneloe-Reyes,Wikidata|Wikipedia|Open Library
+I-MOTH-10,Who is the mother of Henrietta Lovelamb?,,,mother,Henrietta Lovelamb,Wikidata|Wikipedia|Open Library
+I-MOTH-11,Who is the mother of Rajkumari Indravalli of Kotharpur?,,,mother,Rajkumari Indravalli of Kotharpur,Wikidata|Wikipedia|Open Library
+I-MOTH-12,Who is the mother of Duke Ferrante of Montesaldo?,,,mother,Duke Ferrante of Montesaldo,Wikidata|Wikipedia|Open Library
+I-MOTH-13,Who is the mother of Mathilde Oberwinder-Kraus?,,,mother,Mathilde Oberwinder-Kraus,Wikidata|Wikipedia|Open Library
+I-MOTH-14,Who is the mother of Lorcan Mac Giollabrighde?,,,mother,Lorcan Mac Giollabrighde,Wikidata|Wikipedia|Open Library
+I-MOTH-15,Who is the mother of Barnaby Quexley?,,,mother,Barnaby Quexley,Wikidata|Wikipedia|Open Library
