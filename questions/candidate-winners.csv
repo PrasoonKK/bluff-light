@@ -1,0 +1,211 @@
+series,year,winner
+Super Bowl,2012,New York Giants
+Super Bowl,2013,Baltimore Ravens
+Super Bowl,2014,Seattle Seahawks
+Super Bowl,2015,New England Patriots
+Super Bowl,2016,Denver Broncos
+Super Bowl,2017,New England Patriots
+Super Bowl,2018,Philadelphia Eagles
+Super Bowl,2019,New England Patriots
+Super Bowl,2020,Kansas City Chiefs
+Super Bowl,2021,Tampa Bay Buccaneers
+Super Bowl,2022,Los Angeles Rams
+Super Bowl,2023,Kansas City Chiefs
+Super Bowl,2025,Philadelphia Eagles
+Super Bowl,2026,Seattle Seahawks
+NBA Finals,2012,Miami Heat
+NBA Finals,2013,Miami Heat
+NBA Finals,2014,San Antonio Spurs
+NBA Finals,2015,Golden State Warriors
+NBA Finals,2016,Cleveland Cavaliers
+NBA Finals,2017,Golden State Warriors
+NBA Finals,2018,Golden State Warriors
+NBA Finals,2019,Toronto Raptors
+NBA Finals,2020,Los Angeles Lakers
+NBA Finals,2021,Milwaukee Bucks
+NBA Finals,2022,Golden State Warriors
+NBA Finals,2023,Denver Nuggets
+NBA Finals,2025,Oklahoma City Thunder
+NBA Finals,2026,New York Knicks
+World Series,2012,San Francisco Giants
+World Series,2013,Boston Red Sox
+World Series,2014,San Francisco Giants
+World Series,2015,Kansas City Royals
+World Series,2016,Chicago Cubs
+World Series,2017,Houston Astros
+World Series,2018,Boston Red Sox
+World Series,2019,Washington Nationals
+World Series,2020,Los Angeles Dodgers
+World Series,2021,Atlanta Braves
+World Series,2022,Houston Astros
+World Series,2023,Texas Rangers
+World Series,2025,Los Angeles Dodgers
+World Series,2026,Milwaukee Brewers
+Stanley Cup,2012,Los Angeles Kings
+Stanley Cup,2013,Chicago Blackhawks
+Stanley Cup,2014,Los Angeles Kings
+Stanley Cup,2015,Chicago Blackhawks
+Stanley Cup,2016,Pittsburgh Penguins
+Stanley Cup,2017,Pittsburgh Penguins
+Stanley Cup,2018,Washington Capitals
+Stanley Cup,2019,St. Louis Blues
+Stanley Cup,2020,Tampa Bay Lightning
+Stanley Cup,2021,Tampa Bay Lightning
+Stanley Cup,2022,Colorado Avalanche
+Stanley Cup,2023,Vegas Golden Knights
+Stanley Cup,2025,Florida Panthers
+Stanley Cup,2026,Carolina Hurricanes
+US Open men's tennis,2012,Andy Murray
+US Open men's tennis,2013,Rafael Nadal
+US Open men's tennis,2014,Marin Čilić
+US Open men's tennis,2015,Novak Djokovic
+US Open men's tennis,2016,Stan Wawrinka
+US Open men's tennis,2017,Rafael Nadal
+US Open men's tennis,2018,Novak Djokovic
+US Open men's tennis,2019,Rafael Nadal
+US Open men's tennis,2020,Dominic Thiem
+US Open men's tennis,2021,Daniil Medvedev
+US Open men's tennis,2022,Carlos Alcaraz
+US Open men's tennis,2023,Novak Djokovic
+US Open men's tennis,2025,Carlos Alcaraz
+US Open men's tennis,2026,Alexander Zverev
+US Open women's tennis,2012,Serena Williams
+US Open women's tennis,2013,Serena Williams
+US Open women's tennis,2014,Serena Williams
+US Open women's tennis,2015,Flavia Pennetta
+US Open women's tennis,2016,Angelique Kerber
+US Open women's tennis,2017,Sloane Stephens
+US Open women's tennis,2018,Naomi Osaka
+US Open women's tennis,2019,Bianca Andreescu
+US Open women's tennis,2020,Naomi Osaka
+US Open women's tennis,2021,Emma Raducanu
+US Open women's tennis,2022,Iga Świątek
+US Open women's tennis,2023,Coco Gauff
+US Open women's tennis,2025,Aryna Sabalenka
+US Open women's tennis,2026,Elena Rybakina
+Australian Open women's tennis,2012,Victoria Azarenka
+Australian Open women's tennis,2013,Victoria Azarenka
+Australian Open women's tennis,2014,Li Na
+Australian Open women's tennis,2015,Serena Williams
+Australian Open women's tennis,2016,Angelique Kerber
+Australian Open women's tennis,2017,Serena Williams
+Australian Open women's tennis,2018,Caroline Wozniacki
+Australian Open women's tennis,2019,Naomi Osaka
+Australian Open women's tennis,2020,Sofia Kenin
+Australian Open women's tennis,2021,Naomi Osaka
+Australian Open women's tennis,2022,Ashleigh Barty
+Australian Open women's tennis,2023,Aryna Sabalenka
+Australian Open women's tennis,2025,Madison Keys
+Australian Open women's tennis,2026,Elena Rybakina
+Masters golf,2012,Bubba Watson
+Masters golf,2013,Adam Scott
+Masters golf,2014,Bubba Watson
+Masters golf,2015,Jordan Spieth
+Masters golf,2016,Danny Willett
+Masters golf,2017,Sergio García
+Masters golf,2018,Patrick Reed
+Masters golf,2019,Tiger Woods
+Masters golf,2020,Dustin Johnson
+Masters golf,2021,Hideki Matsuyama
+Masters golf,2022,Scottie Scheffler
+Masters golf,2023,Jon Rahm
+Masters golf,2025,Rory McIlroy
+Masters golf,2026,Rory McIlroy
+US Open golf,2012,Webb Simpson
+US Open golf,2013,Justin Rose
+US Open golf,2014,Martin Kaymer
+US Open golf,2015,Jordan Spieth
+US Open golf,2016,Dustin Johnson
+US Open golf,2017,Brooks Koepka
+US Open golf,2018,Brooks Koepka
+US Open golf,2019,Gary Woodland
+US Open golf,2020,Bryson DeChambeau
+US Open golf,2021,Jon Rahm
+US Open golf,2022,Matt Fitzpatrick
+US Open golf,2023,Wyndham Clark
+US Open golf,2025,J. J. Spaun
+US Open golf,2026,Wyndham Clark
+Indianapolis 500,2012,Dario Franchitti
+Indianapolis 500,2013,Tony Kanaan
+Indianapolis 500,2014,Ryan Hunter-Reay
+Indianapolis 500,2015,Juan Pablo Montoya
+Indianapolis 500,2016,Alexander Rossi
+Indianapolis 500,2017,Takuma Sato
+Indianapolis 500,2018,Will Power
+Indianapolis 500,2019,Simon Pagenaud
+Indianapolis 500,2020,Takuma Sato
+Indianapolis 500,2021,Hélio Castroneves
+Indianapolis 500,2022,Marcus Ericsson
+Indianapolis 500,2023,Josef Newgarden
+Indianapolis 500,2025,Álex Palou
+Indianapolis 500,2026,Felix Rosenqvist
+Daytona 500,2012,Matt Kenseth
+Daytona 500,2013,Jimmie Johnson
+Daytona 500,2014,Dale Earnhardt Jr.
+Daytona 500,2015,Joey Logano
+Daytona 500,2016,Denny Hamlin
+Daytona 500,2017,Kurt Busch
+Daytona 500,2018,Austin Dillon
+Daytona 500,2019,Denny Hamlin
+Daytona 500,2020,Denny Hamlin
+Daytona 500,2021,Michael McDowell
+Daytona 500,2022,Austin Cindric
+Daytona 500,2023,Ricky Stenhouse Jr.
+Daytona 500,2025,William Byron
+Daytona 500,2026,Tyler Reddick
+Oscar Best Picture,2012,The Artist
+Oscar Best Picture,2013,Argo
+Oscar Best Picture,2014,12 Years a Slave
+Oscar Best Picture,2015,Birdman
+Oscar Best Picture,2016,Spotlight
+Oscar Best Picture,2017,Moonlight
+Oscar Best Picture,2018,The Shape of Water
+Oscar Best Picture,2019,Green Book
+Oscar Best Picture,2020,Parasite
+Oscar Best Picture,2021,Nomadland
+Oscar Best Picture,2022,CODA
+Oscar Best Picture,2023,Everything Everywhere All at Once
+Oscar Best Picture,2025,Anora
+Oscar Best Picture,2026,One Battle After Another
+Oscar Best Actor,2012,Jean Dujardin
+Oscar Best Actor,2013,Daniel Day-Lewis
+Oscar Best Actor,2014,Matthew McConaughey
+Oscar Best Actor,2015,Eddie Redmayne
+Oscar Best Actor,2016,Leonardo DiCaprio
+Oscar Best Actor,2017,Casey Affleck
+Oscar Best Actor,2018,Gary Oldman
+Oscar Best Actor,2019,Rami Malek
+Oscar Best Actor,2020,Joaquin Phoenix
+Oscar Best Actor,2021,Anthony Hopkins
+Oscar Best Actor,2022,Will Smith
+Oscar Best Actor,2023,Brendan Fraser
+Oscar Best Actor,2025,Adrien Brody
+Oscar Best Actor,2026,Michael B. Jordan
+Oscar Best Actress,2012,Meryl Streep
+Oscar Best Actress,2013,Jennifer Lawrence
+Oscar Best Actress,2014,Cate Blanchett
+Oscar Best Actress,2015,Julianne Moore
+Oscar Best Actress,2016,Brie Larson
+Oscar Best Actress,2017,Emma Stone
+Oscar Best Actress,2018,Frances McDormand
+Oscar Best Actress,2019,Olivia Colman
+Oscar Best Actress,2020,Renée Zellweger
+Oscar Best Actress,2021,Frances McDormand
+Oscar Best Actress,2022,Jessica Chastain
+Oscar Best Actress,2023,Michelle Yeoh
+Oscar Best Actress,2025,Mikey Madison
+Oscar Best Actress,2026,Jessie Buckley
+Grammy Album of the Year,2012,21
+Grammy Album of the Year,2013,Babel
+Grammy Album of the Year,2014,Random Access Memories
+Grammy Album of the Year,2015,Morning Phase
+Grammy Album of the Year,2016,1989
+Grammy Album of the Year,2017,25
+Grammy Album of the Year,2018,24K Magic
+Grammy Album of the Year,2019,Golden Hour
+Grammy Album of the Year,2020,"When We All Fall Asleep, Where Do We Go?"
+Grammy Album of the Year,2021,Folklore
+Grammy Album of the Year,2022,We Are
+Grammy Album of the Year,2023,Harry's House
+Grammy Album of the Year,2025,Cowboy Carter
+Grammy Album of the Year,2026,Debí Tirar Más Fotos
