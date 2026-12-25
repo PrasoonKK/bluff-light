@@ -20,6 +20,24 @@
 - Educational text may cover sport and entertainment thinly. Relevant when choosing the 10 event series on Day 1.
 - If each model saw only one year of crawls, older "before" events may be poorly known.
 
-## 2. Familiarity paper (2607.13568): selected pages only so far
+## 2. Familiarity paper (2607.13568v1), read in full 25 Dec 2026 (figures through captions and tables only)
+
+**What it does.** Reads the internal state at the last token of the question, before any answer, as we plan to. Trains a logistic regression to separate real Polish names from invented ones. 12 chat models from 4 families, 1,440 names.
+
+**Results**
+- Real against invented names: AUROC 0.86 to 0.93 on the largest model of each family.
+- A classifier that sees only the spelling of the name reaches 0.786, so invented names partly give themselves away.
+- Predicting wrong answers about real names: 0.76, 0.41, 0.91, 0.72. The 0.41 model often refuses, and refusals were marked correct. Two models had very few right answers (7 and 25 of 240).
+- Agreement across 5 answers predicts wrong answers more evenly: 0.76 to 0.81.
+- Familiarity rises with popularity in the Polish-adapted models, hardly at all in the others.
+- In the one model that refuses, pushing the familiarity direction moves refusals from 0.24 to 1.00 on known names, and from 0.73 to 0.00 on unknown ones.
+
+**Overlap.** Close to our comparison finder. No dated models, no staircase, no planted memory. It names post-cutoff entities as "the appropriate follow-up", so the handoff is right that others may try this.
+
+**What it means for us (our inference)**
+- Familiar is not the same as known. This supports having two finders.
+- Invented things (Day 1) should look like real ones in length and spelling, or the comparison finder may learn spelling.
+- Yearly questions pair a familiar name with a new year, so a familiarity finder may stay quiet on them.
+- Several-answer agreement is a strong rival; Phase 3 and Phase 5 already include it.
 ## 3. Internal-signals paper (2610.04512): not read yet
 ## 4. Training-exposure paper (2611.40760): selected pages only so far
