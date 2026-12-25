@@ -27,7 +27,7 @@ No paper found with the same design: same-recipe dated models, a finder never tr
 
 ## Not done yet
 - Also read in full: arXiv 2605.09195 (below), which is not one of the plan's four.
-- Read DatedGPT, the familiarity paper, the internal-signals paper (arXiv 2610.04512) and the exposure paper in full (Phase 0 item).
+- DatedGPT read in full (notes/paper-notes.md). Still to read: the familiarity paper, the internal-signals paper (arXiv 2610.04512) and the exposure paper in full (Phase 0 item).
 - Repeat the search every two weeks (plan's risk table).
 
 ## Full read: Elbadry et al. (arXiv 2605.09195v2), 25 Dec 2026
