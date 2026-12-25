@@ -1,0 +1,401 @@
+﻿id,question,accepted_answers,year,series,source_1,group,monthly_views
+O-1924631,What is the capital of Achaea Regional Unit?,Patras|Patra|Patrai,2011,capital,https://www.wikidata.org/wiki/Q2495811#P36,other,4970
+O-1473215,What is the capital of Heves County?,Eger|Jager|Erlau,1950,capital,https://www.wikidata.org/wiki/Q191604#P36,other,1046
+O-293318,What is the capital of Rhineland-Palatinate?,Mainz|Frankfurt Rhine-Main Metropolitan Region|Mogontiacum|Maguncia|Mayence,1946,capital,https://www.wikidata.org/wiki/Q1200#P36,other,32353
+O-352365,What is the capital of Obwalden?,Sarnen|Sarnen OW,1291,capital,https://www.wikidata.org/wiki/Q12573#P36,other,2003
+O-3038698,What is the capital of Rondônia?,Porto Velho,1982,capital,https://www.wikidata.org/wiki/Q43235#P36,other,4736
+O-66791,What is the capital of Neuburg-Schrobenhausen?,Neuburg an der Donau|Neuburg/Donau|Neuburg a.d.Donau,1972,capital,https://www.wikidata.org/wiki/Q10493#P36,other,276
+O-488408,What is the capital of Cordillera Administrative Region?,"Baguio|City of Baguio|Baguio City|Baguio, Benguet",1987,capital,https://www.wikidata.org/wiki/Q13606#P36,other,25227
+O-2485455,What is the capital of Charente-Maritime?,La Rochelle,1790,capital,https://www.wikidata.org/wiki/Q3278#P36,other,3135
+O-6269689,What is the capital of State of Mexico?,Toluca|Toluca de Lerdo,1823,capital,https://www.wikidata.org/wiki/Q82112#P36,other,15694
+O-2068848,What is the capital of Cook Islands?,Avarua,1965,capital,https://www.wikidata.org/wiki/Q26988#P36,other,48626
+O-351597,What is the capital of Loir-et-Cher?,Blois,1790,capital,https://www.wikidata.org/wiki/Q12564#P36,other,2028
+O-1733532,What is the capital of Vozhegodsky District?,Vozhega,1929,capital,https://www.wikidata.org/wiki/Q2218459#P36,other,87
+O-312498,What is the capital of Basel-Landschaft?,Liestal|Liestal BL,1833,capital,https://www.wikidata.org/wiki/Q12146#P36,other,2329
+O-5895957,What is the capital of Friesland?,Leeuwarden|Ljouwert|Liwwadden|Luwt|Leewadden,1814,capital,https://www.wikidata.org/wiki/Q770#P36,other,21988
+O-2943491,What is the capital of Ceará?,Fortaleza,1891,capital,https://www.wikidata.org/wiki/Q40123#P36,other,5542
+O-282938,What is the capital of Schleswig-Holstein?,Kiel,1946,capital,https://www.wikidata.org/wiki/Q1194#P36,other,31758
+O-1580390,What is the capital of Northwest Territories?,Yellowknife,1870,capital,https://www.wikidata.org/wiki/Q2007#P36,other,39756
+O-4077985,What is the capital of Świętokrzyskie Voivodeship?,Kielce|Keltz|Kel'tse|Kelts|Kilts|Kiltz|Kel'tsy,1999,capital,https://www.wikidata.org/wiki/Q54183#P36,other,2797
+O-356006,What is the capital of Saint Martin (French part)?,Marigot,2007,capital,https://www.wikidata.org/wiki/Q126125#P36,other,14331
+O-287593,What is the capital of Lower Saxony?,"Hanover|Hannover|Hanover, Germany",1946,capital,https://www.wikidata.org/wiki/Q1197#P36,other,40302
+O-2266274,What is the capital of United States of America?,"Washington, D.C.|Washington|Washington DC|Washington, DC|D.C.|District of Columbia|Washington, District of Columbia|Washington D.C.|The District",1784,capital,https://www.wikidata.org/wiki/Q30#P36,famous,1629691
+O-5015775,What is the capital of India?,New Delhi|New Delhi district|Nayi Dilli,1947,capital,https://www.wikidata.org/wiki/Q668#P36,famous,1301086
+O-6333374,What is the capital of Taiwan?,Taipei|The City of Azaleas|Taipei City|Taibei|City of Taipei,1912,capital,https://www.wikidata.org/wiki/Q865#P36,famous,978231
+O-832908,What is the capital of Canada?,Ottawa|Ottawa (Ontario)|Bytown,1867,capital,https://www.wikidata.org/wiki/Q16#P36,famous,816653
+O-636616,What is the capital of People's Republic of China?,Beijing|Peking|Beiping|Peiping|Yanjing|Zhongdu|Khanbaliq|Shun Tian Fu|Pekin|beijing,1949,capital,https://www.wikidata.org/wiki/Q148#P36,famous,724517
+O-2967643,What is the capital of Australia?,Canberra,1901,capital,https://www.wikidata.org/wiki/Q408#P36,famous,713574
+O-1140403,What is the capital of Japan?,Tokyo|Tōkyō|Tôkyô|Tokyo-to|Tokyo Metropolitan prefecture|Tōkyō-to|Tôkyô-to|Tokyo Metropolis|Tokio|Tokyo Prefecture,1947,capital,https://www.wikidata.org/wiki/Q17#P36,famous,702414
+O-6368219,What is the capital of Afghanistan?,Kabul|Cabool|Caubul|Kabol|Cabul,1709,capital,https://www.wikidata.org/wiki/Q889#P36,famous,683050
+O-6300717,What is the capital of Pakistan?,Islamabad|Islāmābād,1947,capital,https://www.wikidata.org/wiki/Q843#P36,famous,574520
+O-6432170,What is the capital of Philippines?,Manila|City of Manila,1946,capital,https://www.wikidata.org/wiki/Q928#P36,famous,522202
+O-6359560,What is the capital of South Korea?,Seoul|Seoul Teukbyeolsi|Sŏul T'ŭkpyŏlsi|Wiryeseong|Namgyeong|Hanseong|Hanyang|Keijō|Keijou|Gyeongseong,1948,capital,https://www.wikidata.org/wiki/Q884#P36,famous,492668
+O-664514,What is the capital of Uttar Pradesh?,Lucknow|The City of Nawabs|The Golden City of India|Constantinople of East|Shiraz-i-Hind,1950,capital,https://www.wikidata.org/wiki/Q1498#P36,famous,467741
+O-3030578,What is the capital of Turkey?,Ankara|Ancyra|Angora|Ancara,1923,capital,https://www.wikidata.org/wiki/Q43#P36,famous,454969
+O-6351301,What is the capital of United Arab Emirates?,Abu Dhabi|Abū Dhabi|Abudhabi,1971,capital,https://www.wikidata.org/wiki/Q878#P36,famous,448395
+O-34246,What is the capital of Namibia?,Windhoek,1990,capital,https://www.wikidata.org/wiki/Q1030#P36,famous,425312
+O-6386307,What is the capital of Bangladesh?,Dhaka|Dacca|Dhaka City,1971,capital,https://www.wikidata.org/wiki/Q902#P36,famous,407891
+O-6313411,What is the capital of Saudi Arabia?,Riyadh,1727,capital,https://www.wikidata.org/wiki/Q851#P36,famous,368537
+O-2725932,What is the capital of Poland?,Warsaw|Warszawa|Varshe|Warschau|Varshava|Varšava|Varsó|Varsavia|Varsovie|Varsovia|Varšuva,1918,capital,https://www.wikidata.org/wiki/Q36#P36,famous,355720
+O-2899839,What is the capital of Switzerland?,Bern|Berne|city of Bern|Berna,1848,capital,https://www.wikidata.org/wiki/Q39#P36,famous,354820
+O-39178,What is the capital of Nigeria?,Abuja|ABV|ABJ|FCT|Federal Capital Territory,1963,capital,https://www.wikidata.org/wiki/Q1033#P36,famous,336913
+O-1672533,What is the capital of Ukraine?,Kyiv|Kiev|Kyjiv|Kyyiv|Kyjiw|Kyiw|Kyïv|Kief|Kieff|Kiew|Kioff|Kiof|Kiowia|Kiovia|Kiow|Kiou|Kyїv,1991,capital,https://www.wikidata.org/wiki/Q212#P36,famous,331690
+O-3008151,What is the capital of North Korea?,Pyongyang|Capital of Revolution|Ryugyong,1948,capital,https://www.wikidata.org/wiki/Q423#P36,famous,325845
+O-6117457,What is the capital of Iran?,Tehran|Teheran,1979,capital,https://www.wikidata.org/wiki/Q794#P36,famous,317291
+O-2583275,What is the capital of Sweden?,Stockholm|Sthlm|STHLM,900,capital,https://www.wikidata.org/wiki/Q34#P36,famous,310896
+O-1775298,What is the capital of Cyprus?,Nicosia|Lefkosia,1960,capital,https://www.wikidata.org/wiki/Q229#P36,famous,302485
+O-6285203,What is the capital of Malaysia?,Kuala Lumpur|Federal Territory of Kuala Lumpur,1963,capital,https://www.wikidata.org/wiki/Q833#P36,famous,288342
+O-5210420,What is the capital of Papua New Guinea?,Port Moresby,1975,capital,https://www.wikidata.org/wiki/Q691#P36,famous,288000
+O-2658151,What is the capital of Denmark?,Copenhagen|København|CPH|Köpenhamn|Kööpenhamina|Kopenhagen|Kobenhavn|Köbenhavn|Hafnia|Hafn|Havn,800,capital,https://www.wikidata.org/wiki/Q35#P36,famous,282017
+O-1712488,What is the capital of Romania?,Bucharest|Little Paris|Paris of the East|București|Bucureşti|Bucuresti|Буцуреșти,1330,capital,https://www.wikidata.org/wiki/Q218#P36,famous,278539
+O-1678688,What is the capital of Czech Republic?,Prague|Praha|Hlavní město Praha|City of Prague,1993,capital,https://www.wikidata.org/wiki/Q213#P36,famous,271047
+O-2451142,Who is the author of Those Who Hunt the Night?,Barbara Hambly|Barbara Hamilton (pseudonym)|Barbara Hamilton,1988,author,https://www.wikidata.org/wiki/Q3226889#P50,other,328
+O-5965159,Who is the author of The Wizard in Wonderland?,Jean Ure,1991,author,https://www.wikidata.org/wiki/Q7775363#P50,other,43
+O-3200891,Who is the author of A Theft?,Saul Bellow|Solomon Bellows,1989,author,https://www.wikidata.org/wiki/Q4660044#P50,other,224
+O-5548093,Who is the author of Reality Is What You Can Get Away With?,Robert Anton Wilson|Robert Edward Wilson,1992,author,https://www.wikidata.org/wiki/Q7301253#P50,other,209
+O-4830495,Who is the author of Keeping the Moon?,Sarah Dessen,1999,author,https://www.wikidata.org/wiki/Q6383272#P50,other,403
+O-2836426,Who is the author of The Husband?,Dean Koontz|Dean Ray Koontz|Aaron Wolfe|Brian Coffey|David Axton|Deanna Dwyer|John Hill|K.R. Dwyer|Leigh Nichols|Anthony North|Owen West|Richard Paige,2006,author,https://www.wikidata.org/wiki/Q3794575#P50,other,534
+O-211301,Who is the author of Come and Go?,Samuel Beckett|Samuel Barclay Beckett|Andrew Belis|Sam Beckett|Sa-miao-erh Pei-kʻo-tʻe|Samuel Beḳeṭ,1965,author,https://www.wikidata.org/wiki/Q1144813#P50,other,766
+O-3318185,Who is the author of An Old Captivity?,Nevil Shute|Nevil Shute Norway,1940,author,https://www.wikidata.org/wiki/Q4750180#P50,other,316
+O-1371635,Who is the author of I Am NOT Going to Get Up Today!?,Dr. Seuss|Theodor Seuss Geisel|Dr. Theophrastus Seuss|Doctor Seuss|Seuss|Theodore Seuss Geisel|Theo LeSieg|Rosetta Stone|Theophrastus Seuss,1987,author,https://www.wikidata.org/wiki/Q18350752#P50,other,461
+O-75263,Who is the author of A Christmas for Shacktown?,Carl Barks|The Duck Man|The Good Duck Artist,1952,author,https://www.wikidata.org/wiki/Q1052965#P50,other,142
+O-5934332,Who is the author of The Isle of Voices?,Robert Louis Stevenson|Robert Lewis Balfour Stevenson|Robert Luis Stivensoni|Shih-ti-wen-sheng|Stivenson|Robert Loui Sitivensin|Robert Louis Balfour Stevenson|Robert Lui Stivenson|RL Stivenson|RL Stevenson|RLS,1893,author,https://www.wikidata.org/wiki/Q7742735#P50,other,271
+O-5946279,Who is the author of The Outdoor Survival Handbook?,Ray Mears|Raymond Paul Mears,1992,author,https://www.wikidata.org/wiki/Q7755647#P50,other,85
+O-6113335,Who is the author of Visionseeker: Shared Wisdom from the Place of Refuge?,Hank Wesselman|Henry Barnard Wesselman,2002,author,https://www.wikidata.org/wiki/Q7936269#P50,other,30
+O-2442240,Who is the author of The Rain Before It Falls?,Jonathan Coe,2007,author,https://www.wikidata.org/wiki/Q3211754#P50,other,222
+O-6453880,Who is the author of Of a Boy?,Sonya Hartnett|Cameron S. Redfern|Sonya Louise Hartnett,2000,author,https://www.wikidata.org/wiki/Q937240#P50,other,121
+O-5333366,Who is the author of Oldest Living Confederate Widow Tells All?,Allan Gurganus,1989,author,https://www.wikidata.org/wiki/Q7085572#P50,other,1085
+O-5958084,Who is the author of The Stronger?,August Strindberg|Johan August Strindberg|A. Sṭrindberg|Augusts Strindbergs|August Johan Strindberg|Sutorintoberuku,1890,author,https://www.wikidata.org/wiki/Q7767064#P50,other,587
+O-4900350,Who is the author of LETTERS?,John Barth|John Simmons Barth,1979,author,https://www.wikidata.org/wiki/Q6457690#P50,other,499
+O-3950296,Who is the author of Down the River?,Edward Abbey|Edward Paul Abbey,1982,author,https://www.wikidata.org/wiki/Q5303008#P50,other,156
+O-5787226,Who is the author of Sometime Never...?,Justin Richards|Justin C Richards,2004,author,https://www.wikidata.org/wiki/Q7560287#P50,other,102
+O-1648052,Who is the author of Nineteen Eighty-Four?,George Orwell|Eric Blair|P. S. Burton|Eric Arthur Blair|John Freeman,1948,author,https://www.wikidata.org/wiki/Q208460#P50,famous,237868
+O-1948711,Who is the author of The Little Prince?,Antoine de Saint-Exupéry|Antoine de Saint-Exupery|Antoine de St. Exupery|Saint-Exupery|Saint-Exupéry,1943,author,https://www.wikidata.org/wiki/Q25338#P50,famous,72579
+O-662552,Who is the author of The Stand?,Stephen King|Stephen Edwin King|Richard Bachman|John Swithen,1978,author,https://www.wikidata.org/wiki/Q149552#P50,famous,58670
+O-1340076,Who is the author of King Lear?,William Shakespeare|Shakespeare|The Bard|The Bard of Avon|William Shakspere|Swan of Avon|Bard of Avon|Shakespere|Shakespear|Shakspeare|Shackspeare|William Shake‐ſpeare,1606,author,https://www.wikidata.org/wiki/Q181598#P50,famous,56971
+O-1719999,Who is the author of Great Expectations?,Charles Dickens|Dickens|C.Dickens|Charles John Huffam Dickens|Boz,1860,author,https://www.wikidata.org/wiki/Q219552#P50,famous,54249
+O-1394968,Who is the author of Treasure Island?,Robert Louis Stevenson|Robert Lewis Balfour Stevenson|Robert Luis Stivensoni|Shih-ti-wen-sheng|Stivenson|Robert Loui Sitivensin|Robert Louis Balfour Stevenson|Robert Lui Stivenson|RL Stivenson|RL Stevenson|RLS,1883,author,https://www.wikidata.org/wiki/Q185118#P50,famous,51623
+O-415310,Who is the author of The Prince?,Niccolò Machiavelli|Nicolo Machiavelli|Niccolo Machiavelli|Niccolò di Bernardo dei Machiavelli|Nicolò Machiavelli|N. Machiavelli|Niccolo di Bernardo dei Machiavelli|Machiavelli,1513,author,https://www.wikidata.org/wiki/Q131719#P50,famous,50787
+O-1346306,Who is the author of The Lottery?,Shirley Jackson|Shirley Hardie Jackson,1948,author,https://www.wikidata.org/wiki/Q1817456#P50,famous,46478
+O-2477193,Who is the author of The Adventures of Tom Sawyer?,Mark Twain|Samuel Langhorne Clemens|Samuel L. Clemens|Samuel Clemens,1876,author,https://www.wikidata.org/wiki/Q326914#P50,famous,38388
+O-204048,Who is the author of The Road?,Cormac McCarthy|Charles McCarthy,2006,author,https://www.wikidata.org/wiki/Q1140295#P50,famous,33713
+O-6266860,Who is the author of The Book Thief?,Markus Zusak,2005,author,https://www.wikidata.org/wiki/Q819101#P50,famous,32842
+O-1995480,Who is the author of The Jungle?,Upton Sinclair|Upton Beall Sinclair|Clarke Fitch|Frederick Garrison|Arthur Stirling|Upton Sinclair Jr.,1905,author,https://www.wikidata.org/wiki/Q260205#P50,famous,30635
+O-1723977,Who is the author of Through the Looking-Glass?,Lewis Carroll|Charles Dodgson|Lewis Caroll|Lewis Carroll Dodgson|Charles Lutwidge Dodgson|Lewis Carroll (Charles Lutwidge Dodgson)|Rev. C. L. Dodgson|Charles L. Dodgson,1871,author,https://www.wikidata.org/wiki/Q220331#P50,famous,28871
+O-1683267,Who is the author of The Way of Kings?,Brandon Sanderson,2010,author,https://www.wikidata.org/wiki/Q2136877#P50,famous,28577
+O-200353,Who is the author of Moneyball?,Michael Lewis|Michael M. Lewis|Michael Monroe Lewis,2003,author,https://www.wikidata.org/wiki/Q1138394#P50,famous,27186
+O-2731195,Who is the author of The Trial?,Franz Kafka|František Kafka|Kafka,1914,author,https://www.wikidata.org/wiki/Q36097#P50,famous,24829
+O-1206290,Who is the author of Elements?,Euclid|Euclides|Euclid of Alexandria,-300,author,https://www.wikidata.org/wiki/Q172891#P50,famous,19671
+O-4735194,Who is the author of Midnight's Children?,Salman Rushdie|Rushdie|Joseph Anton|Sir Ahmed Salman Rushdie,1981,author,https://www.wikidata.org/wiki/Q625764#P50,famous,19128
+O-3178644,Who is the author of The Neverending Story?,Michael Ende|Michael Andreas Helmuth Ende,1979,author,https://www.wikidata.org/wiki/Q463108#P50,famous,18610
+O-4767525,Who is the author of Gerald's Game?,Stephen King|Stephen Edwin King|Richard Bachman|John Swithen,1992,author,https://www.wikidata.org/wiki/Q629445#P50,famous,17670
+O-1251752,Who is the author of Our Town?,Thornton Wilder|Thornton Niven Wilder,1938,author,https://www.wikidata.org/wiki/Q1755219#P50,famous,16434
+O-2876768,Who is the author of Spice and Wolf?,Isuna Hasekura,2006,author,https://www.wikidata.org/wiki/Q385228#P50,famous,14796
+O-2357044,Who is the author of The Reader?,Bernhard Schlink,1995,author,https://www.wikidata.org/wiki/Q311449#P50,famous,12770
+O-4767240,Who is the author of Rave Master?,Hiro Mashima,1999,author,https://www.wikidata.org/wiki/Q6294066#P50,famous,12231
+O-2137484,Who is the author of The Song of Hiawatha?,Henry Wadsworth Longfellow|Henry W. Longfellow|H. W. Longfellow|00018405207 IPI|Longfellow,1855,author,https://www.wikidata.org/wiki/Q279486#P50,famous,10372
+O-199412,Who is the author of The Camp of the Saints?,Jean Raspail,1973,author,https://www.wikidata.org/wiki/Q1137873#P50,famous,9318
+O-283234,Who is the author of A Marriage Proposal?,Anton Chekhov|Anton Pavlovich Chekhov|Antón Pávlovič Čéhov|Antón Pávlovich Chékhov|Chekhov,1888,author,https://www.wikidata.org/wiki/Q1194195#P50,famous,8104
+O-6306328,Who is the author of Dolores Claiborne?,Stephen King|Stephen Edwin King|Richard Bachman|John Swithen,1992,author,https://www.wikidata.org/wiki/Q846175#P50,famous,7764
+O-1558096,Who is the author of On War?,Carl von Clausewitz,1832,author,https://www.wikidata.org/wiki/Q1981770#P50,famous,7761
+O-2156744,Who is the author of The House of God?,Samuel Shem,1978,author,https://www.wikidata.org/wiki/Q283247#P50,famous,7522
+O-5894779,Who was the director of Temple Tower?,Donald Gallaher,1930,director,https://www.wikidata.org/wiki/Q7698682#P57,other,170
+O-5928583,Who was the director of The Girl in Mourning?,Manuel Summers Rivero|Manuel Summers,1964,director,https://www.wikidata.org/wiki/Q7736576#P57,other,58
+O-1294409,Who was the director of Madame Sousatzka?,John Schlesinger|John Richard Schlesinger,1988,director,https://www.wikidata.org/wiki/Q1786310#P57,other,1747
+O-1995533,"Who was the director of My Sister, My Sitter?",Jim Reardon,1997,director,https://www.wikidata.org/wiki/Q2602097#P57,other,1290
+O-5918227,Who was the director of The Comic?,Carl Reiner|Carlton Reiner,1969,director,https://www.wikidata.org/wiki/Q7726945#P57,other,1215
+O-5475040,Who was the director of The School Teacher?,Nando Cicero|Fernando Cicero,1975,director,https://www.wikidata.org/wiki/Q722805#P57,other,1285
+O-3200009,Who was the director of A Self-Made Failure?,William Beaudine|William Washington Beaudine,1924,director,https://www.wikidata.org/wiki/Q4659397#P57,other,144
+O-2647162,Who was the director of Something for Everyone?,Harold Prince|Harold Smith Prince|Hal Prince|Harold S. Prince,1970,director,https://www.wikidata.org/wiki/Q3487591#P57,other,722
+O-811505,Who was the director of The Last Producer?,"Burt Reynolds|Burton Leon Reynolds, Jr.|Burton Leon Reynolds|Burton Milo Reynolds Jr.",2000,director,https://www.wikidata.org/wiki/Q1595582#P57,other,454
+O-1341110,Who was the director of The African Woman?,Margarethe von Trotta|Margarethe Von Trotta,1990,director,https://www.wikidata.org/wiki/Q18161673#P57,other,167
+O-2334211,Who was the director of Under Heavy Fire?,Sidney J. Furie|Sidney Joseph Furie,2001,director,https://www.wikidata.org/wiki/Q3089494#P57,other,605
+O-6341498,Who was the director of Brother of Sleep?,Joseph Vilsmaier|Josef Vilsmaier,1995,director,https://www.wikidata.org/wiki/Q870768#P57,other,351
+O-6531153,Who was the director of The Red Squirrel?,Julio Médem|Julio Medem,1993,director,https://www.wikidata.org/wiki/Q976934#P57,other,349
+O-2955726,Who was the director of Little 'Tinker?,Tex Avery|Frederick Bean Avery|Fred Avery,1948,director,https://www.wikidata.org/wiki/Q4043049#P57,other,539
+O-6144637,Who was the director of Warm Nights on a Slow Moving Train?,Bob Ellis|Robert James Ellis|Robert Ellis|Robert James Keith Ellis,1988,director,https://www.wikidata.org/wiki/Q7969557#P57,other,198
+O-1779223,Who was the director of The Wrath of God?,Ralph Nelson,1972,director,https://www.wikidata.org/wiki/Q229552#P57,other,1475
+O-706636,Who was the director of Just Imagine?,David Butler,1930,director,https://www.wikidata.org/wiki/Q1523560#P57,other,1290
+O-4203105,Who was the director of Gentleman's Intermission?,Don Scardino|Donald Joseph Scardino,2010,director,https://www.wikidata.org/wiki/Q5533706#P57,other,357
+O-1936858,Who was the director of The Missing Star?,Gianni Amelio,2006,director,https://www.wikidata.org/wiki/Q2514403#P57,other,136
+O-4255977,Who was the director of Gniazdo?,Jan Rybkowski|Jan Izydor Rybkowski,1974,director,https://www.wikidata.org/wiki/Q5574231#P57,other,132
+O-2424585,Who was the director of The Terminal?,Steven Spielberg|Steven Allan Spielberg|Spielberg,2004,director,https://www.wikidata.org/wiki/Q318766#P57,famous,156195
+O-6408054,Who was the director of Back to the Future?,Robert Zemeckis|Robert L. Zemeckis|Robert Lee Zemeckis,1985,director,https://www.wikidata.org/wiki/Q91540#P57,famous,150710
+O-3432136,Who was the director of Léon: The Professional?,Luc Besson|Luc Paul Maurice Besson,1994,director,https://www.wikidata.org/wiki/Q484675#P57,famous,146310
+O-1914487,Who was the director of Citizen Kane?,Orson Welles|George Orson Welles,1941,director,https://www.wikidata.org/wiki/Q24815#P57,famous,127989
+O-3370313,Who was the director of The Holiday?,Nancy Meyers|Nancy Jane Meyers,2006,director,https://www.wikidata.org/wiki/Q478748#P57,famous,101218
+O-6290304,Who was the director of The Omen?,Richard Donner|Richard Donald Schwartzberg,1976,director,https://www.wikidata.org/wiki/Q836298#P57,famous,99370
+O-234484,Who was the director of E.T. the Extra-Terrestrial?,Steven Spielberg|Steven Allan Spielberg|Spielberg,1982,director,https://www.wikidata.org/wiki/Q11621#P57,famous,97322
+O-4754864,Who was the director of In Time?,Andrew Niccol|Andrew M. Niccol,2011,director,https://www.wikidata.org/wiki/Q628082#P57,famous,94721
+O-2334073,Who was the director of Training Day?,Antoine Fuqua,2001,director,https://www.wikidata.org/wiki/Q308929#P57,famous,86325
+O-4807685,Who was the director of Scary Movie 3?,David Zucker,2003,director,https://www.wikidata.org/wiki/Q635937#P57,famous,67560
+O-3980533,Who was the director of The Room?,Tommy Wiseau,2003,director,https://www.wikidata.org/wiki/Q533383#P57,famous,64610
+O-232130,Who was the director of Death Becomes Her?,Robert Zemeckis|Robert L. Zemeckis|Robert Lee Zemeckis,1992,director,https://www.wikidata.org/wiki/Q1160186#P57,famous,63335
+O-1721484,Who was the director of Zombieland?,Ruben Fleischer|Ruben Samuel Fleischer,2009,director,https://www.wikidata.org/wiki/Q219810#P57,famous,61502
+O-1728178,Who was the director of A.I. Artificial Intelligence?,Steven Spielberg|Steven Allan Spielberg|Spielberg,2001,director,https://www.wikidata.org/wiki/Q221113#P57,famous,54344
+O-2199670,Who was the director of Falling Down?,Joel Schumacher|Joel T. Schumacher,1993,director,https://www.wikidata.org/wiki/Q289598#P57,famous,51068
+O-2074569,Who was the director of Saw II?,Darren Lynn Bouseman|Darren Lynn Bousman,2005,director,https://www.wikidata.org/wiki/Q270410#P57,famous,46937
+O-180937,Who was the director of My Own Private Idaho?,"Gus Van Sant|Gus Greene Van Sant Junior|Gus Green Van Sant Jr,",1991,director,https://www.wikidata.org/wiki/Q1125451#P57,famous,33052
+O-3664727,Who was the director of Mission: Impossible 2?,John Woo|Ng Yu-sum,2000,director,https://www.wikidata.org/wiki/Q505790#P57,famous,32533
+O-5655121,Who was the director of The Day After?,Nicholas Meyer,1983,director,https://www.wikidata.org/wiki/Q738462#P57,famous,30548
+O-732205,Who was the director of Three Men and a Baby?,Leonard Nimoy|Leonard Simon Nimoy,1987,director,https://www.wikidata.org/wiki/Q1540124#P57,famous,30165
+O-1670843,Who was the director of 2010: The Year We Make Contact?,Peter Hyams,1984,director,https://www.wikidata.org/wiki/Q211784#P57,famous,29716
+O-4743355,Who was the director of The Sting?,George Roy Hill,1973,director,https://www.wikidata.org/wiki/Q62665#P57,famous,29042
+O-6300323,Who was the director of The Fountain?,Darren Aronofsky,2006,director,https://www.wikidata.org/wiki/Q842770#P57,famous,29036
+O-1729012,Who was the director of Star Trek: First Contact?,Jonathan Frakes|Jonathan Scott Frakes,1996,director,https://www.wikidata.org/wiki/Q221236#P57,famous,28689
+O-1728095,Who was the director of The Cell?,Tarsem Singh|Tarsem Dhandwar Singh|Tarsem Singh Dhandwar,2000,director,https://www.wikidata.org/wiki/Q221104#P57,famous,25808
+O-1303963,Who was the director of Maine Pyar Kiya?,Sooraj R. Barjatya,1989,director,https://www.wikidata.org/wiki/Q1798105#P57,famous,24736
+O-3202083,Who was the director of La Haine?,Mathieu Kassovitz|Matthieu Kassovitz,1995,director,https://www.wikidata.org/wiki/Q466101#P57,famous,22813
+O-695681,Who was the director of Accepted?,Steve Pink,2006,director,https://www.wikidata.org/wiki/Q1519049#P57,famous,22066
+O-4674720,Who was the director of Ever After?,Andy Tennant|Andrew Wellman Tennant,1998,director,https://www.wikidata.org/wiki/Q619374#P57,famous,21937
+O-4974678,"Who was the director of South Park: Bigger, Longer & Uncut?",Trey Parker|Randolph Severn Parker|Randolph Parker|Randolph Severn Parker III,1999,director,https://www.wikidata.org/wiki/Q656118#P57,famous,20785
+O-1495976,Who was the screenwriter for The Secret Call?,Arthur Kober,1931,screenwriter,https://www.wikidata.org/wiki/Q19363914#P58,other,112
+O-227914,Who was the screenwriter for That Certain Thing?,Frank Capra|Frank Robert Capra|Frank Russell Capra|Francesco Capra|Francesco Rosario Capra,1928,screenwriter,https://www.wikidata.org/wiki/Q1157116#P58,other,149
+O-6113956,Who was the screenwriter for Vithagan?,R. Parthiepan,2011,screenwriter,https://www.wikidata.org/wiki/Q7937060#P58,other,1800
+O-85684,Who was the screenwriter for Gente di Roma?,Ettore Scola,2003,screenwriter,https://www.wikidata.org/wiki/Q1058019#P58,other,109
+O-4869994,Who was the screenwriter for Roads of Kiarostami?,Abbas Kiarostami,2005,screenwriter,https://www.wikidata.org/wiki/Q641932#P58,other,142
+O-3036434,Who was the screenwriter for Modern Vampires?,Matthew Bright,1999,screenwriter,https://www.wikidata.org/wiki/Q4316214#P58,other,1757
+O-2663391,Who was the screenwriter for When You Hear the Bells?,Antun Vrdoljak,1969,screenwriter,https://www.wikidata.org/wiki/Q3506207#P58,other,160
+O-4177164,"Who was the screenwriter for Féminin, masculin?",Kiarash Anvari,2007,screenwriter,https://www.wikidata.org/wiki/Q5511665#P58,other,48
+O-3461163,Who was the screenwriter for Be Sure to Share?,Sion Sono|Shion Sono,2009,screenwriter,https://www.wikidata.org/wiki/Q4875595#P58,other,294
+O-2081157,Who was the screenwriter for The Myth of Fingerprints?,Bart Freundlich|Bartholomew Freundlich,1997,screenwriter,https://www.wikidata.org/wiki/Q2710284#P58,other,1693
+O-6162790,Who was the screenwriter for When I Met U?,Aloy Adlawan,2009,screenwriter,https://www.wikidata.org/wiki/Q7992566#P58,other,655
+O-1108980,Who was the screenwriter for Three Modern Women?,Tian Han,1932,screenwriter,https://www.wikidata.org/wiki/Q16926533#P58,other,150
+O-5972161,Who was the screenwriter for The Appointment?,James Salter|James Arnold Horowitz,1969,screenwriter,https://www.wikidata.org/wiki/Q778505#P58,other,1030
+O-4809076,Who was the screenwriter for Road to Rhode Island?,Gary Janetti,2000,screenwriter,https://www.wikidata.org/wiki/Q636213#P58,other,1498
+O-307332,Who was the screenwriter for Dumbbells in Ermine?,James Gleason|James A. Gleason|James Austin Gleason,1930,screenwriter,https://www.wikidata.org/wiki/Q12116712#P58,other,117
+O-2085939,Who was the screenwriter for Totally F***ed Up?,Gregg Araki,1993,screenwriter,https://www.wikidata.org/wiki/Q2715094#P58,other,1745
+O-1801545,Who was the screenwriter for The Oak?,Lucian Pintilie,1992,screenwriter,https://www.wikidata.org/wiki/Q2328850#P58,other,386
+O-3941941,Who was the screenwriter for Doore Doore Oru Koodu Koottam?,Sreenivasan,1986,screenwriter,https://www.wikidata.org/wiki/Q5297229#P58,other,912
+O-1660345,Who was the screenwriter for When Flanders Failed?,Jon Vitti,1991,screenwriter,https://www.wikidata.org/wiki/Q2099673#P58,other,1711
+O-1564832,Who was the screenwriter for Boudu Saved from Drowning?,Jean Renoir,1932,screenwriter,https://www.wikidata.org/wiki/Q1989547#P58,other,913
+O-6288361,Who was the screenwriter for The Matrix?,The Wachowskis|Wachowski Brothers|The Wachowski Brothers|the Wachowski Starship|Wachowski Sisters,1999,screenwriter,https://www.wikidata.org/wiki/Q83495#P58,famous,291114
+O-3432137,Who was the screenwriter for Léon: The Professional?,Luc Besson|Luc Paul Maurice Besson,1994,screenwriter,https://www.wikidata.org/wiki/Q484675#P58,famous,146310
+O-3370314,Who was the screenwriter for The Holiday?,Nancy Meyers|Nancy Jane Meyers,2006,screenwriter,https://www.wikidata.org/wiki/Q478748#P58,famous,101218
+O-234486,Who was the screenwriter for E.T. the Extra-Terrestrial?,Melissa Mathison|Melissa Marie Mathison,1982,screenwriter,https://www.wikidata.org/wiki/Q11621#P58,famous,97322
+O-5534467,Who was the screenwriter for They Live?,John Carpenter|John Howard Carpenter,1988,screenwriter,https://www.wikidata.org/wiki/Q72909#P58,famous,90266
+O-1445727,Who was the screenwriter for Rocky?,Sylvester Stallone|Sly Stallone|Sylvester Enzio Stallone|Michael Sylvester Gardenzio Stallone,1976,screenwriter,https://www.wikidata.org/wiki/Q188652#P58,famous,83985
+O-2923431,Who was the screenwriter for My Neighbor Totoro?,Hayao Miyazaki|Miyazaki Hayao|Tsutomu Teruki,1988,screenwriter,https://www.wikidata.org/wiki/Q39571#P58,famous,67908
+O-57582,Who was the screenwriter for Office Space?,Mike Judge|Judgemental Films|Michael Judge|Michael Craig Judge|Michael C. Judge,1999,screenwriter,https://www.wikidata.org/wiki/Q1044523#P58,famous,62042
+O-205570,Who was the screenwriter for Do the Right Thing?,Spike Lee|Sheldon Lee|Shelton J. Lee|Shelton Jackson Lee|Mars Blackmon,1989,screenwriter,https://www.wikidata.org/wiki/Q1141252#P58,famous,53051
+O-2797324,Who was the screenwriter for The Faculty?,Kevin Williamson|Kevin Meade Williamson,1998,screenwriter,https://www.wikidata.org/wiki/Q373267#P58,famous,52202
+O-218136,Who was the screenwriter for The Exorcist III?,William Peter Blatty,1990,screenwriter,https://www.wikidata.org/wiki/Q1150596#P58,famous,51299
+O-252546,Who was the screenwriter for The Piano?,Jane Campion|Elizabeth Jane Campion|Dame Jane Campion|Dame Elizabeth Jane Campion,1993,screenwriter,https://www.wikidata.org/wiki/Q117315#P58,famous,47100
+O-6263879,Who was the screenwriter for Easy A?,Bert V. Royal,2010,screenwriter,https://www.wikidata.org/wiki/Q817266#P58,famous,42958
+O-6412453,Who was the screenwriter for Mississippi Burning?,Chris Gerolmo,1988,screenwriter,https://www.wikidata.org/wiki/Q918367#P58,famous,42609
+O-4382884,Who was the screenwriter for Sixteen Candles?,"John Hughes|John Hughes, Jr.",1984,screenwriter,https://www.wikidata.org/wiki/Q572616#P58,famous,39694
+O-501017,"Who was the screenwriter for Sex, Lies, and Videotape?",Steven Soderbergh|Steven Andrew Soderbergh|Peter Andrews|Mary Ann Bernard,1989,screenwriter,https://www.wikidata.org/wiki/Q1367548#P58,famous,37262
+O-1528877,Who was the screenwriter for Evan Almighty?,"Steve Oedekerk|Steven ""Steve"" Oedekerk|Steven Oedekerk",2007,screenwriter,https://www.wikidata.org/wiki/Q195949#P58,famous,34660
+O-3713596,Who was the screenwriter for The Boondock Saints?,Troy Duffy,1999,screenwriter,https://www.wikidata.org/wiki/Q509799#P58,famous,34263
+O-9646,Who was the screenwriter for The Conversation?,Francis Ford Coppola,1974,screenwriter,https://www.wikidata.org/wiki/Q1009788#P58,famous,29049
+O-3202084,Who was the screenwriter for La Haine?,Mathieu Kassovitz|Matthieu Kassovitz,1995,screenwriter,https://www.wikidata.org/wiki/Q466101#P58,famous,22813
+O-6429721,Who was the screenwriter for Lars and the Real Girl?,Nancy Oliver,2007,screenwriter,https://www.wikidata.org/wiki/Q926789#P58,famous,20969
+O-5179308,Who was the screenwriter for Following?,Christopher Nolan|Christopher Jonathan James Nolan|Nolan|Christopher Edward Nolan,1998,screenwriter,https://www.wikidata.org/wiki/Q685817#P58,famous,19957
+O-2467784,"Who was the screenwriter for Aguirre, the Wrath of God?",Werner Herzog|Werner Herzog Stipetić|Werner Stipetić,1972,screenwriter,https://www.wikidata.org/wiki/Q325662#P58,famous,18029
+O-5222207,Who was the screenwriter for Survival Island?,Stewart Raffill,2005,screenwriter,https://www.wikidata.org/wiki/Q692592#P58,famous,16711
+O-782594,Who was the screenwriter for Kotigobba?,Suresh Krissna|Suresh Krishna,2001,screenwriter,https://www.wikidata.org/wiki/Q15717664#P58,famous,15990
+O-910073,Who was the screenwriter for Higher Learning?,John Singleton|John Daniel Singleton,1995,screenwriter,https://www.wikidata.org/wiki/Q1617908#P58,famous,15493
+O-4976789,Who was the screenwriter for The Stuff?,Larry Cohen|Lawrence G. Cohen|Lawrence George Cohen,1985,screenwriter,https://www.wikidata.org/wiki/Q657008#P58,famous,15255
+O-425489,Who was the screenwriter for Look Who's Talking?,Amy Heckerling,1989,screenwriter,https://www.wikidata.org/wiki/Q1324330#P58,famous,14600
+O-2669469,Who was the screenwriter for Tanu Weds Manu?,Himanshu Sharma,2011,screenwriter,https://www.wikidata.org/wiki/Q3515359#P58,famous,14269
+O-4745741,Who was the screenwriter for Join the Club?,David Chase|David Henry Chase,2006,screenwriter,https://www.wikidata.org/wiki/Q6269022#P58,famous,14099
+O-10464,Who was the composer of Gimmie Dat?,Soundz,2010,composer,https://www.wikidata.org/wiki/Q1010523#P86,other,447
+O-4331173,Who was the composer of Hard to Say?,Dan Fogelberg|Daniel Grayling Fogelberg,1981,composer,https://www.wikidata.org/wiki/Q5655648#P86,other,920
+O-1772462,Who was the composer of La Silvia?,Antonio Vivaldi|Prete rosso|Antonio Vivarudi|Antonio Luciano Vivaldi|Vivaldi|Antonio Lucio Vivaldi|A. Vivaldis,1800,composer,https://www.wikidata.org/wiki/Q2284321#P86,other,177
+O-1531301,Who was the composer of Yare Nee Abhimani?,Hamsalekha|Naadabramha,2000,composer,https://www.wikidata.org/wiki/Q19600500#P86,other,562
+O-3807464,Who was the composer of Cue Ball Cat?,Scott Bradley|Walter Scott Bradley,1950,composer,https://www.wikidata.org/wiki/Q5192560#P86,other,70
+O-311244,Who was the composer of Die Heimkehr aus der Fremde?,Felix Mendelssohn|Felix Mendelssohn-Bartholdy|Jakob Ludwig Felix Mendelssohn Bartholdy|Mendelssohn|Mendelssohn-Bartholdy,1829,composer,https://www.wikidata.org/wiki/Q1213333#P86,other,197
+O-4527834,Who was the composer of I'm That Chick?,Mariah Carey|Mirage|Mimi|Elusive Chanteuse|Songbird Supreme|Carey,2008,composer,https://www.wikidata.org/wiki/Q5966854#P86,other,378
+O-1176799,Who was the composer of Something There?,Alan Menken|Alan Irwin Menken,1991,composer,https://www.wikidata.org/wiki/Q17093258#P86,other,576
+O-4535105,Who was the composer of I Wanna Pick You Up?,Brian Wilson|Brian Douglas Wilson,1977,composer,https://www.wikidata.org/wiki/Q5979411#P86,other,229
+O-2557590,Who was the composer of Spring Is Here?,Richard Rodgers|Richard Charles Rodgers,1938,composer,https://www.wikidata.org/wiki/Q3364737#P86,other,516
+O-1116890,Who was the composer of Thaalikaatha Kaaliamman?,Sirpy,2001,composer,https://www.wikidata.org/wiki/Q16953423#P86,other,386
+O-985634,Who was the composer of La bella dormente nel bosco?,Ottorino Respighi,1916,composer,https://www.wikidata.org/wiki/Q16268464#P86,other,226
+O-5906108,Who was the composer of That Is Pandu?,Mani Sharma|Yanamandra Venkata Subrahmanya Sharma,2005,composer,https://www.wikidata.org/wiki/Q7711211#P86,other,331
+O-314286,Who was the composer of Die Soldaten?,Bernd Alois Zimmermann,2000,composer,https://www.wikidata.org/wiki/Q1216312#P86,other,622
+O-3233491,Who was the composer of Le postillon de Lonjumeau?,Adolphe Adam|Adolphe Charles Adam|Adolphe-Charles Adam|00000146552 IPI,1850,composer,https://www.wikidata.org/wiki/Q468633#P86,other,471
+O-1377069,Who was the composer of Innalenkil Nale?,Shyam,1982,composer,https://www.wikidata.org/wiki/Q18358185#P86,other,243
+O-28772,Who was the composer of Drink the Water?,Jack Johnson|Jack Hody Johnson,2001,composer,https://www.wikidata.org/wiki/Q10268789#P86,other,104
+O-1527376,Who was the composer of Sahasame Jeevitham?,Ilaiyaraaja|Ilayaraja|Ilaya Raja|Raja,1984,composer,https://www.wikidata.org/wiki/Q19581754#P86,other,1036
+O-4584419,Who was the composer of It's Going to Take Some Time?,Carole King|Carol Joan Klein,1972,composer,https://www.wikidata.org/wiki/Q6090092#P86,other,750
+O-5369592,Who was the composer of Paddle to the Sea?,Louis Applebaum,1966,composer,https://www.wikidata.org/wiki/Q7123355#P86,other,478
+O-1180121,Who was the composer of Toy Story?,Randy Newman|Randall Stuart Newman|Randall S. Newman,1995,composer,https://www.wikidata.org/wiki/Q171048#P86,famous,120670
+O-1885066,Who was the composer of There Will Be Blood?,Jonny Greenwood|Jonathan Richard Guy Greenwood,2007,composer,https://www.wikidata.org/wiki/Q244315#P86,famous,109027
+O-3609881,Who was the composer of The Fog?,John Carpenter|John Howard Carpenter,1980,composer,https://www.wikidata.org/wiki/Q500403#P86,famous,100414
+O-6290307,Who was the composer of The Omen?,Jerry Goldsmith|Jerrald King Goldsmith,1976,composer,https://www.wikidata.org/wiki/Q836298#P86,famous,99370
+O-5534469,Who was the composer of They Live?,John Carpenter|John Howard Carpenter,1988,composer,https://www.wikidata.org/wiki/Q72909#P86,famous,90266
+O-1445728,Who was the composer of Rocky?,Bill Conti|William Conti,1976,composer,https://www.wikidata.org/wiki/Q188652#P86,famous,83985
+O-1710491,Who was the composer of The Graduate?,Dave Grusin|Robert David Grusin,1967,composer,https://www.wikidata.org/wiki/Q217627#P86,famous,79381
+O-3980535,Who was the composer of The Room?,Mladen Milicevic,2003,composer,https://www.wikidata.org/wiki/Q533383#P86,famous,64610
+O-2333790,Who was the composer of We Are the World?,Michael Jackson|The King of Pop|Michael Joe Jackson|Michael Joseph Jackson|M.J.|M. J.|King of Pop|King of Music|The King,1985,composer,https://www.wikidata.org/wiki/Q308895#P86,famous,61279
+O-284073,Who was the composer of Super Metroid?,Kenji Yamamoto,1994,composer,https://www.wikidata.org/wiki/Q1194825#P86,famous,50651
+O-252547,Who was the composer of The Piano?,Michael Nyman|Michael Laurence Nyman,1993,composer,https://www.wikidata.org/wiki/Q117315#P86,famous,47100
+O-1642787,Who was the composer of Chariots of Fire?,Vangelis|Evangelos Odysseas Papathanassiou|Vangelis O. Papathanassiou,1981,composer,https://www.wikidata.org/wiki/Q207921#P86,famous,39450
+O-362631,Who was the composer of Happy Feet?,John Powell,2006,composer,https://www.wikidata.org/wiki/Q126800#P86,famous,37705
+O-4742010,Who was the composer of Tron?,Wendy Carlos|Walter Carlos,1982,composer,https://www.wikidata.org/wiki/Q626483#P86,famous,37495
+O-3652320,Who was the composer of WarGames?,Arthur B. Rubinstein|Arthur Benjamin Rubinstein|Arthur Rubinstein,1983,composer,https://www.wikidata.org/wiki/Q504697#P86,famous,37446
+O-2472545,Who was the composer of Saw IV?,Charlie Clouser|Charles Alexander Clouser,2007,composer,https://www.wikidata.org/wiki/Q326319#P86,famous,33595
+O-4497990,Who was the composer of To Die For?,Danny Elfman|Daniel Robert Elfman,1995,composer,https://www.wikidata.org/wiki/Q590701#P86,famous,30036
+O-4743357,Who was the composer of The Sting?,Marvin Hamlisch|Marvin Frederick Hamlisch,1973,composer,https://www.wikidata.org/wiki/Q62665#P86,famous,29042
+O-1729014,Who was the composer of Star Trek: First Contact?,Jerry Goldsmith|Jerrald King Goldsmith,1996,composer,https://www.wikidata.org/wiki/Q221236#P86,famous,28689
+O-4541238,Who was the composer of Back to School?,Danny Elfman|Daniel Robert Elfman,1986,composer,https://www.wikidata.org/wiki/Q598633#P86,famous,26373
+O-4955397,Who was the composer of Dragonball Evolution?,Brian Tyler|Brian Theodore Tyler|Madsonik,2009,composer,https://www.wikidata.org/wiki/Q653303#P86,famous,25839
+O-295756,Who was the composer of 8½?,Nino Rota|Giovanni Rota|Giovanni Rota Rinaldi,1963,composer,https://www.wikidata.org/wiki/Q12018#P86,famous,25832
+O-1447370,Who was the composer of The Last Starfighter?,Craig Safan|Craig Alan Safan,1984,composer,https://www.wikidata.org/wiki/Q1888138#P86,famous,22434
+O-4674723,Who was the composer of Ever After?,George Fenton|George Richard Howe,1998,composer,https://www.wikidata.org/wiki/Q619374#P86,famous,21937
+O-2091113,Who was the composer of Götterdämmerung?,Richard Wagner|Wilhelm Richard Wagner|Wagner,1850,composer,https://www.wikidata.org/wiki/Q272029#P86,famous,21447
+O-5817172,Who was the composer of Hey Ram?,Ilaiyaraaja|Ilayaraja|Ilaya Raja|Raja,2000,composer,https://www.wikidata.org/wiki/Q760266#P86,famous,21112
+O-2603584,Who was the composer of Minnale?,Harris Jayaraj,2001,composer,https://www.wikidata.org/wiki/Q3429458#P86,famous,20498
+O-3028929,Who was the composer of Gia?,Terence Blanchard|Terence Oliver Blanchard,1998,composer,https://www.wikidata.org/wiki/Q429557#P86,famous,18643
+O-1835172,Who was the composer of Barton Fink?,Carter Burwell|Carter Benedict Burwell,1991,composer,https://www.wikidata.org/wiki/Q237215#P86,famous,17975
+O-3027994,Who was the composer of The American President?,Marc Shaiman,1995,composer,https://www.wikidata.org/wiki/Q429311#P86,famous,17607
+O-3128409,In what city was Ingvild Bryn born?,Voss,1961,place of birth,https://www.wikidata.org/wiki/Q455056#P19,other,181
+O-949248,In what city was Yugo Yoshida born?,Karatsu|Katatu,1983,place of birth,https://www.wikidata.org/wiki/Q16222552#P19,other,43
+O-2470274,In what city was Louis-Arsène Lavallée born?,Berthierville,1861,place of birth,https://www.wikidata.org/wiki/Q3260355#P19,other,86
+O-1056000,In what city was Izaskun Zubizarreta Gerendiain born?,Oiartzun,1970,place of birth,https://www.wikidata.org/wiki/Q1676120#P19,other,43
+O-4320975,In what city was Ricardo Maliandi born?,La Plata,1930,place of birth,https://www.wikidata.org/wiki/Q5642792#P19,other,36
+O-2197943,In what city was Belarmino Mario Chipongue born?,Lubango,1974,place of birth,https://www.wikidata.org/wiki/Q2894219#P19,other,50
+O-2021037,In what city was Italo Viglianesi born?,Caltagirone,1916,place of birth,https://www.wikidata.org/wiki/Q2631089#P19,other,130
+O-5751107,In what city was Shrichand Kriplani born?,Chittorgarh|Chittaurgarh|Chittor,1958,place of birth,https://www.wikidata.org/wiki/Q7503926#P19,other,234
+O-1195104,In what city was Giulio Bisegni born?,Frascati,1992,place of birth,https://www.wikidata.org/wiki/Q17183134#P19,other,247
+O-6315935,In what city was Endre Bálint born?,Budapest|Buda Pest|Buda-Pest|Budapešť|Budapesta|Budapeszt|Buda|Ofen|Budín|Budim|Budon|Pest|Pešť|Pešta|Óbuda|Alt-Ofen|Kőbánya,1914,place of birth,https://www.wikidata.org/wiki/Q852788#P19,other,72
+O-3982709,In what city was Ed Parker Jr. born?,"Glendale|Glendale, CA|Glendale, California|Glendale, California, USA",1959,place of birth,https://www.wikidata.org/wiki/Q5335255#P19,other,232
+O-2109248,In what city was Francisco Maldonado born?,Salamanca,1480,place of birth,https://www.wikidata.org/wiki/Q2742352#P19,other,198
+O-3946349,In what city was Doug Gwosdz born?,"Houston|Houston, Texas|Space City|H-Town|City of Houston|USHOU|Houston, TX",1960,place of birth,https://www.wikidata.org/wiki/Q5300527#P19,other,161
+O-2516542,In what city was María Milagros Véliz born?,Guacara,1986,place of birth,https://www.wikidata.org/wiki/Q3309955#P19,other,132
+O-5624764,In what city was Rolland Golden born?,"New Orleans|NOLA|New Orleans, Louisiana|New Orleans, LA|The Big Easy|Crescent City",1931,place of birth,https://www.wikidata.org/wiki/Q7360964#P19,other,142
+O-1797066,In what city was Valérie Létard born?,Orchies,1962,place of birth,https://www.wikidata.org/wiki/Q2321787#P19,other,125
+O-4710138,In what city was John Edward Campbell born?,Lisburn,1862,place of birth,https://www.wikidata.org/wiki/Q6231282#P19,other,160
+O-926802,In what city was Kevin Morton born?,"Norwalk|Norwalk, Connecticut|Norwalk, CT",1968,place of birth,https://www.wikidata.org/wiki/Q16200482#P19,other,269
+O-818064,In what city was Azharullah born?,Burewala,1983,place of birth,https://www.wikidata.org/wiki/Q15983427#P19,other,129
+O-3118809,In what city was Leonard Shure born?,"Los Angeles|Los Angeles, California|Pink City|The town of Our Lady the Queen of the Angels of the Little Portion|La La Land|Tinsel Town|City of Angels|City of Los Angeles|LA, California|L.A.|Double Dubuque|Los Ángeles|Los Angeles, CA",1910,place of birth,https://www.wikidata.org/wiki/Q4527906#P19,other,222
+O-2065688,In what city was Batman born?,Gotham City|Gotham,1939,place of birth,https://www.wikidata.org/wiki/Q2695156#P19,famous,193508
+O-760352,In what city was Chris Brown born?,"Tappahannock|Tappahannock, Virginia",1989,place of birth,https://www.wikidata.org/wiki/Q155700#P19,famous,151737
+O-5316162,In what city was Robert Kraft born?,"Brookline|Brookline, Massachusetts",1941,place of birth,https://www.wikidata.org/wiki/Q706686#P19,famous,85312
+O-529887,In what city was C. N. Annadurai born?,Kanchipuram|Kancheepuram,1909,place of birth,https://www.wikidata.org/wiki/Q138765#P19,famous,56779
+O-1201824,In what city was Ted Williams born?,"San Diego|San Diego, California|America's Finest City|Sandi|the birthplace of California",1918,place of birth,https://www.wikidata.org/wiki/Q172478#P19,famous,55160
+O-3868065,In what city was Steve Kerr born?,Beirut,1965,place of birth,https://www.wikidata.org/wiki/Q523630#P19,famous,51795
+O-342569,In what city was Chance the Rapper born?,"Chicago|Chicago, Illinois|The Windy City|City by the Lake|The Queen of the West|Chi-Town|Chitown|The Second City|City of Chicago|City of Broad Shoulders|Chi-Raq|Chicago, IL",1993,place of birth,https://www.wikidata.org/wiki/Q12470060#P19,famous,46633
+O-3730009,In what city was Dr. John born?,"New Orleans|NOLA|New Orleans, Louisiana|New Orleans, LA|The Big Easy|Crescent City",1941,place of birth,https://www.wikidata.org/wiki/Q511074#P19,famous,33147
+O-5308304,In what city was Wang Yaping born?,Yantai|Chefoo|Zhifu|Chi-Fu,1980,place of birth,https://www.wikidata.org/wiki/Q705626#P19,famous,18810
+O-2552479,"In what city was John Spencer-Churchill, 11th Duke of Marlborough born?",Blenheim Palace,1926,place of birth,https://www.wikidata.org/wiki/Q335796#P19,famous,13325
+O-4990707,In what city was Brian Kerwin born?,"Chicago|Chicago, Illinois|The Windy City|City by the Lake|The Queen of the West|Chi-Town|Chitown|The Second City|City of Chicago|City of Broad Shoulders|Chi-Raq|Chicago, IL",1949,place of birth,https://www.wikidata.org/wiki/Q662186#P19,famous,9451
+O-1411599,In what city was Marnus Labuschagne born?,Klerksdorp,1994,place of birth,https://www.wikidata.org/wiki/Q18637614#P19,famous,9376
+O-5371008,In what city was Nikolai Kinski born?,"Paris|City of Light|Paris, France",1976,place of birth,https://www.wikidata.org/wiki/Q712449#P19,famous,8870
+O-2095345,In what city was Julee Cruise born?,"Creston|Creston, Iowa",1956,place of birth,https://www.wikidata.org/wiki/Q272496#P19,famous,8179
+O-1566943,In what city was Yuriy Vernydub born?,Zhytomyr|Zhitomir|Žytómyr|Žitómir|Żytomierz|Žitomir,1966,place of birth,https://www.wikidata.org/wiki/Q1992161#P19,famous,7397
+O-516959,In what city was Trae tha Truth born?,"Houston|Houston, Texas|Space City|H-Town|City of Houston|USHOU|Houston, TX",1980,place of birth,https://www.wikidata.org/wiki/Q1378825#P19,famous,5856
+O-633894,In what city was Zara Turner born?,"Belfast|Béal Feirste|Beal Feirste|Belfast, Ireland",1968,place of birth,https://www.wikidata.org/wiki/Q147668#P19,famous,5569
+O-729239,In what city was Jean Arp born?,Strasbourg|Straßburg|Strassburg|Schdroosburi|Strossburi|Strossburig|Strosburi,1886,place of birth,https://www.wikidata.org/wiki/Q153739#P19,famous,5307
+O-648601,In what city was Richie Ashburn born?,"Tilden|Tilden, Nebraska",1927,place of birth,https://www.wikidata.org/wiki/Q1489089#P19,famous,5130
+O-2996059,In what city was Lucia de Berk born?,The Hague|Den Haag|'s-Gravenhage|Haag,1961,place of birth,https://www.wikidata.org/wiki/Q41805#P19,famous,4872
+O-2260300,In what city was Edward Drinker Cope born?,"Philadelphia|Philly|City of Brotherly Love|Cradle of Liberty|Philadelphia, Pennsylvania|City of Philadelphia|Philadelphia, PA",1840,place of birth,https://www.wikidata.org/wiki/Q298933#P19,famous,4752
+O-5432259,In what city was Peter Philpott born?,"Manly|Manly, New South Wales|Manly, New South Wales, Australia",1934,place of birth,https://www.wikidata.org/wiki/Q7176385#P19,famous,4354
+O-6414075,In what city was Charles Joseph Bonaparte born?,"Baltimore|Baltimore, Maryland|City of Baltimore|Baltimore City|Charm City|B more",1851,place of birth,https://www.wikidata.org/wiki/Q919015#P19,famous,3831
+O-323522,In what city was Diotima of Mantinea born?,Mantineia|Mantinia|Ancient Mantineia,-450,place of birth,https://www.wikidata.org/wiki/Q1227107#P19,famous,3744
+O-1323570,In what city was Ko Wen-je born?,Hsinchu|Xinzhu,1959,place of birth,https://www.wikidata.org/wiki/Q18113714#P19,famous,3585
+O-2743141,In what city was Rahi Masoom Raza born?,Ghazipur|Ghazeepore|Gauspur|Ghazipour|Gadjipur|Ghazipoor|Gazipoor,1925,place of birth,https://www.wikidata.org/wiki/Q3631305#P19,famous,2930
+O-4666767,In what city was Joanna Elisabeth of Holstein-Gottorp born?,Gottorf Castle,1712,place of birth,https://www.wikidata.org/wiki/Q61826#P19,famous,2796
+O-2245900,In what city was Afonso II of Portugal born?,Coimbra|Coimbra Municipality,1185,place of birth,https://www.wikidata.org/wiki/Q296463#P19,famous,2551
+O-3093988,In what city was Parnelli Jones born?,"Texarkana|Texarkana, Arkansas",1933,place of birth,https://www.wikidata.org/wiki/Q445817#P19,famous,2519
+O-3738444,In what city was Jaswant Singh of Marwar born?,Jodhpur,1626,place of birth,https://www.wikidata.org/wiki/Q5117540#P19,famous,2478
+O-6290198,Who is the father of Princess Tōchi?,Temmu|Emperor Temmu|Tenmu-tennō|Tenmu|Emperor Tenmu,648,father,https://www.wikidata.org/wiki/Q836214#P22,other,330
+O-2107310,Who is the father of Sophie of Legnica?,"Frederick II of Legnica|Great of Legnica|Frederick II, Duke of Legnica|Friedrich II Herzog von Liegnitz",1525,father,https://www.wikidata.org/wiki/Q274025#P22,other,395
+O-1705833,Who is the father of Muiz ud din Qaiqabad?,Nasiruddin Bughra Khan,1269,father,https://www.wikidata.org/wiki/Q2168115#P22,other,4414
+O-4577817,Who is the father of Isaac Bowman?,George Bowman,1757,father,https://www.wikidata.org/wiki/Q6076080#P22,other,206
+O-2823622,Who is the father of Aun?,Jorund|Jörundr,509,father,https://www.wikidata.org/wiki/Q3773422#P22,other,639
+O-2562869,Who is the father of Ariarathes V of Cappadocia?,Ariarathes IV of Cappadocia,-200,father,https://www.wikidata.org/wiki/Q337108#P22,other,389
+O-2498126,Who is the father of Marguerite de Rothschild?,Mayer Carl von Rothschild,1855,father,https://www.wikidata.org/wiki/Q3290795#P22,other,365
+O-4161739,Who is the father of Frederick Converse Beach?,Alfred Ely Beach,1848,father,https://www.wikidata.org/wiki/Q5497568#P22,other,117
+O-5054345,Who is the father of Frederick Jagiellon?,Casimir IV Jagiellon,1468,father,https://www.wikidata.org/wiki/Q673151#P22,other,241
+O-3496944,Who is the father of Seol Chong?,Wonhyo|Won-ho,655,father,https://www.wikidata.org/wiki/Q490448#P22,other,307
+O-5826158,"Who is the father of Thomas Fane, 8th Earl of Westmorland?",Henry Fane of Brympton|Henry Fane of Bristol|Henry Fane,1701,father,https://www.wikidata.org/wiki/Q7611529#P22,other,487
+O-2442431,Who is the father of Pierre Guillaumat?,Adolphe Guillaumat|Marie Louis Adolphe Guillaumat,1909,father,https://www.wikidata.org/wiki/Q321203#P22,other,244
+O-6329034,Who is the father of Bill Haas?,Jay Haas,1982,father,https://www.wikidata.org/wiki/Q862166#P22,other,1498
+O-5695439,Who is the father of Sarfaraz Khan?,Shuja-ud-Din Muhammad Khan|Mirza Shuja ud-din Muhammad Khan,1700,father,https://www.wikidata.org/wiki/Q7423869#P22,other,2239
+O-5652312,Who is the father of Ruth Cleveland?,Grover Cleveland|Grover Cleveland Jr.|Stephen Grover Cleveland|Stephen Grover Cleveland Jr.|S. Grover Cleveland|Stephen G. Cleveland|President Cleveland,1891,father,https://www.wikidata.org/wiki/Q7382923#P22,other,3650
+O-3309223,Who is the father of Amber Marks?,Howard Marks|Dennis Howard Marks|Mr Nice|Marco Polo|D. H. Marks|Albi|Mr Tetley|Not|Mr McCarhy|41526-004 all,1977,father,https://www.wikidata.org/wiki/Q4741272#P22,other,939
+O-1609087,Who is the father of Reu?,Peleg,-1973,father,https://www.wikidata.org/wiki/Q2040793#P22,other,3544
+O-600259,Who is the father of Sergei Sedov?,Leon Trotsky|N. Trotsky|Lev Bronstein|Lev Davidovich Bronshtein|Lev Davidovich Bronstein|Leon Trotski,1908,father,https://www.wikidata.org/wiki/Q1456019#P22,other,2598
+O-3128371,Who is the father of Eleanor of Scotland?,"James I of Scotland|James I, King of Scots|James I",1427,father,https://www.wikidata.org/wiki/Q455044#P22,other,972
+O-706914,Who is the father of Béla IV of Hungary?,Andrew II of Hungary,1206,father,https://www.wikidata.org/wiki/Q152370#P22,other,5088
+O-1762842,Who is the father of Donald Trump?,"Fred Trump|Frederick Christ Trump|Fred Christ Trump|Frederick Trump|Frederick Christ Trump, Jr.|Frederick Trump, Jr.|Fred Christ Trump, Jr.",1946,father,https://www.wikidata.org/wiki/Q22686#P22,famous,15101521
+O-1668604,Who is the father of Brandon Lee?,Bruce Lee|Lee Jun-fan,1965,father,https://www.wikidata.org/wiki/Q211462#P22,famous,1452516
+O-6515624,Who is the father of Elizabeth II?,"George VI|Albert Frederick Arthur George|King George VI|Albert Windsor|Albert Frederick Arthur George Windsor|George Windsor|Albert|Bertie|Prince Albert, Duke of York",1926,father,https://www.wikidata.org/wiki/Q9682#P22,famous,1291432
+O-2155468,Who is the father of Michael Jackson?,Joe Jackson|Joseph Walter Jackson,1958,father,https://www.wikidata.org/wiki/Q2831#P22,famous,753723
+O-1408084,Who is the father of Kim Kardashian?,Robert Kardashian|Robert George Kardashian|Rob Kardashian,1980,father,https://www.wikidata.org/wiki/Q186304#P22,famous,707111
+O-110614,Who is the father of Dwayne Johnson?,Rocky Johnson|Wayde Douglas Bowles|Sweet Ebony Diamond,1972,father,https://www.wikidata.org/wiki/Q10738#P22,famous,636668
+O-6516245,"Who is the father of Diana, Princess of Wales?","John Spencer, 8th Earl Spencer|John Spencer|Edward John Spencer, 8th Earl Spencer",1961,father,https://www.wikidata.org/wiki/Q9685#P22,famous,527244
+O-6297091,Who is the father of Alexander the Great?,Philip II of Macedon|King of Macedonia Filippo II|King of Macedonia Philippos II|King of Macedonia Philip II|King of Macedonia Filip II|King of Macedonia Philippus II|Philip of Macedon,-355,father,https://www.wikidata.org/wiki/Q8409#P22,famous,394950
+O-6400080,Who is the father of Abraham Lincoln?,Thomas Lincoln,1809,father,https://www.wikidata.org/wiki/Q91#P22,famous,394926
+O-412570,"Who is the father of Mary, Queen of Scots?",James V of Scotland|James Stewart|James V|Goodman of Ballengeich,1542,father,https://www.wikidata.org/wiki/Q131412#P22,famous,304392
+O-1163745,Who is the father of Nancy Pelosi?,"Thomas D'Alesandro, Jr.|Thomas Ludwig John D'Alesandro Jr.",1940,father,https://www.wikidata.org/wiki/Q170581#P22,famous,240383
+O-1822049,Who is the father of Selena Quintanilla?,"Abraham Quintanilla,|Abraham Isaac Quintanilla",1971,father,https://www.wikidata.org/wiki/Q23543#P22,famous,234014
+O-2069076,Who is the father of Melora Hardin?,Jerry Hardin,1967,father,https://www.wikidata.org/wiki/Q269901#P22,famous,215189
+O-1657474,Who is the father of Wayne Gretzky?,Walter Gretzky,1961,father,https://www.wikidata.org/wiki/Q209518#P22,famous,210751
+O-392271,"Who is the father of John, King of England?",Henry II of England|Henry Curtmantle|Henry FitzEmpress|Henry Plantagenet|Henry II|King of England Henry II|Henry of Anjou|King Henry II of England|King Henry II,1166,father,https://www.wikidata.org/wiki/Q129308#P22,famous,189191
+O-5473227,Who is the father of Joan of Arc?,Jacques d'Arc,1412,father,https://www.wikidata.org/wiki/Q7226#P22,famous,181930
+O-3148563,Who is the father of King Arthur?,Uther Pendragon,500,father,https://www.wikidata.org/wiki/Q45792#P22,famous,176470
+O-3026511,Who is the father of Krishna?,Vasudeva,-3227,father,https://www.wikidata.org/wiki/Q42891#P22,famous,164554
+O-6166697,Who is the father of James VI and I?,"Henry Stuart, Lord Darnley|Henry Stuart|Lord Darnley",1566,father,https://www.wikidata.org/wiki/Q79972#P22,famous,151391
+O-5489997,Who is the father of Mark Twain?,John Marshall Clemens,1835,father,https://www.wikidata.org/wiki/Q7245#P22,famous,146014
+O-6395978,Who is the father of Moses?,Amram|Imran|Amran,-2000,father,https://www.wikidata.org/wiki/Q9077#P22,famous,131794
+O-444186,Who is the father of Johann Sebastian Bach?,Johann Ambrosius Bach,1685,father,https://www.wikidata.org/wiki/Q1339#P22,famous,120538
+O-4483945,Who is the father of Lily Allen?,Keith Allen|Keith Philip George Allen|Keith Howell Charles Allen,1985,father,https://www.wikidata.org/wiki/Q58735#P22,famous,98451
+O-3181355,Who is the father of Rand Paul?,"Ron Paul|Ronald Ernest ""Ron"" Paul|Ronald Ernest Paul|Paul, Ronald Ernest|Paul, Ron",1963,father,https://www.wikidata.org/wiki/Q463557#P22,famous,98029
+O-2602746,Who is the father of Alexander Graham Bell?,Alexander Melville Bell,1847,father,https://www.wikidata.org/wiki/Q34286#P22,famous,94860
+O-1164239,Who is the father of T. E. Lawrence?,"Sir Thomas Chapman, 7th Baronet|Thomas Chapman",1888,father,https://www.wikidata.org/wiki/Q170596#P22,famous,93936
+O-3144557,Who is the father of David Cassidy?,Jack Cassidy,1950,father,https://www.wikidata.org/wiki/Q457306#P22,famous,88800
+O-2567212,Who is the father of Bertrand Russell?,"John Russell, Viscount Amberley|Viscount Amberley",1872,father,https://www.wikidata.org/wiki/Q33760#P22,famous,85602
+O-910189,Who is the father of Charles Lindbergh?,Charles August Lindbergh|Charles A. Lindbergh,1902,father,https://www.wikidata.org/wiki/Q1618#P22,famous,81718
+O-4019380,Who is the father of Elizabeth Cheney?,"Dick Cheney|Richard Bruce Cheney|Richard Cheney|Richard Bruce ""Dick"" Cheney",1966,father,https://www.wikidata.org/wiki/Q5362573#P22,famous,79365
+O-2865292,Who is the mother of Lincoln Stedman?,Myrtle Stedman,1901,mother,https://www.wikidata.org/wiki/Q3832582#P25,other,147
+O-2049193,Who is the mother of Tridu Songtsen?,Khri ma lod|Thrimalö,670,mother,https://www.wikidata.org/wiki/Q2666817#P25,other,332
+O-1989302,"Who is the mother of Trojden I, Duke of Masovia?",Gaudemunda of Lithuania|Gaudemunda Sophia,1284,mother,https://www.wikidata.org/wiki/Q2593286#P25,other,290
+O-4330249,Who is the mother of Harald Molander?,Karin Molander,1909,mother,https://www.wikidata.org/wiki/Q5653884#P25,other,115
+O-3024065,Who is the mother of Maria Alekseyevna of Russia?,Maria Miloslavskaya,1660,mother,https://www.wikidata.org/wiki/Q4281643#P25,other,181
+O-3330110,Who is the mother of Andrew Montour?,Isabelle Montour|Madame Montour|Élisabeth Couc,1725,mother,https://www.wikidata.org/wiki/Q4758052#P25,other,387
+O-3542018,Who is the mother of Malin Berghagen?,Lill-Babs|Barbro Margareta Svensson,1966,mother,https://www.wikidata.org/wiki/Q4938478#P25,other,346
+O-1504288,Who is the mother of Princess Marie Gabriele of Luxembourg?,"Charlotte, Grand Duchess of Luxembourg|Grand Duchess Charlotte of Luxembourg|Charlotte I|Charlotte",1925,mother,https://www.wikidata.org/wiki/Q1943454#P25,other,284
+O-1861180,Who is the mother of Christiane Sehested?,Kirsten Munk|Christine Munk,1626,mother,https://www.wikidata.org/wiki/Q2411396#P25,other,267
+O-3555956,Who is the mother of Signe Hebbe?,Wendela Hebbe,1837,mother,https://www.wikidata.org/wiki/Q4953051#P25,other,156
+O-6366281,"Who is the mother of Constantine I, King of Armenia?","Keran, Queen of Armenia",1277,mother,https://www.wikidata.org/wiki/Q888130#P25,other,161
+O-5178965,"Who is the mother of Hermann II, Landgrave of Thuringia?",Elizabeth of Hungary|Saint Elizabeth|Saint Elizabeth of Hungary|Elisabetta d'Ungheria|Isabel de la Casa de los Arpaád|Erszébet Magyarorszaági|Sankt Elisabeth Von Ungarn|Elisabeth of Thuringia|Ersebeth|Arpádházi Szent Erzsébet|Sankt Elisabeth von Ungarn|Zent Ersebeth|Isabel de la Casa de los Arpaad|Erszebet Magyarorszaagi|Arpadhazi Szent Erzsebet,1222,mother,https://www.wikidata.org/wiki/Q68575#P25,other,269
+O-3299617,Who is the mother of Allison Hirschlag?,Julia Barr|Julia Rose Buchheit,1984,mother,https://www.wikidata.org/wiki/Q4732760#P25,other,358
+O-5733282,Who is the mother of Sophie Gurney?,Gwen Raverat|Gwendolen Mary Darwin|Miss Gwendoline Darwin|Gwendolen Mary Raverat|Gwendolen Raverat|Gwendoline Raverat|Miss Gwendolen Darwin|Mrs. Raverat|Gwen Darwin,1919,mother,https://www.wikidata.org/wiki/Q7484972#P25,other,293
+O-6460541,"Who is the mother of Sancho, Count of Provence?",Petronilla of Aragon,1161,mother,https://www.wikidata.org/wiki/Q940156#P25,other,362
+O-6515626,Who is the mother of Elizabeth II?,Queen Elizabeth The Queen Mother|Elizabeth Bowes-Lyon|The Queen Mother|Elizabeth Angela Marguerite Bowes-Lyon|Queen Consort Elizabeth|Lady Elizabeth Bowes-Lyon|The Queen Mum,1926,mother,https://www.wikidata.org/wiki/Q9682#P25,famous,1291432
+O-2155469,Who is the mother of Michael Jackson?,Katherine Jackson|Kattie B. Screws|Katherine Scruse|Katherine Esther Scruse|Katherine Esther Jackson,1958,mother,https://www.wikidata.org/wiki/Q2831#P25,famous,753723
+O-5815002,Who is the mother of Barack Obama?,Ann Dunham|Stanley Ann Dunham|Ann Obama|Ann Soetoro|Ann Sutoro|S. Ann Dunham|Dr. Stanley Ann Obama,1961,mother,https://www.wikidata.org/wiki/Q76#P25,famous,592684
+O-6467349,Who is the mother of Queen Victoria?,"Princess Victoria of Saxe-Coburg-Saalfeld|Victoria of Saxe-Coburg-Saalfeld|Victoria, Duchess of Kent|Marie Luise Viktoria|Marie Louise Victoire|Marie Luise Viktoria of Saxe-Coburg-Saalfeld|Princess Marie Luise Viktoria of Saxe-Coburg-Saalfeld|Victoria, Princess of Leinengen|Princess Victoria, Duchess of Kent and Strathearn",1819,mother,https://www.wikidata.org/wiki/Q9439#P25,famous,554097
+O-2142170,Who is the mother of George VI?,"Mary of Teck|Victoria Mary Augusta Louise Olga Pauline Claudine Agnes|Queen Mary of the United Kingdom|Mary, Queen of the United Kingdom|Mary, Queen consort of the United Kingdom|Princess Victoria Mary of Teck|Princess Victoria Mary Augusta Louise Olga Pauline Claudine Agnes of Teck|Victoria Mary of Teck|Victoria Mary Augusta Louise Olga Pauline Claudine Agnes of Teck|Princess May of Teck|May of Teck|Mary, Queen of the United Kingdom, Empress of India",1895,mother,https://www.wikidata.org/wiki/Q280856#P25,famous,420204
+O-6297092,Who is the mother of Alexander the Great?,Olympias|Olympiada Anayka,-355,mother,https://www.wikidata.org/wiki/Q8409#P25,famous,394950
+O-6400081,Who is the mother of Abraham Lincoln?,Nancy Hanks Lincoln|Nancy Lincoln|Nancy Hanks,1809,mother,https://www.wikidata.org/wiki/Q91#P25,famous,394926
+O-3786129,Who is the mother of Napoleon?,Letizia Bonaparte|Maria Letizia Bonaparte|Maria Letizia Buonaparte|Maria Letizia Ramolino|Madame Mère|Laetitia Bonaparte|Letizia Ramallo|Letizia Ramolino|Maria-Letizia Buonaparte,1769,mother,https://www.wikidata.org/wiki/Q517#P25,famous,384540
+O-1782515,Who is the mother of George Washington?,Mary Ball Washington|Mary Ball|Mary Washington,1732,mother,https://www.wikidata.org/wiki/Q23#P25,famous,350454
+O-1633965,Who is the mother of George W. Bush?,Barbara Bush|Barbara Pierce Bush|Barbara Pierce,1946,mother,https://www.wikidata.org/wiki/Q207#P25,famous,311254
+O-6493088,Who is the mother of Amitabh Bachchan?,Teji Bachchan|Teji Harivansh Rai Srivastava Bachchan,1942,mother,https://www.wikidata.org/wiki/Q9570#P25,famous,306074
+O-1085503,Who is the mother of Edgar Allan Poe?,Eliza Poe,1809,mother,https://www.wikidata.org/wiki/Q16867#P25,famous,287843
+O-293869,Who is the mother of Cher?,Georgia Holt|Jackie Jean Crouch|Georgia Pelham|Georgia LaPiere,1946,mother,https://www.wikidata.org/wiki/Q12003#P25,famous,281641
+O-3081622,Who is the mother of Sean Penn?,Eileen Ryan,1960,mother,https://www.wikidata.org/wiki/Q44221#P25,famous,271420
+O-6467777,Who is the mother of Gautama Buddha?,Maya,-500,mother,https://www.wikidata.org/wiki/Q9441#P25,famous,270891
+O-263653,Who is the mother of Thomas Jefferson?,Jane Randolph Jefferson,1743,mother,https://www.wikidata.org/wiki/Q11812#P25,famous,254256
+O-3198580,Who is the mother of Rekha?,Pushpavalli|Kandala Venkata Pushpavalli Tayaramma,1954,mother,https://www.wikidata.org/wiki/Q465826#P25,famous,244093
+O-3148564,Who is the mother of King Arthur?,Igraine|Eigyr,500,mother,https://www.wikidata.org/wiki/Q45792#P25,famous,176470
+O-3026512,Who is the mother of Krishna?,Devaki,-3227,mother,https://www.wikidata.org/wiki/Q42891#P25,famous,164554
+O-2765337,Who is the mother of Aung San Suu Kyi?,Khin Kyi,1945,mother,https://www.wikidata.org/wiki/Q36740#P25,famous,127882
+O-1547299,Who is the mother of Al Gore?,Pauline LaFon Gore,1948,mother,https://www.wikidata.org/wiki/Q19673#P25,famous,121399
+O-6165746,Who is the mother of Ivan IV Vasilyevich?,Elena Glinskaya|Yelena Vasilyevna Glinskaya,1530,mother,https://www.wikidata.org/wiki/Q7996#P25,famous,98033
+O-2465832,"Who is the mother of Charles V, Holy Roman Emperor?",Joanna of Castile|Joanna|Joanna the Mad|Juana of Castile|Juana la Loca|Juana I of Castile and Aragon|Juana I of Aragon|Joanna I of Castile and Aragon|Joanna I of Aragon,1500,mother,https://www.wikidata.org/wiki/Q32500#P25,famous,96101
+O-6284015,Who is the mother of Edward VI of England?,Jane Seymour,1537,mother,https://www.wikidata.org/wiki/Q83229#P25,famous,90629
+O-2925031,Who is the mother of Alī ibn Abī Ṭālib?,Fatimah bint Asad,570,mother,https://www.wikidata.org/wiki/Q39619#P25,famous,90064
+O-2567213,Who is the mother of Bertrand Russell?,"Katharine Russell, Viscountess Amberley",1872,mother,https://www.wikidata.org/wiki/Q33760#P25,famous,85602
+O-5631335,Who is the mother of Ronan Farrow?,Mia Farrow|Maria de Lourdes Villiers-Farrow,1987,mother,https://www.wikidata.org/wiki/Q7365461#P25,famous,76944
+O-1809868,"Who is the mother of Mary, Princess Royal and Countess of Harewood?","Mary of Teck|Victoria Mary Augusta Louise Olga Pauline Claudine Agnes|Queen Mary of the United Kingdom|Mary, Queen of the United Kingdom|Mary, Queen consort of the United Kingdom|Princess Victoria Mary of Teck|Princess Victoria Mary Augusta Louise Olga Pauline Claudine Agnes of Teck|Victoria Mary of Teck|Victoria Mary Augusta Louise Olga Pauline Claudine Agnes of Teck|Princess May of Teck|May of Teck|Mary, Queen of the United Kingdom, Empress of India",1897,mother,https://www.wikidata.org/wiki/Q233913#P25,famous,76000
+O-4146112,Who is the mother of Vajiralongkorn?,Sirikit|Sirikit Kitiyakara,1952,mother,https://www.wikidata.org/wiki/Q548733#P25,famous,74973
+O-2173537,Who is the mother of Alessandra Mussolini?,Anna Maria Villani Scicolone|Maria Scicolone|Maria Villani Scicolone,1962,mother,https://www.wikidata.org/wiki/Q285543#P25,famous,70267
+O-220404,Who is the mother of Princess Kako of Akishino?,"Kiko, Princess Akishino|Princess Akishino|Princess Kiko|Princess Kiko of Akishino",1994,mother,https://www.wikidata.org/wiki/Q1152111#P25,famous,62130
+O-695491,Who is the mother of Paul I of Russia?,Catherine II of Russia|Ekaterina Alexeyevna|Sophie Friederike Auguste von Anhalt-Zerbst|Empress Catherine II|Екатерина II Великая|Czarina of Russia Catherine II|Empress of Russia Catherine II|Catherine II|Ekaterina II of Russia|Catherine the Great,1754,mother,https://www.wikidata.org/wiki/Q15189#P25,famous,57543
+O-4409386,Who is the mother of Queen Marie of Romania?,Grand Duchess Maria Alexandrovna of Russia,1875,mother,https://www.wikidata.org/wiki/Q57666#P25,famous,54399
+O-6464294,Who is the mother of Mahavira?,Trishala,-598,mother,https://www.wikidata.org/wiki/Q9422#P25,famous,50616
+O-3041936,Who is the mother of Mikheil Saakashvili?,Giuli Alasania|Giuli Givievna Alasania,1967,mother,https://www.wikidata.org/wiki/Q43330#P25,famous,43350
