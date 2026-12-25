@@ -1,6 +1,6 @@
 # Choosing the small modern model (25 Dec 2026)
 
-**Status: SmolLM2-1.7B recommended, waiting for approval. Nothing downloaded.**
+**Status: SmolLM2-1.7B approved, downloaded and tested on 25 Dec 2026.** Version effd688a1292; file fingerprint matches Hugging Face. Answers Paris, peak 3.44 GB of GPU memory for one question. Its tokenizer adds no start token (DatedGPT's does), so do not assume one when saving states.
 
 The plan asks for 1 to 2 billion parameters, a base version and an official release date. It also has to know enough facts and fit a 4 GB graphics card.
 
