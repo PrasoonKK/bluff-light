@@ -1,0 +1,10 @@
+# Stays on this computer: tools, downloaded models, large data
+.venv/
+.cache/
+models/
+states/*
+!states/.gitkeep
+__pycache__/
+# Secrets
+.env
+*.token
