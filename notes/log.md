@@ -11,3 +11,4 @@
 - Tested each with "What is the capital of France?" (analysis/check_models.py). All six run, answer Paris, have the start token, and peak at 2.75 GB of GPU memory. No yearly event was asked.
 - Read the DatedGPT paper in full (notes/paper-notes.md). Licence not stated; whether models saw earlier years is ambiguous. Plan unchanged.
 - Read the familiarity paper in full (notes/paper-notes.md). No dated models or staircase in it. Plan unchanged.
+- Read the internal-signals and training-exposure papers in full (notes/paper-notes.md). All four Phase 0 papers are done; none has our design. Plan unchanged.

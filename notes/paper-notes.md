@@ -39,5 +39,43 @@
 - Invented things (Day 1) should look like real ones in length and spelling, or the comparison finder may learn spelling.
 - Yearly questions pair a familiar name with a new year, so a familiarity finder may stay quiet on them.
 - Several-answer agreement is a strong rival; Phase 3 and Phase 5 already include it.
-## 3. Internal-signals paper (2610.04512): not read yet
-## 4. Training-exposure paper (2611.40760): selected pages only so far
+## 3. Internal-signals paper (2610.04512v2), read in full 25 Dec 2026 (figures through captions and tables only)
+
+**What it does.** Asks whether internal states know more than the model's own answer. 12 models, 1.2B to 14.8B, one of them a base model. Four-option multiple choice. A "correctness direction" is built from 50 labelled questions and compared with letting the model pick A, B, C or D.
+
+**Results**
+- On three knowledge tests the internal direction lost to the model's own answer in all 36 comparisons, by 3.4 to 26.0 points.
+- A logistic regression did no better on average. With 200 questions the average gap was still 8.2 to 12.8 points.
+- The direction did beat scoring the answer text by its probability in 34 of 36, so a weak comparison would have made it look good.
+- On TruthfulQA the direction won in 11 of 12 models, by up to 41.3 points, but most of that came from the answer text alone.
+- The smallest model (1.2B) was weak: 31.3% on MMLU with the direction, where guessing gives 25%.
+
+**What it did not test.** It reads the state after a candidate answer. It says it did not test free writing, or whether one answer's score can be compared across different questions. We read before the answer and compare across questions, so it does not settle our case.
+
+**What it means for us (our inference)**
+- The strongest warning so far that the light may be plain confidence. The Day 6 and Phase 3 confidence checks matter, and the confidence measure must be a strong one.
+- Small models gave weak signals, and 50 examples gave an unstable direction on MMLU. The plan's 40 of each is a minimum; more is safer.
+- Shuffled-label finders should also repeat the layer choice. Here that alone lifted them to 33% and 39% on two tests, against 25% for guessing.
+
+## 4. Training-exposure paper (2611.40760v2), read in full 25 Dec 2026 (figures through captions and tables only)
+
+**What it does.** Teaches Qwen3-0.6B invented biographies (1,000 people taught, others held back). Then trains small classifiers on its internal states to predict "taught", "not taught" or "mixed", and whether the reply is reliable.
+
+**Results**
+- The model got all 384 sampled training questions right after five rounds.
+- From the question alone, taught/not taught/mixed was predicted with 67% to 72% accuracy. Always guessing one class gives 40%.
+- On open questions, our format, this was much weaker: macro-F1 35% to 52%.
+- Judging the reply after seeing it: macro-F1 74% to 78%, against 40% from the text alone.
+
+**Overlap with our Phase 4.** Both teach facts and look for a trace inside. The differences:
+- Its classifiers are trained on taught and untaught examples. Ours is frozen beforehand and never sees them.
+- It has no before-and-after comparison, and no group taught false answers.
+- It uses one small model, no dated models and no staircase.
+
+**What it means for us (our inference)**
+- It is the closest paper to planted memory, so cite it there. Our frozen finder and false-fact group are the new parts.
+- Its recall check reused training questions. Our 80% rule on new wordings is stricter; keep it.
+- Some held-back names and values could appear in its training text as false statements. Our untaught answers must not appear in any training sentence.
+
+## Phase 0 reading: done
+None of the four papers has our design.
