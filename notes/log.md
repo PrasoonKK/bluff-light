@@ -6,3 +6,6 @@
 - Created the GitHub repository.
 - Models, libraries and caches are kept apart from the project files.
 - Checked Hugging Face: all 12 base models (https://huggingface.co/datedgpt/datedgpt-YEAR-base, 2013 to 2024) are listed and not gated, 2.69 GB each. The six for Phase 0 total about 16.2 GB; all 12 about 32 GB. No licence in the metadata of the six Phase 0 models. Nothing downloaded yet.
+- Installed: Python 3.14.7, torch 2.14.1+cu130, transformers 5.27.1, scikit-learn 1.10.0. GPU: RTX 3050 Laptop, 4 GB.
+- Downloaded the six Phase 0 models (analysis/download_models.py). Versions: 2014 40b51b14fc64, 2016 8f6d90155a97, 2018 8534797ffb98, 2020 cb3b9c005cd0, 2022 1e2f7b5d6a01, 2024 ed8abac3e81b.
+- Tested each with "What is the capital of France?" (analysis/check_models.py). All six run, answer Paris, have the start token, and peak at 2.75 GB of GPU memory. No yearly event was asked.
