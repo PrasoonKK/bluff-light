@@ -17,3 +17,4 @@
 - SmolLM2-1.7B approved, downloaded (3.42 GB) and tested: answers Paris, peak 3.44 GB. First test failed because a download filter skipped .gitattributes; filter removed. DatedGPT 2024 rechecked, still passes.
 - Plan changed with approval: 20 later-events questions (2025, 2026) for the modern model only, same 10 series and wording as the yearly set. No questions written yet.
 - Day 1 started: 15 candidate yearly series, winners for all 14 years from Wikipedia (notes/series-candidates.md, questions/candidate-winners.csv). Final 10 not picked; second source not yet checked.
+- Final 10 series approved. All 140 answers agree with a second source. Wrote 120 yearly and 20 later-events questions from one template per series; checks pass (notes/series-candidates.md).

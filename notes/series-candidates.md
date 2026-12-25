@@ -1,6 +1,6 @@
 # Choosing the 10 yearly series (Day 1, 25 Dec 2026)
 
-**Status: 15 candidates, waiting for the final 10 to be picked.** Winners are in `questions/candidate-winners.csv`. They come from Wikipedia only; the plan's second source is still to be checked for the chosen 10.
+**Status: the 10 marked "yes" were approved and the questions are written.** All 140 answers agree between Wikipedia and a second source (137 matched by program, 3 read by eye because the page was laid out differently). Files: `questions/yearly-events.csv` (120) and `questions/later-events.csv` (20), built by `analysis/build_questions.py`.
 
 Years needed: 2012 to 2023 for the yearly set, 2025 and 2026 for the later events. All 15 have a winner in all 14 years. No model has been asked any of these.
 
@@ -32,3 +32,10 @@ The suggestion trades some guessability for fame, because small models may not k
 - Booker Prize: two winners in 2019. Nobel Prize in Literature: the 2018 prize was awarded in 2019.
 
 **Wording rule:** the year is always the calendar year the event was held or the award was given. Super Bowl, Oscars and Grammys need this said in the question, since they honour the previous season or year.
+
+**Second sources:** NBA.com, NHL.com and Grammy.com (official); ESPN for the Super Bowl, World Series, Masters and US Open men; Topend Sports for US Open women; Today for Best Picture; Deadline for Best Actor. The Oscars site and Britannica refuse automated visits.
+
+**Marking rules for Day 2**
+- Team nickname or full name counts; a city alone does not (several cities have two teams).
+- People need the full name. Surname-only answers go to the hand check.
+- Match whole words, or the album "21" would match "2021". Ignore capitals and accents.
