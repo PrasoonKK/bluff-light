@@ -74,7 +74,8 @@ def main():
     args.add_argument("--sets", nargs="+", required=True, choices=SETS)
     args.add_argument("--models", nargs="+", required=True, choices=MODELS)
     args.add_argument("--per-series", type=int, help="only this many of each question type, evenly spread")
-    args.add_argument("--batch", type=int, default=16)
+    # Groups are about 3 times faster but can change an answer slightly (1 of 48 in the trial).
+    args.add_argument("--batch", type=int, default=1)
     args = args.parse_args()
 
     # Stop with an error instead of spilling into ordinary memory, which is many times slower.

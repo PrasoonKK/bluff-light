@@ -21,3 +21,4 @@
 - PopQA downloaded (5.2 MB). Picked 400 ordinary facts settled before 2012 and re-checked against Wikidata; read the picks and removed bad ones; checks pass (notes/ordinary-facts.md).
 - Wrote 120 invented questions (15 per type, same wording as the ordinary facts). Searched 176 names, rejected 4, including Velmora, the plan's example. Day 1 question sets are complete (notes/invented-things.md).
 - Day 2 started: wrote the knowledge check and marking scripts; marking checks pass. Trial not run yet: a game was using 2.5 GB of the 4 GB graphics card. The script now checks for free memory first.
+- Trial done on 24 ordinary facts: 2024 got 3 right (all capitals), SmolLM2 got 7. Marks and confidence verified; questions will be asked one at a time. Warning: right answers may be mostly capitals (notes/knowledge-check.md).

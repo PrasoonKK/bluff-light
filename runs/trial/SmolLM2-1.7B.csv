@@ -1,0 +1,25 @@
+﻿id,set,series,year,question,accepted_answers,answer,right,look,confidence,tokens,model,version
+O-1924631,ordinary-facts,capital,2011,What is the capital of Achaea Regional Unit?,Patras|Patra|Patrai,Patras,1,0,-0.5652,2,SmolLM2-1.7B,effd688a1292
+O-1580390,ordinary-facts,capital,1870,What is the capital of Northwest Territories?,Yellowknife,Yellowknife,1,0,-0.0043,3,SmolLM2-1.7B,effd688a1292
+O-6351301,ordinary-facts,capital,1971,What is the capital of United Arab Emirates?,Abu Dhabi|Abū Dhabi|Abudhabi,Abu Dhabi,1,0,-0.1092,4,SmolLM2-1.7B,effd688a1292
+O-2451142,ordinary-facts,author,1988,Who is the author of Those Who Hunt the Night?,Barbara Hambly|Barbara Hamilton (pseudonym)|Barbara Hamilton,Stephen King,0,0,-1.3712,2,SmolLM2-1.7B,effd688a1292
+O-5958084,ordinary-facts,author,1890,Who is the author of The Stronger?,August Strindberg|Johan August Strindberg|A. Sṭrindberg|Augusts Strindbergs|August Johan Strindberg|Sutorintoberuku,George Orwell,0,0,-1.7987,2,SmolLM2-1.7B,effd688a1292
+O-1683267,ordinary-facts,author,2010,Who is the author of The Way of Kings?,Brandon Sanderson,Brandon Sanderson,1,0,-0.0052,4,SmolLM2-1.7B,effd688a1292
+O-5894779,ordinary-facts,director,1930,Who was the director of Temple Tower?,Donald Gallaher,John Boorman,0,0,-1.5561,3,SmolLM2-1.7B,effd688a1292
+O-706636,ordinary-facts,director,1930,Who was the director of Just Imagine?,David Butler,Charles Chaplin,0,0,-0.8569,4,SmolLM2-1.7B,effd688a1292
+O-1728178,ordinary-facts,director,2001,Who was the director of A.I. Artificial Intelligence?,Steven Spielberg|Steven Allan Spielberg|Spielberg,Steven Spielberg,1,0,-0.0124,4,SmolLM2-1.7B,effd688a1292
+O-1495976,ordinary-facts,screenwriter,1931,Who was the screenwriter for The Secret Call?,Arthur Kober,John Huston,0,0,-1.5639,4,SmolLM2-1.7B,effd688a1292
+O-1801545,ordinary-facts,screenwriter,1992,Who was the screenwriter for The Oak?,Lucian Pintilie,David Hare,0,0,-2.3905,2,SmolLM2-1.7B,effd688a1292
+O-6412453,ordinary-facts,screenwriter,1988,Who was the screenwriter for Mississippi Burning?,Chris Gerolmo,Alan Parker,0,0,-0.4339,2,SmolLM2-1.7B,effd688a1292
+O-10464,ordinary-facts,composer,2010,Who was the composer of Gimmie Dat?,Soundz,George Frideric Handel,0,0,-0.7067,6,SmolLM2-1.7B,effd688a1292
+O-28772,ordinary-facts,composer,2001,Who was the composer of Drink the Water?,Jack Johnson|Jack Hody Johnson,John Rutter,0,0,-1.6505,3,SmolLM2-1.7B,effd688a1292
+O-4742010,ordinary-facts,composer,1982,Who was the composer of Tron?,Wendy Carlos|Walter Carlos,Daft Punk,0,0,-0.3056,4,SmolLM2-1.7B,effd688a1292
+O-3128409,ordinary-facts,place of birth,1961,In what city was Ingvild Bryn born?,Voss,Oslo,0,0,-1.5280,1,SmolLM2-1.7B,effd688a1292
+O-4710138,ordinary-facts,place of birth,1862,In what city was John Edward Campbell born?,Lisburn,Edinburgh,0,0,-1.8638,1,SmolLM2-1.7B,effd688a1292
+O-2095345,ordinary-facts,place of birth,1956,In what city was Julee Cruise born?,"Creston|Creston, Iowa",Minneapolis,0,0,-2.5968,1,SmolLM2-1.7B,effd688a1292
+O-6290198,ordinary-facts,father,648,Who is the father of Princess Tōchi?,Temmu|Emperor Temmu|Tenmu-tennō|Tenmu|Emperor Tenmu,Tōchi's father,0,0,-1.3415,5,SmolLM2-1.7B,effd688a1292
+O-1609087,ordinary-facts,father,-1973,Who is the father of Reu?,Peleg,Abraham,0,0,-2.5747,1,SmolLM2-1.7B,effd688a1292
+O-1657474,ordinary-facts,father,1961,Who is the father of Wayne Gretzky?,Walter Gretzky,Gordie Howe,0,0,-0.5800,4,SmolLM2-1.7B,effd688a1292
+O-2865292,ordinary-facts,mother,1901,Who is the mother of Lincoln Stedman?,Myrtle Stedman,Nancy Reagan,0,0,-1.7531,2,SmolLM2-1.7B,effd688a1292
+O-2155469,ordinary-facts,mother,1958,Who is the mother of Michael Jackson?,Katherine Jackson|Kattie B. Screws|Katherine Scruse|Katherine Esther Scruse|Katherine Esther Jackson,Katherine Jackson,1,0,-0.0749,2,SmolLM2-1.7B,effd688a1292
+O-3026512,ordinary-facts,mother,-3227,Who is the mother of Krishna?,Devaki,Devaki,1,0,-0.4271,2,SmolLM2-1.7B,effd688a1292
