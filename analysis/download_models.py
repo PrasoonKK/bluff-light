@@ -11,3 +11,7 @@ path = snapshot_download(
     revision="effd688a12921b4cc83e3312b6feb579f70f9c71",
 )
 print("SmolLM2-1.7B", path, flush=True)
+
+# Larger dated family, tried after DatedGPT failed the Day 3 gate. Version fixed because it runs its own model code.
+path = snapshot_download("Diamegs/PIT-4B-202412", revision="71fe135d8e936bf899832094a063b18bbe9c2416")
+print("PIT-4B-202412", path, flush=True)

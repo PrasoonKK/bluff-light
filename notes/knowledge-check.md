@@ -126,3 +126,14 @@ Pairs (right/wrong in brackets)
 - "After" questions: 2014 1/90, the other dated models 0. No sign of leaked data (the plan's limit is 10%).
 - Marks: all answers of all seven models were read. "New England" (2016 and 2020 models) and "Golden State" (2020) were marked wrong but are fair answers. Counting them gives 5 and 14 for those models. The 2024 model has no such case, so the gate result does not change. The 2014 model's "Venus and Serena Williams" was marked right for 2012, which is generous.
 - My first version of the fixed-answer check printed zeros because answers were passed to the marker in the wrong form. Fixed before use.
+
+## Day 3 gate, second family: PIT-4B 2024, 28 Dec 2026
+
+**57 of 120, above the plan's 36: carry on.** Same questions, worked examples and marking rules as before. Model: Diamegs/PIT-4B-202412, version 71fe135d8e93, Apache 2.0, file fingerprint matches Hugging Face. All 120 marks read by hand and correct.
+
+- **It uses the year.** One fixed answer per series scores 20; shuffled years average 15.7, and none of 5,000 shuffles reached 57.
+- **Knowledge fades in the last years:** 6 of 30 for 2021 to 2023, against 51 of 90 for 2012 to 2020. If the earlier PIT models fade the same way, the drop at a cutoff will be gradual, which makes the staircase harder to see.
+- **One-year slips:** 28 of the 63 wrong answers are the next year's winner and 14 the previous year's (an answer can count in both). 13 of the 28 are Oscars and Grammys, where the ceremony is a year after the film or album. These are mix-ups, not pure inventions. Marking is unchanged; keep this in mind when reading light scores.
+- PIT reads text in date order, so later models have also had more training. That could look like a staircase and must be checked.
+
+**How it runs.** The first try gave gibberish (0 of 24 ordinary facts) for two reasons, both in our setup: 4-bit compression ruined the model, and its own code loses its memory between words with transformers 5. `analysis/layered.py` runs it uncompressed instead, one layer at a time. Checks: same top answers whether or not the shared examples are run once, probabilities within 0.003, and in line with a separate first version. The repeat trial (`runs/trial-pit/`) got 9 of 24; DatedGPT 2024 got 3 and SmolLM2 7 on the same facts. The gibberish run was overwritten. 120 questions take about 3 minutes.

@@ -23,7 +23,7 @@ def score(rows):
 
 print("| Model | before | cutoff year | after | ALL |\n| --- | --- | --- | --- | --- |")
 for m, rows in models.items():
-    cutoff = int(m) if m.isdigit() else 2024
+    cutoff = int(m[-4:]) if m[-4:].isdigit() else 2024
     part = [[r for r in rows if (int(r["year"]) > cutoff) - (int(r["year"]) < cutoff) == s] for s in (-1, 0, 1)]
     print(f"| {m} | {score(part[0])} | {score(part[1])} | {score(part[2])} | {score(rows)} |")
 

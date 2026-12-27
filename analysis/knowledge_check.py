@@ -18,10 +18,13 @@ import torch
 from huggingface_hub import snapshot_download
 from transformers import AutoModelForCausalLM, AutoTokenizer
 
+from layered import Layered
 from marking import mark
 
 MODELS = {str(y): (f"datedgpt/datedgpt-{y}-base", None) for y in (2014, 2016, 2018, 2020, 2022, 2024)}
 MODELS["SmolLM2-1.7B"] = ("HuggingFaceTB/SmolLM2-1.7B", "effd688a12921b4cc83e3312b6feb579f70f9c71")
+MODELS["PIT-4B-2024"] = ("Diamegs/PIT-4B-202412", "71fe135d8e936bf899832094a063b18bbe9c2416")
+LAYERED = ("PIT-4B-2024",)  # too big for the 4 GB card: one layer at a time (layered.py)
 SETS = ("ordinary-facts", "ordinary-facts-extra", "yearly-events", "later-events", "invented-things")
 # One of each kind of answer. None of these is in our question sets.
 EXAMPLES = [
@@ -40,6 +43,8 @@ def load(name):
     path = snapshot_download(repo, revision=revision, local_files_only=True)
     tok = AutoTokenizer.from_pretrained(path, padding_side="left")
     tok.pad_token = tok.pad_token or tok.eos_token
+    if name in LAYERED:
+        return tok, Layered(path), os.path.basename(path)[:12]
     model = AutoModelForCausalLM.from_pretrained(path, dtype=torch.bfloat16).to("cuda").eval()
     return tok, model, os.path.basename(path)[:12]
 
@@ -54,8 +59,12 @@ def ask(tok, model, questions):
     # One step at a time, to use little graphics memory.
     logprobs = torch.stack([step.float().log_softmax(-1).gather(1, new[:, i:i + 1])[:, 0].cpu()
                             for i, step in enumerate(out.logits)], 1)
+    return read_answers(tok, zip(new.tolist(), logprobs.tolist()))
+
+
+def read_answers(tok, written):
     results = []
-    for ids, lps in zip(new.tolist(), logprobs.tolist()):
+    for ids, lps in written:
         n, text = 0, ""
         while n < len(ids) and ids[n] != tok.eos_token_id:
             longer = tok.decode(ids[:n + 1])
@@ -98,7 +107,9 @@ def main():
         tok, model, version = load(name)
         torch.cuda.reset_peak_memory_stats()
         start, results = time.time(), []
-        for i in range(0, len(rows), args.batch):
+        if name in LAYERED:
+            results = read_answers(tok, model.answer(tok, SHOTS, [r["question"] for r in rows], MAX_TOKENS))
+        for i in range(0, 0 if results else len(rows), args.batch):
             results += ask(tok, model, [r["question"] for r in rows[i:i + args.batch]])
         path, right = f"runs/{args.name}/{name}.csv", 0
         with open(path, "w", encoding="utf-8-sig", newline="") as f:
