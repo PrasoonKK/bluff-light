@@ -22,7 +22,7 @@ from marking import mark
 
 MODELS = {str(y): (f"datedgpt/datedgpt-{y}-base", None) for y in (2014, 2016, 2018, 2020, 2022, 2024)}
 MODELS["SmolLM2-1.7B"] = ("HuggingFaceTB/SmolLM2-1.7B", "effd688a12921b4cc83e3312b6feb579f70f9c71")
-SETS = ("ordinary-facts", "yearly-events", "later-events", "invented-things")
+SETS = ("ordinary-facts", "ordinary-facts-extra", "yearly-events", "later-events", "invented-things")
 # One of each kind of answer. None of these is in our question sets.
 EXAMPLES = [
     ("What is the capital of Egypt?", "Cairo"),

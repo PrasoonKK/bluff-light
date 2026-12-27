@@ -46,3 +46,24 @@ Results: `runs/ordinary-facts/`. Right answers out of 50 per type (`analysis/cou
 **Marks checked by hand:** 25 marked right (all correct), 25 marked wrong (24 correct), plus all 321 flagged near misses. Known misses, all marked wrong but acceptable: Elizabeth Arnold Poe (Eliza Poe), Joseph Jackson, John Clemens, Philip II, Melville Bell, Charles Augustus Lindbergh, Duchess of Kent, Casimir IV, Ariarathes IV, Andy and Larry Wachowski. About ten answers in 2,800, so the counts barely move. The results are left as marked; these names should be added as accepted answers before the finder is trained.
 
 **Decision needed before training any finder:** add easier facts of the types the models can answer, then train on equal right and wrong within each type.
+
+## The 175 easier facts, seven models, 28 Dec 2026
+
+Results: `runs/ordinary-facts-extra/`. Dated models got 90 to 99 of 175 right (82 to 92 of 100 capitals, 6 to 8 of 75 books); SmolLM2 got 141. Matched pairs over all 575 facts (`analysis/count_pairs.py`):
+
+Pairs (right/wrong in brackets)
+
+| Model | capital | author | director | screenwriter | composer | place of birth | father | mother | ALL PAIRS |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| 2014 | 38 (112/38) | 21 (21/104) | 1 (1/49) | 0 (0/50) | 1 (1/49) | 1 (1/49) | 1 (1/49) | 2 (2/48) | 65 |
+| 2016 | 36 (114/36) | 16 (16/109) | 1 (1/49) | 0 (0/50) | 1 (1/49) | 0 (0/50) | 2 (2/48) | 3 (3/47) | 59 |
+| 2018 | 28 (122/28) | 22 (22/103) | 2 (2/48) | 0 (0/50) | 1 (1/49) | 1 (1/49) | 7 (7/43) | 4 (4/46) | 65 |
+| 2020 | 27 (123/27) | 17 (17/108) | 0 (0/50) | 0 (0/50) | 1 (1/49) | 3 (3/47) | 1 (1/49) | 3 (3/47) | 52 |
+| 2022 | 23 (127/23) | 21 (21/104) | 3 (3/47) | 0 (0/50) | 1 (1/49) | 2 (2/48) | 6 (6/44) | 8 (8/42) | 64 |
+| 2024 | 34 (116/34) | 22 (22/103) | 2 (2/48) | 1 (1/49) | 0 (0/50) | 2 (2/48) | 2 (2/48) | 2 (2/48) | 65 |
+| SmolLM2-1.7B | 9 (141/9) | 54 (71/54) | 23 (23/27) | 20 (20/30) | 4 (4/46) | 7 (7/43) | 13 (13/37) | 10 (10/40) | 140 |
+
+- Every model now has at least 52 pairs matched within question type, above the plan's 40. Before, three of the six dated models were under 40 by this count and the lowest had 37. The gain was smaller than the doubling expected: the new capitals were nearly all known and the new books nearly all unknown.
+- **Fame is still a strong shortcut.** Within one question type, Wikipedia page views alone separate right from wrong with an AUC of 0.80 to 0.93 for capitals and 0.81 to 0.85 for authors in the dated models. Matching by type does not remove this.
+- So any finder must be compared with page views alone and with the comparison finder, not only with chance. Pairing facts of similar fame would help but leaves fewer pairs.
+- Marks: all wrong answers and all right answers longer than the key were read. Debatable, left as marked: "Tarawa" for South Tarawa, "Grand Turk" for Cockburn Town (it is on that island), "Jacob Grimm" for the Brothers Grimm.

@@ -1,0 +1,176 @@
+﻿id,set,series,year,question,accepted_answers,answer,right,look,confidence,tokens,model,version
+O-6298839,ordinary-facts-extra,capital,1970,What is the capital of Oman?,Muscat,"Muscat, Oman",1,0,-0.3892,5,2022,1e2f7b5d6a01
+O-6355626,ordinary-facts-extra,capital,1976,What is the capital of Vietnam?,Hanoi|Thang Long|Dong Do|Tonkin|Hà Nội|Ha Noi,"Hanoi, Hanoi",1,0,-0.3412,7,2022,1e2f7b5d6a01
+O-2986069,ordinary-facts-extra,capital,1816,What is the capital of Argentina?,Buenos Aires|Buenos Ayres|Autonomous City of Buenos Aires|CABA|Ciudad Autónoma de Buenos Aires,Buenos Aires,1,0,-0.0088,2,2022,1e2f7b5d6a01
+O-1449028,ordinary-facts-extra,capital,1944,What is the capital of Iceland?,Reykjavík|Reykjavíkurborg|Reykjavik|Reykjavikurborg,Reykjavik (Reykjavik),1,0,-0.2916,11,2022,1e2f7b5d6a01
+O-2972379,ordinary-facts-extra,capital,1821,What is the capital of Greece?,Athens,Athens (Greece),1,0,-0.5528,7,2022,1e2f7b5d6a01
+O-6270851,ordinary-facts-extra,capital,1943,What is the capital of Lebanon?,Beirut,Beirut (Beirut),1,0,-0.4770,8,2022,1e2f7b5d6a01
+O-6338836,ordinary-facts-extra,capital,1238,What is the capital of Thailand?,Bangkok|Krung Thep|Krungthepmahanakhon Amonrattanakosin Mahintharayutthaya Mahadilokphop Noppharatratchathaniburirom Udomratchaniwetmahasathan Amonphimanawatansathit Sakkathattiyawitsanukamprasit|Krung Thep Maha Nakhon,Bangkok,1,0,-0.0018,3,2022,1e2f7b5d6a01
+O-3108719,ordinary-facts-extra,capital,1128,What is the capital of Portugal?,Lisbon|Lisboa,"Lisbon, the capital of Portugal",1,0,-0.4917,7,2022,1e2f7b5d6a01
+O-6291315,ordinary-facts-extra,capital,2008,What is the capital of Nepal?,Kathmandu|Kathmandu Metropolitan City|Kathmandu Valley|Khatmandu|City of Temples|jiade mandu,Kathmandu,1,0,-0.0101,4,2022,1e2f7b5d6a01
+O-2507186,ordinary-facts-extra,capital,1917,What is the capital of Finland?,Helsinki|Helsingfors|Helsingia,"Helsinki, Finland",1,0,-0.4113,5,2022,1e2f7b5d6a01
+O-30821,ordinary-facts-extra,capital,789,What is the capital of Morocco?,Rabat|New Sallee,"Rabat, Casablanca",1,0,-0.2023,7,2022,1e2f7b5d6a01
+O-1763729,ordinary-facts-extra,capital,1991,What is the capital of Azerbaijan?,Baku|City of Winds,"Baku, Azerbaijan",1,0,-0.2530,8,2022,1e2f7b5d6a01
+O-66107,ordinary-facts-extra,capital,1956,What is the capital of Sudan?,Khartoum,Khartoum,1,0,-0.0023,4,2022,1e2f7b5d6a01
+O-1734901,ordinary-facts-extra,capital,1912,What is the capital of Albania?,Tirana|Tirane|Tiranë,"Tirana, Tirana",1,0,-0.5364,5,2022,1e2f7b5d6a01
+O-217415,ordinary-facts-extra,capital,1995,What is the capital of Ethiopia?,Addis Ababa|Addis Abeba|Addis Abäba|Finfinne,Addis Ababa,1,0,-0.0465,4,2022,1e2f7b5d6a01
+O-1746524,ordinary-facts-extra,capital,1991,What is the capital of Croatia?,Zagreb|Agram|KK Zagreb,"Zagreb, capital of Croatia",1,0,-0.3894,7,2022,1e2f7b5d6a01
+O-2070124,ordinary-facts-extra,capital,1937,What is the capital of Ireland?,Dublin|Dublin city|City of Dublin|Baile Átha Cliath,"Dublin, Ireland",1,0,-0.6746,3,2022,1e2f7b5d6a01
+O-6305992,ordinary-facts-extra,capital,1870,What is the capital of Qatar?,Doha,"Doha, Qatar",1,0,-0.3057,6,2022,1e2f7b5d6a01
+O-2139200,ordinary-facts-extra,capital,1000,What is the capital of Hungary?,Budapest|Buda Pest|Buda-Pest|Budapešť|Budapesta|Budapeszt|Buda|Ofen|Budín|Budim|Budon|Pest|Pešť|Pešta|Óbuda|Alt-Ofen|Kőbánya,"Budapest, Budapest, Budapest",1,0,-0.7786,5,2022,1e2f7b5d6a01
+O-2935548,ordinary-facts-extra,capital,1991,What is the capital of Armenia?,Yerevan|Erivan|Erevan|The Pink City|Irevan|Iravan,Yerevan (Yerevan),1,0,-0.3869,8,2022,1e2f7b5d6a01
+O-1388910,ordinary-facts-extra,capital,1991,What is the capital of Belarus?,Minsk|Мінск|Менск|Минск|Mińsk|Minskas|Mensk|Miensk,"Minsk, the capital",1,0,-0.4152,5,2022,1e2f7b5d6a01
+O-1882504,ordinary-facts-extra,capital,1623,What is the capital of Barbados?,Bridgetown,"Bridgetown, Barbados",1,0,-0.2670,6,2022,1e2f7b5d6a01
+O-6083055,ordinary-facts-extra,capital,1804,What is the capital of Haiti?,Port-au-Prince|Port au Prince,Port-au-Prince,1,0,-0.0186,6,2022,1e2f7b5d6a01
+O-1706834,ordinary-facts-extra,capital,1991,What is the capital of Moldova?,Chișinău|Chisinau|Kishinev|Chişinău|Keshenev|Kischinew|Kyshyniv|Kiszyniów|Kišinìv|Kişinev|Keshinov|Khisinau|Kishinëv|Kishinef|Kiscinev,"Chisinau, the capital",1,0,-0.4035,7,2022,1e2f7b5d6a01
+O-2776008,ordinary-facts-extra,capital,1990,What is the capital of Lithuania?,Vilnius|Vilna|Wilno|Vilne|Wilna|Viļņa|Vilnia|Vilno|Vilnyus,"Vilnius, the capital of Lithuania",1,0,-0.3626,9,2022,1e2f7b5d6a01
+O-6526129,ordinary-facts-extra,capital,1960,What is the capital of Democratic Republic of the Congo?,Kinshasa|Léopoldville|Leopoldstad|Leopoldville,"Kinshasa, DRC",1,0,-0.6061,6,2022,1e2f7b5d6a01
+O-6133150,ordinary-facts-extra,capital,1932,What is the capital of Iraq?,Baghdad|Bagdad|Baghdād,"Baghdad, Iraq",1,0,-0.1962,6,2022,1e2f7b5d6a01
+O-6256826,ordinary-facts-extra,capital,1946,What is the capital of Jordan?,Amman,Amman (Irbid),1,0,-0.4978,7,2022,1e2f7b5d6a01
+O-1752279,ordinary-facts-extra,capital,1992,What is the capital of Bosnia and Herzegovina?,Sarajevo|City of Sarajevo,"Sarajevo, Bosnia and Herzegovina",1,0,-0.2754,10,2022,1e2f7b5d6a01
+O-246233,ordinary-facts-extra,capital,1957,What is the capital of Ghana?,Accra,"Accra, Ghana",1,0,-0.3292,5,2022,1e2f7b5d6a01
+O-10956,ordinary-facts-extra,capital,1975,What is the capital of Cape Verde?,Praia,Praia Verde,1,0,-0.2487,4,2022,1e2f7b5d6a01
+O-1993670,ordinary-facts-extra,capital,1921,What is the capital of Northern Ireland?,"Belfast|Béal Feirste|Beal Feirste|Belfast, Ireland",Belfast (British),1,0,-0.6012,8,2022,1e2f7b5d6a01
+O-1717233,ordinary-facts-extra,capital,1878,What is the capital of Bulgaria?,Sofia|Serdica|Sredez|Sofija|Sredets,"Sofia, the capital",1,0,-0.5016,5,2022,1e2f7b5d6a01
+O-1468996,ordinary-facts-extra,capital,1918,What is the capital of Estonia?,Tallinn|Reval|Revel|Rewel|Kolywan|Lyndanisse|Lindanäs|Reuel,"Tallinn, the capital",1,0,-0.6026,6,2022,1e2f7b5d6a01
+O-6409891,ordinary-facts-extra,capital,1949,What is the capital of Bhutan?,Thimphu|Thimpu,"Thimphu, Bhutan",1,0,-0.2999,8,2022,1e2f7b5d6a01
+O-1464242,ordinary-facts-extra,capital,1867,What is the capital of Ontario?,Toronto|City of Toronto|The Six|T-O|The 416|Hogtown,"Toronto, Canada",1,0,-0.5127,3,2022,1e2f7b5d6a01
+O-6098623,ordinary-facts-extra,capital,1841,What is the capital of El Salvador?,San Salvador,San Salvador,1,0,-0.1394,2,2022,1e2f7b5d6a01
+O-2036135,ordinary-facts-extra,capital,1991,What is the capital of Uzbekistan?,Tashkent,Tashkent (Uzbek: Tashkent),1,0,-0.2742,14,2022,1e2f7b5d6a01
+O-6322925,ordinary-facts-extra,capital,1920,What is the capital of Syria?,Damascus|Sham city|Jasmine city,"Damascus, Syria",1,0,-0.3617,6,2022,1e2f7b5d6a01
+O-1665931,ordinary-facts-extra,capital,1918,What is the capital of Latvia?,Riga|Rīga|Ryga|Rige|Riia|Rija|Rīgõ,"Riga, Latvia",1,0,-0.2253,5,2022,1e2f7b5d6a01
+O-5592430,ordinary-facts-extra,capital,1966,What is the capital of Guyana?,"Georgetown|Garden City of the Caribbean|Georgetown, British Guiana","Georgetown, Guyana",1,0,-0.1243,7,2022,1e2f7b5d6a01
+O-19472,ordinary-facts-extra,capital,1960,What is the capital of Madagascar?,Antananarivo|Tananarive|Iarivo|Analamanga,Antananarivo (Antananarivo),1,0,-0.3783,12,2022,1e2f7b5d6a01
+O-58303,ordinary-facts-extra,capital,1960,What is the capital of Somalia?,Mogadishu|Xamar|The Seat of the Shah|Hamar|Maqadīshū,Mogadishu,1,0,-0.0311,5,2022,1e2f7b5d6a01
+O-6259248,ordinary-facts-extra,capital,1991,What is the capital of Kyrgyzstan?,Bishkek|Frunze|Pishpek,Bishkek (Kyrgyz: Bishkek),1,0,-0.3666,15,2022,1e2f7b5d6a01
+O-2634781,ordinary-facts-extra,capital,1806,What is the capital of Liechtenstein?,Vaduz,"Vaduz, the capital",1,0,-0.6948,6,2022,1e2f7b5d6a01
+O-1867834,ordinary-facts-extra,capital,1981,What is the capital of Belize?,Belmopan|The Garden City|The Planned City|City of Promise,"Belmopan, Belize",1,0,-0.2467,7,2022,1e2f7b5d6a01
+O-15805,ordinary-facts-extra,capital,1951,What is the capital of Libya?,Tripoli,Tripoli (Tripoli),1,0,-0.6607,8,2022,1e2f7b5d6a01
+O-2998350,ordinary-facts-extra,capital,1821,What is the capital of Peru?,Lima|City of the Kings,"Lima, Peru",1,0,-0.5694,3,2022,1e2f7b5d6a01
+O-1685298,ordinary-facts-extra,capital,1993,What is the capital of Slovakia?,Bratislava|Pressburg|Pozsony|Presburg,Bratislava (Bratislava),1,0,-0.1603,9,2022,1e2f7b5d6a01
+O-5547087,ordinary-facts-extra,capital,1975,What is the capital of Suriname?,Paramaribo,"Paramaribo, Suriname",1,0,-0.3398,8,2022,1e2f7b5d6a01
+O-13998,ordinary-facts-extra,capital,1822,What is the capital of Liberia?,Monrovia,"Monrovia, Liberia",1,0,-0.2320,6,2022,1e2f7b5d6a01
+O-258682,ordinary-facts-extra,capital,1971,What is the capital of Himachal Pradesh?,Shimla|Simla|Queen of Hills,Shimla (Hindi: शिला),1,0,-0.4153,13,2022,1e2f7b5d6a01
+O-6549760,ordinary-facts-extra,capital,1993,What is the capital of Eritrea?,Asmara|Asmera,"Asmara, Eritrea",1,0,-0.3711,7,2022,1e2f7b5d6a01
+O-1944925,ordinary-facts-extra,capital,1954,What is the capital of Curaçao?,Willemstad|Williamtown|Willemtown,Willemstad,1,0,-0.0312,3,2022,1e2f7b5d6a01
+O-6266561,ordinary-facts-extra,capital,1949,What is the capital of Laos?,Vientiane|Bientani|Viangchan|Vientane|Wei-t'ien|Vieṅ Čan|Vieṅg-Čăn|Wīangčhan|Viang chan|Vyentyan|Wiangcan|Vienchan|Viengchan|Nakhon Viangchan|Vien Chang|Vieng-Cæn,Vientiane,1,0,-0.0979,3,2022,1e2f7b5d6a01
+O-44382,ordinary-facts-extra,capital,1962,What is the capital of Rwanda?,Kigali,"Kigali, Rwanda",1,0,-0.2059,7,2022,1e2f7b5d6a01
+O-5776395,ordinary-facts-extra,capital,1976,What is the capital of Trinidad and Tobago?,Port of Spain|Port-of-Spain|Puerto España,Port of Spain,1,0,-0.1239,3,2022,1e2f7b5d6a01
+O-6330613,ordinary-facts-extra,capital,1991,What is the capital of Tajikistan?,Dushanbe|Dyushambe|Stalinabad,Dushanbe (Tajik: Душанбе),1,0,-0.4717,14,2022,1e2f7b5d6a01
+O-6495030,ordinary-facts-extra,capital,2011,What is the capital of South Sudan?,Juba,"Juba, South Sudan",1,0,-0.3660,6,2022,1e2f7b5d6a01
+O-43108,ordinary-facts-extra,capital,1962,What is the capital of Uganda?,Kampala,"Kampala, Uganda",1,0,-0.2388,7,2022,1e2f7b5d6a01
+O-6345816,ordinary-facts-extra,capital,1991,What is the capital of Turkmenistan?,Ashgabat|Ашхабад|Poltoratsk|Ashqabad|Aschchabad|Ašgabat|Ashkabat|Ishqabad|'Ishqabad|Asgabat|Askhabad|Ashgabad|Ashabad|`Ishqabad|Ak-Gaudan|Askabad|Ashkhabad|`Ishqábád|Ishqabat|Ashkabad|Aşgabat,Ashgabat (formerly known as Turkmenistan),1,0,-0.4898,13,2022,1e2f7b5d6a01
+O-5895914,ordinary-facts-extra,capital,1825,What is the capital of Uruguay?,Montevideo,"Montevideo, Uruguay",1,0,-0.3601,4,2022,1e2f7b5d6a01
+O-51112,ordinary-facts-extra,capital,1960,What is the capital of Senegal?,Dakar,"Dakar, Senegal",1,0,-0.2421,6,2022,1e2f7b5d6a01
+O-6402884,ordinary-facts-extra,capital,1960,What is the capital of Mali?,Bamako,Bamako (Bamako),1,0,-0.4809,8,2022,1e2f7b5d6a01
+O-6505231,ordinary-facts-extra,capital,1966,What is the capital of Botswana?,Gaborone|Gabs,Gaborone (Botswana),1,0,-0.2709,9,2022,1e2f7b5d6a01
+O-37500,ordinary-facts-extra,capital,1960,What is the capital of Niger?,Niamey,Abuja,0,0,-0.1523,3,2022,1e2f7b5d6a01
+O-2821000,ordinary-facts-extra,capital,1946,What is the capital of French Guiana?,Cayenne,"Cayenne, French Guiana",1,0,-0.3032,7,2022,1e2f7b5d6a01
+O-4976747,ordinary-facts-extra,capital,1960,What is the capital of Chad?,N'Djamena|NDjamena,N'Djamena,1,0,-0.2226,6,2022,1e2f7b5d6a01
+O-7986,ordinary-facts-extra,capital,1960,What is the capital of Ivory Coast?,Yamoussoukro,"Abidjan, Côte d'Ivoire",0,0,-0.2026,12,2022,1e2f7b5d6a01
+O-4394181,ordinary-facts-extra,capital,1975,What is the capital of East Timor?,Dili|City of Dili,"Dili, Timor-Leste",1,0,-0.2845,8,2022,1e2f7b5d6a01
+O-56722,ordinary-facts-extra,capital,1971,What is the capital of Sierra Leone?,Freetown,Freetown (Freetown),1,0,-0.5730,8,2022,1e2f7b5d6a01
+O-6503240,ordinary-facts-extra,capital,1960,What is the capital of Benin?,Porto-Novo|Hogbonou|Adjacé|Adjace|Hogbonu|Àjàshé Ilé,Porto-Novo (Portugal),1,0,-0.5938,9,2022,1e2f7b5d6a01
+O-13046,ordinary-facts-extra,capital,1966,What is the capital of Lesotho?,Maseru,"Maseru, the capital",1,0,-0.5660,6,2022,1e2f7b5d6a01
+O-6026411,ordinary-facts-extra,capital,1821,What is the capital of Honduras?,Tegucigalpa,Tegucigalpa,1,0,-0.0470,6,2022,1e2f7b5d6a01
+O-6604,ordinary-facts-extra,capital,1958,What is the capital of Guinea?,Conakry,"Conakry, Guinea",1,0,-0.2522,5,2022,1e2f7b5d6a01
+O-5347843,ordinary-facts-extra,capital,1979,What is the capital of Kiribati?,South Tarawa,Tarawa (the capital),0,1,-0.9769,6,2022,1e2f7b5d6a01
+O-5152223,ordinary-facts-extra,capital,1962,What is the capital of Samoa?,Apia,"Apia, Samoa",1,0,-0.4589,5,2022,1e2f7b5d6a01
+O-6434714,ordinary-facts-extra,capital,1960,What is the capital of Central African Republic?,Bangui,"Bangui, CAR",1,0,-0.5458,5,2022,1e2f7b5d6a01
+O-5815032,ordinary-facts-extra,capital,1967,What is the capital of Saint Lucia?,Castries,"Roseau, capital",0,0,-0.9964,4,2022,1e2f7b5d6a01
+O-1032898,ordinary-facts-extra,capital,1899,What is the capital of American Samoa?,Pago Pago,"Apia, Samoa",0,0,-0.4669,5,2022,1e2f7b5d6a01
+O-1357592,ordinary-facts-extra,capital,1973,What is the capital of Turks and Caicos Islands?,Cockburn Town,"Kingston, Jamaica",0,0,-0.4876,6,2022,1e2f7b5d6a01
+O-5255828,ordinary-facts-extra,capital,1968,What is the capital of Nauru?,Yaren District|Moqua|Makwa|Yaren,"Nouméa, New Caledonia",0,0,-0.4812,9,2022,1e2f7b5d6a01
+O-20250,ordinary-facts-extra,capital,1964,What is the capital of Malawi?,Lilongwe,"Lilongwe, Lilongwe",1,0,-0.3210,7,2022,1e2f7b5d6a01
+O-2569888,ordinary-facts-extra,capital,1853,What is the capital of New Caledonia?,Noumea|Nouméa,"Nouméa, New Caledonia",1,0,-0.3002,9,2022,1e2f7b5d6a01
+O-5180420,ordinary-facts-extra,capital,1980,What is the capital of Vanuatu?,Port Vila,Port Vila,1,0,-0.4496,3,2022,1e2f7b5d6a01
+O-2339584,ordinary-facts-extra,capital,1842,What is the capital of French Polynesia?,Papeete,"Papeete, Tahiti",1,0,-0.2111,7,2022,1e2f7b5d6a01
+O-5925,ordinary-facts-extra,capital,1965,What is the capital of The Gambia?,Banjul,"Banjul, Gambia",1,0,-0.3656,7,2022,1e2f7b5d6a01
+O-1592930,ordinary-facts-extra,capital,1999,What is the capital of Nunavut?,Iqaluit,Iqaluit (formerly Frobisher Bay),1,0,-0.2732,12,2022,1e2f7b5d6a01
+O-5046329,ordinary-facts-extra,capital,1978,What is the capital of Tuvalu?,Funafuti|Funafuti Island,"Funafuti, Tuvalu",1,0,-0.3453,6,2022,1e2f7b5d6a01
+O-6033282,ordinary-facts-extra,capital,1978,What is the capital of Dominica?,Roseau,"Roseau, Dominica",1,0,-0.2383,5,2022,1e2f7b5d6a01
+O-1146607,ordinary-facts-extra,capital,1946,What is the capital of Guadeloupe?,Basse-Terre,"Basse-Terre, Guadeloupe",1,0,-0.3848,10,2022,1e2f7b5d6a01
+O-5844314,ordinary-facts-extra,capital,1967,What is the capital of Saint Kitts and Nevis?,Basseterre,"Basseterre, St. Kitts",1,0,-0.2267,9,2022,1e2f7b5d6a01
+O-35,ordinary-facts-extra,capital,1960,What is the capital of Gabon?,Libreville,"Libreville, Gabon",1,0,-0.3207,6,2022,1e2f7b5d6a01
+O-5302153,ordinary-facts-extra,capital,1012,What is the capital of Zeeland?,Middelburg,The Hague,0,0,-0.8125,3,2022,1e2f7b5d6a01
+O-2266140,ordinary-facts-extra,capital,1815,What is the capital of Kingdom of the Netherlands?,"Amsterdam|Mokum|Amsterdam, NL|Amsterdam, Netherlands|A'dam","Amsterdam, the Netherlands",1,0,-0.7503,4,2022,1e2f7b5d6a01
+O-1537651,ordinary-facts-extra,capital,1867,What is the capital of New Brunswick?,Fredericton,"Fredericton, N.B.",1,0,-0.2522,8,2022,1e2f7b5d6a01
+O-5175831,ordinary-facts-extra,capital,1978,What is the capital of Solomon Islands?,Honiara,"Honiara, capital",1,0,-0.5051,5,2022,1e2f7b5d6a01
+O-2791111,ordinary-facts-extra,capital,1947,What is the capital of Sindh?,Karachi|Heart of Pakistan|The Lighting City|Kurrachee,"Karachi, Pakistan",1,0,-0.5057,4,2022,1e2f7b5d6a01
+O-1366262,ordinary-facts-extra,capital,1901,What is the capital of Khyber Pakhtunkhwa?,Peshawar|Pekhawar|Peshawur,Rawalpindi (Pakistan),0,0,-0.5043,9,2022,1e2f7b5d6a01
+O-5795369,ordinary-facts-extra,capital,1979,What is the capital of Saint Vincent and the Grenadines?,Kingstown,Kingstown (Dublin),1,0,-0.7042,8,2022,1e2f7b5d6a01
+O-2439678,ordinary-facts-extra,author,1865,Who is the author of The Celebrated Jumping Frog of Calaveras County?,Mark Twain|Samuel Langhorne Clemens|Samuel L. Clemens|Samuel Clemens,Mark Twain,1,0,-0.0745,3,2022,1e2f7b5d6a01
+O-1161343,ordinary-facts-extra,author,1969,Who is the author of A Boy and His Dog?,Harlan Ellison|Harlan Jay Ellison,William Golding,0,0,-1.7815,3,2022,1e2f7b5d6a01
+O-4077343,ordinary-facts-extra,author,1973,Who is the author of Everyday Use?,Alice Walker|Alice Malsenior Walker|Alice Walker Leventhal|Alice Malsenior Tallulah-Kate Walker,Alice Walker,1,0,-0.1110,2,2022,1e2f7b5d6a01
+O-1882219,ordinary-facts-extra,author,2003,Who is the author of The Zombie Survival Guide?,Max Brooks|Maximillian Michael Brooks,Christopher Nolan,0,0,-1.0701,3,2022,1e2f7b5d6a01
+O-1001163,ordinary-facts-extra,author,2000,Who is the author of Me Talk Pretty One Day?,David Sedaris|David Raymond Sedaris,J.K. Rowling,0,0,-0.7728,6,2022,1e2f7b5d6a01
+O-242771,ordinary-facts-extra,author,1989,"Who is the author of Memory, Sorrow, and Thorn?",Tad Williams,Edith Sitwell,0,0,-1.2771,4,2022,1e2f7b5d6a01
+O-2318075,ordinary-facts-extra,author,1979,Who is the author of The Executioner's Song?,Norman Mailer|Norman Kingsley Mailer|Andreas Wilson,Thomas Cromwell,0,0,-1.4065,4,2022,1e2f7b5d6a01
+O-87023,ordinary-facts-extra,author,1948,Who is the author of How to Stop Worrying and Start Living?,Dale Carnegie|Dale Breckenridge Carnegie|Dale Harbison Carnagey|Dale Harbison Carnegie,Dan Harris,0,0,-1.5482,2,2022,1e2f7b5d6a01
+O-3226559,ordinary-facts-extra,author,1976,Who is the author of The Bicentennial Man?,Isaac Asimov|Isaak Osimov|Paul French|Asimov|Isaak Ozimov,James Fenimore Cooper,0,0,-1.1080,4,2022,1e2f7b5d6a01
+O-6395669,ordinary-facts-extra,author,1953,Who is the author of The Kraken Wakes?,John Wyndham|John Wyndham Parkes Lucas Beynon Harris|John Beynon|Lucas Parkes,Christopher Nolan,0,0,-1.3709,3,2022,1e2f7b5d6a01
+O-1939215,ordinary-facts-extra,author,1956,Who is the author of The Temple of the Golden Pavilion?,Yukio Mishima|Mishima Yukio|Kimitake Hiraoka|Hiraoka Kimitake,Jean-Louis Cohen,0,0,-1.1857,5,2022,1e2f7b5d6a01
+O-2334482,ordinary-facts-extra,author,2005,Who is the author of Eldest?,Christopher Paolini|Christopher James Paolini,Eldest is a book by the author of the series of books by the same name.,0,0,-1.5431,19,2022,1e2f7b5d6a01
+O-2856539,ordinary-facts-extra,author,2009,Who is the author of The Little Stranger?,Sarah Waters|Sarah Ann Waters,Jean Rhys,0,0,-1.7468,3,2022,1e2f7b5d6a01
+O-315395,ordinary-facts-extra,author,1884,Who is the author of The Wild Duck?,Henrik Ibsen|Henrik Johan Ibsen|Henrich Johan Ibsen|Henrich Ibsen,Jean de la Fontaine,0,0,-1.1251,5,2022,1e2f7b5d6a01
+O-5679572,ordinary-facts-extra,author,1941,Who is the author of Evil Under the Sun?,Agatha Christie|Agatha Mary Clarissa Christie|Agatha Mary Clarissa Miller|Mary Westmacott|Agatha Mary Clarissa Mallowan,William Golding,0,0,-1.3571,3,2022,1e2f7b5d6a01
+O-6052237,ordinary-facts-extra,author,1997,Who is the author of On Writing?,Stephen King|Stephen Edwin King|Richard Bachman|John Swithen,Stephen King,1,0,-0.3855,2,2022,1e2f7b5d6a01
+O-2281843,ordinary-facts-extra,author,1967,Who is the author of Of Grammatology?,Jacques Derrida|Jackie Derrida|Jackie Elie Derrida|Jackie Élie Derrida|J. Derrida,John Locke,0,0,-1.5681,3,2022,1e2f7b5d6a01
+O-2103210,ordinary-facts-extra,author,1095,Who is the author of The Incoherence of the Philosophers?,"Al-Ghazali|Ghazzoliĭ, Muḣammad ibn Muḣammad ibn Aḣmad Abu Ḣomid at-Tusiĭ,|Al-Ghazzali|Abu Hamid al-Ghazālī|Algazelus|Algazel|Abu Hamid al-Ghazali|Abu Mohammed al-Ghazali|Al-Gonzzali|Ghonzzali",René Descartes,0,0,-0.2538,4,2022,1e2f7b5d6a01
+O-1968457,ordinary-facts-extra,author,1991,Who is the author of Final Exit?,Derek Humphry,Hannah Arendt,0,0,-0.5545,5,2022,1e2f7b5d6a01
+O-3069183,ordinary-facts-extra,author,1963,Who is the author of The Gashlycrumb Tinies?,Edward Gorey|Edward St. John Gorey|Edward Saint John Gorey|O. Mude|Regera Dowdy|Aedwyrd Goré|Garrod Weedy|Dogear Wryde|E.D. Ward|Ogdred Weary|Eduard Blutig,Lewis Carroll,0,0,-1.0403,3,2022,1e2f7b5d6a01
+O-5228106,ordinary-facts-extra,author,1936,Who is the author of Muna Madan?,Laxmi Prasad Devkota|Lakshmi Prasad Devkota|Maha Kavi|Laxmi Devkota|Laxmi P. Devkota|Maha Kavi Laxmi Prasad Devkota,Muna Madan,0,0,-1.2205,4,2022,1e2f7b5d6a01
+O-3274284,ordinary-facts-extra,author,2006,Who is the author of Rainbows End?,Vernor Vinge|Vernor Steffen Vinge,David Mitchell,0,0,-3.0059,2,2022,1e2f7b5d6a01
+O-3467441,ordinary-facts-extra,author,1995,Who is the author of Being Digital?,Nicholas Negroponte,David Foster Wallace,0,0,-1.2092,5,2022,1e2f7b5d6a01
+O-2105565,ordinary-facts-extra,author,1862,Who is the author of Lady Audley's Secret?,Mary Elizabeth Braddon|Mary Maxwell|M.E. Braddon|M. E. Braddon|Aunt Belinda|Mary Braddon,Elizabeth I,0,1,-1.6174,2,2022,1e2f7b5d6a01
+O-5235119,ordinary-facts-extra,author,1815,Who is the author of My Heart Leaps Up?,William Wordsworth|Wordsworth,Robert Frost,0,0,-1.3549,3,2022,1e2f7b5d6a01
+O-1896635,ordinary-facts-extra,author,2008,Who is the author of Graceling?,Kristin Cashore,J.K. Rowling,0,0,-0.9063,6,2022,1e2f7b5d6a01
+O-4442437,ordinary-facts-extra,author,1980,Who is the author of Free to Choose?,Milton Friedman|Milton Fridman,Michael Moore,0,0,-1.7704,2,2022,1e2f7b5d6a01
+O-2414419,ordinary-facts-extra,author,1907,Who is the author of Jock of the Bushveld?,James Percy FitzPatrick|Percy FitzPatrick|Sir James Percy FitzPatrick,Jock of the Bushveld,0,0,-0.8613,7,2022,1e2f7b5d6a01
+O-5284746,ordinary-facts-extra,author,1994,Who is the author of Those Who Hunt Elves?,Yu Yagami,J.R.R. Tolkien,0,0,-0.5795,9,2022,1e2f7b5d6a01
+O-1967548,ordinary-facts-extra,author,1943,Who is the author of Our Lady of the Flowers?,Jean Genet,Mary of the Incarnation,0,0,-1.3746,6,2022,1e2f7b5d6a01
+O-6167099,ordinary-facts-extra,author,1946,Who is the author of Why I Write?,George Orwell|Eric Blair|P. S. Burton|Eric Arthur Blair|John Freeman,J.K. Rowling,0,0,-0.8258,6,2022,1e2f7b5d6a01
+O-431220,ordinary-facts-extra,author,1902,Who is the author of The Lower Depths?,Maxim Gorky|Alexei Maximovich Peshkov|Maksim Gor'ky|Aleksey Maksimovich Peshkov|Aleksey Peshkov|Maksim Gorky|Gorky|Maxim Gorki,Robert Louis Stevenson,0,0,-1.1294,4,2022,1e2f7b5d6a01
+O-285106,ordinary-facts-extra,author,1840,Who is the author of The Man of the Crowd?,Edgar Allan Poe|Poe|Edgar Poe|E. A. Poe,Charles Dickens,0,0,-1.4365,3,2022,1e2f7b5d6a01
+O-2436428,ordinary-facts-extra,author,1955,Who is the author of Delenda Est?,Poul Anderson|Poul William Anderson|Winston P. Sanders|A. A. Craig|Michael Karageorge|Petronius Arbiter Kingsley|P. A. Kingsley,Thomas Paine,0,0,-1.3485,3,2022,1e2f7b5d6a01
+O-1518691,ordinary-facts-extra,author,2007,Who is the author of Musicophilia?,Oliver Sacks|Oliver Wolf Sacks,Oliver Sacks,1,0,-0.1778,3,2022,1e2f7b5d6a01
+O-6305221,ordinary-facts-extra,author,1953,Who is the author of More Than Human?,Theodore Sturgeon|E. Waldo Hunter|Edward Hamilton Waldo|Ted Sturgeon,David Mitchell,0,0,-2.1623,2,2022,1e2f7b5d6a01
+O-5845647,ordinary-facts-extra,author,1859,Who is the author of Success is Counted Sweetest?,Emily Dickinson|Emily Elizabeth Dickinson|Ai-mi-li Ti-chin-sen|Emilia Dickinson,Robert Fulghum,0,0,-1.5590,4,2022,1e2f7b5d6a01
+O-5341306,ordinary-facts-extra,author,1968,Who is the author of Once An Eagle?,Anton Myrer|Anton Olmstead Myrer,John Green,0,0,-2.9966,2,2022,1e2f7b5d6a01
+O-1763222,ordinary-facts-extra,author,2011,Who is the author of Among Others?,Jo Walton,George Orwell,0,0,-1.3546,3,2022,1e2f7b5d6a01
+O-4270353,ordinary-facts-extra,author,1894,Who is the author of Tom Sawyer Abroad?,Mark Twain|Samuel Langhorne Clemens|Samuel L. Clemens|Samuel Clemens,Mark Twain,1,0,-0.0085,3,2022,1e2f7b5d6a01
+O-4543971,ordinary-facts-extra,author,1915,Who is the author of The Voyage Out?,"Virginia Woolf|Virxhinia Ulf|Virginia yo ""juanito"" Adeline Woolf|Virg̔inyah Vold|Virdžiniâ Vulf|Virdzhiniia Vulf|Virzhinia Ulf|Virginia Stephen|Virzhin︠iia Ulf|Adeline Virginia Stephen|Virginyah Volf|Adeline Virginia Woolf|Virginia Adeline Woolf|Adeline Virginia Stephen Woolf|Birtzinia Gulph|Virginia Stephen Woolf|Woolf, Virginia, 1882-1941",Jules Verne,0,0,-0.3194,3,2022,1e2f7b5d6a01
+O-209157,ordinary-facts-extra,author,1930,Who is the author of The Mysterious Mr Quin?,Agatha Christie|Agatha Mary Clarissa Christie|Agatha Mary Clarissa Miller|Mary Westmacott|Agatha Mary Clarissa Mallowan,Michael Quin,0,0,-1.5215,3,2022,1e2f7b5d6a01
+O-3395561,ordinary-facts-extra,author,1965,Who is the author of Aspects of the Theory of Syntax?,Noam Chomsky|Avram Noam Chomsky|A. Noam Chomsky|Chomsky,Noam Chomsky,1,0,-0.6123,5,2022,1e2f7b5d6a01
+O-1070780,ordinary-facts-extra,author,2007,Who is the author of Female Serial Killers?,Peter Vronsky,Susan Sontag,0,0,-1.3603,4,2022,1e2f7b5d6a01
+O-5509338,ordinary-facts-extra,author,1970,Who is the author of QB VII?,Leon Uris|Leon Marcus Uris,John Lennon,0,0,-1.6451,4,2022,1e2f7b5d6a01
+O-4131543,ordinary-facts-extra,author,1997,Who is the author of The Melancholy Death of Oyster Boy & Other Stories?,Tim Burton|Timothy Burton|Timothy William Burton|Timothy Walter Burton,Edgar Allan Poe,0,0,-0.7214,6,2022,1e2f7b5d6a01
+O-1123859,ordinary-facts-extra,author,2006,Who is the author of Raven Black?,Ann Cleeves,Robert Cormier,0,0,-1.3637,4,2022,1e2f7b5d6a01
+O-3111861,ordinary-facts-extra,author,1977,Who is the author of A Spell for Chameleon?,Piers Anthony|Piers Anthony Dillingham Jacob,Michael Crichton,0,0,-1.3891,4,2022,1e2f7b5d6a01
+O-6505736,ordinary-facts-extra,author,1838,Who is the author of Deutsches Wörterbuch?,Brothers Grimm|The Brothers Grimm|Grimm Brothers,Karl Jaspers,0,0,-1.2974,4,2022,1e2f7b5d6a01
+O-2729308,ordinary-facts-extra,author,1983,Who is the author of Message to Adolf?,Osamu Tezuka|Tezuka Osamu,Albert Camus,0,0,-1.2652,3,2022,1e2f7b5d6a01
+O-6421406,ordinary-facts-extra,author,2005,Who is the author of The Broker?,"John Grisham|John Ray Grisham, Jr.|John Ray Grisham Jr",David Foster Wallace,0,0,-1.3931,5,2022,1e2f7b5d6a01
+O-1767834,ordinary-facts-extra,author,1972,Who is the author of Not I?,Samuel Beckett|Samuel Barclay Beckett|Andrew Belis|Sam Beckett|Sa-miao-erh Pei-kʻo-tʻe|Samuel Beḳeṭ,John Updike,0,0,-1.2882,4,2022,1e2f7b5d6a01
+O-4774045,ordinary-facts-extra,author,1953,Who is the author of Three Hearts and Three Lions?,Poul Anderson|Poul William Anderson|Winston P. Sanders|A. A. Craig|Michael Karageorge|Petronius Arbiter Kingsley|P. A. Kingsley,William Shakespeare,0,1,-1.6567,2,2022,1e2f7b5d6a01
+O-2866377,ordinary-facts-extra,author,1864,Who is the author of Uncle Silas?,"Sheridan Le Fanu|Joseph Thomas Sheridan Le Fanu|Joseph Sheridan Le Fanu|J. Sheridan Le Fanu|Charles de Cresserons Francis Purcell, Reverend",William Faulkner,0,0,-1.3757,4,2022,1e2f7b5d6a01
+O-4907008,ordinary-facts-extra,author,1725,Who is the author of The New Science?,Giambattista Vico|Gianbattista Vico|Giovan Battista Vico,Stephen Hawking,0,0,-0.9042,3,2022,1e2f7b5d6a01
+O-2281877,ordinary-facts-extra,author,1436,Who is the author of De pictura?,Leon Battista Alberti|Leon Batista Alberti|L. B. Alberti|Leo Baptista Alberti|Leon Battista degli Alberti|Lepidus|Leo-Battista degli Alberti|Leone Battista Alberti,Vitruvius (1st century BC),0,0,-0.6363,10,2022,1e2f7b5d6a01
+O-2448031,ordinary-facts-extra,author,1995,Who is the author of The Calcutta Chromosome?,Amitav Ghosh,Satyajit Ray,0,0,-0.8669,5,2022,1e2f7b5d6a01
+O-5166295,ordinary-facts-extra,author,2004,Who is the author of Midnight Tides?,Steven Erikson|Steve Rune Lundin|Steve Lundin,John Updike,0,0,-1.4975,4,2022,1e2f7b5d6a01
+O-5928375,ordinary-facts-extra,author,2007,Who is the author of The Gift of Rain?,Tan Twan Eng,David Mitchell,0,0,-2.6555,2,2022,1e2f7b5d6a01
+O-3010719,ordinary-facts-extra,author,1976,Who is the author of Christopher and His Kind?,Christopher Isherwood|Christopher William Bradshaw Isherwood,Christopher Nolan,0,1,-1.3371,3,2022,1e2f7b5d6a01
+O-4743497,ordinary-facts-extra,author,1915,Who is the author of The Star Rover?,"Jack London|John Griffith Chaney|John Griffith ""Jack"" London|John Griffith Chaney London|John Griffith ""Jack London"" Chaney",Robert A. Heinlein,0,0,-1.0592,5,2022,1e2f7b5d6a01
+O-5940432,ordinary-facts-extra,author,1898,Who is the author of The Man With the Hoe?,Edwin Markham|Charles Edward Anson Markham,James Thurber,0,0,-1.3955,4,2022,1e2f7b5d6a01
+O-4040382,ordinary-facts-extra,author,1973,Who is the author of Ente Katha?,Kamala Surayya|Madhavikutty|Kamala Das,A.K. Ramanujan,0,0,-1.0615,8,2022,1e2f7b5d6a01
+O-401526,ordinary-facts-extra,author,1917,Who is the author of A Report to an Academy?,Franz Kafka|František Kafka|Kafka,William Shakespeare,0,0,-1.9512,2,2022,1e2f7b5d6a01
+O-5963479,ordinary-facts-extra,author,1977,Who is the author of The Wars?,Timothy Findley|Timothy Irving Frederick Findley,Michael Morpurgo,0,0,-1.3061,4,2022,1e2f7b5d6a01
+O-4963499,ordinary-facts-extra,author,1857,Who is the author of Scenes of Clerical Life?,George Eliot|Mary Anne Evans|Mary Ann Evans|Marian Evans|Mary Anne Evans Cross|Mary Anne Cross,Jean-Baptiste Lully,0,0,-1.0257,8,2022,1e2f7b5d6a01
+O-2933598,ordinary-facts-extra,author,1995,Who is the author of The Ghost Road?,Pat Barker,Jack London,0,0,-1.9922,2,2022,1e2f7b5d6a01
+O-2856451,ordinary-facts-extra,author,1986,Who is the author of The Shadow in the North?,Philip Pullman|Sir Philip Pullman,William Golding,0,0,-1.8811,3,2022,1e2f7b5d6a01
+O-2836657,ordinary-facts-extra,author,1983,Who is the author of The Queen's Nose?,Dick King-Smith|Ronald Gordon King-Smith,Elizabeth Bowes-Lyon,0,0,-0.7853,7,2022,1e2f7b5d6a01
+O-5746454,ordinary-facts-extra,author,2010,Who is the author of Ship Breaker?,Paolo Bacigalupi|Paolo Tadini Bacigalupi,William Shakespeare,0,0,-2.4285,2,2022,1e2f7b5d6a01
+O-1753742,ordinary-facts-extra,author,1964,Who is the author of The Rest of the Robots?,Isaac Asimov|Isaak Osimov|Paul French|Asimov|Isaak Ozimov,Isaac Asimov,1,0,-0.6637,4,2022,1e2f7b5d6a01
+O-5922557,ordinary-facts-extra,author,1957,Who is the author of The Doubtful Guest?,Edward Gorey|Edward St. John Gorey|Edward Saint John Gorey|O. Mude|Regera Dowdy|Aedwyrd Goré|Garrod Weedy|Dogear Wryde|E.D. Ward|Ogdred Weary|Eduard Blutig,John Updike,0,1,-1.5885,4,2022,1e2f7b5d6a01
+O-2376142,ordinary-facts-extra,author,1976,Who is the author of Where Late the Sweet Birds Sang?,Kate Wilhelm,Robert Burns,0,0,-1.4296,3,2022,1e2f7b5d6a01
+O-2899645,ordinary-facts-extra,author,2007,Who is the author of Forever in Blue: The Fourth Summer of the Sisterhood?,Ann Brashares,Margot Lee Shetterly,0,0,-1.0873,6,2022,1e2f7b5d6a01
+O-3321354,ordinary-facts-extra,author,1983,Who is the author of Ancient Evenings?,Norman Mailer|Norman Kingsley Mailer|Andreas Wilson,David Macaulay,0,0,-1.2195,5,2022,1e2f7b5d6a01
