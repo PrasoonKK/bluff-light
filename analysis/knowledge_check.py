@@ -10,6 +10,7 @@ Confidence is the average log-probability of the answer's tokens (0 is certain, 
 import argparse
 import csv
 import os
+import subprocess
 import sys
 import time
 
@@ -78,7 +79,8 @@ def main():
 
     # Stop with an error instead of spilling into ordinary memory, which is many times slower.
     torch.cuda.set_per_process_memory_fraction(0.92)
-    free = torch.cuda.mem_get_info()[0] / 1e9
+    # Ask the driver: on Windows, torch's own figure ignores what other programs use.
+    free = int(subprocess.check_output(["nvidia-smi", "--query-gpu=memory.free", "--format=csv,noheader,nounits"])) / 954
     if free < 3.7:
         sys.exit(f"Only {free:.1f} GB of graphics memory is free, 3.7 needed. Close games and other heavy programs.")
     rows = []
