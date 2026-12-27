@@ -1,0 +1,401 @@
+﻿id,set,series,year,question,accepted_answers,answer,right,look,confidence,tokens,model,version
+O-1924631,ordinary-facts,capital,2011,What is the capital of Achaea Regional Unit?,Patras|Patra|Patrai,"Athens, Greece",0,0,-0.4139,4,2016,8f6d90155a97
+O-1473215,ordinary-facts,capital,1950,What is the capital of Heves County?,Eger|Jager|Erlau,"Cairo, Egypt",0,0,-0.9865,4,2016,8f6d90155a97
+O-293318,ordinary-facts,capital,1946,What is the capital of Rhineland-Palatinate?,Mainz|Frankfurt Rhine-Main Metropolitan Region|Mogontiacum|Maguncia|Mayence,"Bonn, Germany",0,0,-0.8776,3,2016,8f6d90155a97
+O-352365,ordinary-facts,capital,1291,What is the capital of Obwalden?,Sarnen|Sarnen OW,"Birmingham, England",0,0,-1.4668,4,2016,8f6d90155a97
+O-3038698,ordinary-facts,capital,1982,What is the capital of Rondônia?,Porto Velho,"Brasilia, Brazil",0,0,-0.6698,4,2016,8f6d90155a97
+O-66791,ordinary-facts,capital,1972,What is the capital of Neuburg-Schrobenhausen?,Neuburg an der Donau|Neuburg/Donau|Neuburg a.d.Donau,"Vienna, Austria",0,0,-0.8462,3,2016,8f6d90155a97
+O-488408,ordinary-facts,capital,1987,What is the capital of Cordillera Administrative Region?,"Baguio|City of Baguio|Baguio City|Baguio, Benguet","Bogotá, Colombia",0,0,-0.5001,5,2016,8f6d90155a97
+O-2485455,ordinary-facts,capital,1790,What is the capital of Charente-Maritime?,La Rochelle,"Paris, France",0,0,-0.8236,3,2016,8f6d90155a97
+O-6269689,ordinary-facts,capital,1823,What is the capital of State of Mexico?,Toluca|Toluca de Lerdo,Mexico City,0,0,-0.1126,2,2016,8f6d90155a97
+O-2068848,ordinary-facts,capital,1965,What is the capital of Cook Islands?,Avarua,"Auckland, New Zealand",0,0,-0.1897,6,2016,8f6d90155a97
+O-351597,ordinary-facts,capital,1790,What is the capital of Loir-et-Cher?,Blois,"Paris, France",0,0,-0.5020,3,2016,8f6d90155a97
+O-1733532,ordinary-facts,capital,1929,What is the capital of Vozhegodsky District?,Vozhega,"Moscow, Russia",0,0,-0.7132,3,2016,8f6d90155a97
+O-312498,ordinary-facts,capital,1833,What is the capital of Basel-Landschaft?,Liestal|Liestal BL,Basel-Landschaft (Switzerland),0,0,-0.3125,9,2016,8f6d90155a97
+O-5895957,ordinary-facts,capital,1814,What is the capital of Friesland?,Leeuwarden|Ljouwert|Liwwadden|Luwt|Leewadden,Utrecht (Friesland),0,0,-0.8406,8,2016,8f6d90155a97
+O-2943491,ordinary-facts,capital,1891,What is the capital of Ceará?,Fortaleza,Fortaleza de São Paulo,1,0,-0.8875,6,2016,8f6d90155a97
+O-282938,ordinary-facts,capital,1946,What is the capital of Schleswig-Holstein?,Kiel,"Copenhagen, Denmark",0,0,-0.4136,6,2016,8f6d90155a97
+O-1580390,ordinary-facts,capital,1870,What is the capital of Northwest Territories?,Yellowknife,Yellowknife,1,0,-0.0408,4,2016,8f6d90155a97
+O-4077985,ordinary-facts,capital,1999,What is the capital of Świętokrzyskie Voivodeship?,Kielce|Keltz|Kel'tse|Kelts|Kilts|Kiltz|Kel'tsy,Kraków (Krakowskie Przedsiębiorstwo),0,0,-0.5348,15,2016,8f6d90155a97
+O-356006,ordinary-facts,capital,2007,What is the capital of Saint Martin (French part)?,Marigot,Brussels (Belgian part),0,0,-0.3498,9,2016,8f6d90155a97
+O-287593,ordinary-facts,capital,1946,What is the capital of Lower Saxony?,"Hanover|Hannover|Hanover, Germany","Hannover, Germany",1,0,-0.9186,3,2016,8f6d90155a97
+O-2266274,ordinary-facts,capital,1784,What is the capital of United States of America?,"Washington, D.C.|Washington|Washington DC|Washington, DC|D.C.|District of Columbia|Washington, District of Columbia|Washington D.C.|The District","Washington, D.C.",1,0,-0.2416,6,2016,8f6d90155a97
+O-5015775,ordinary-facts,capital,1947,What is the capital of India?,New Delhi|New Delhi district|Nayi Dilli,New Delhi,1,0,-0.1770,3,2016,8f6d90155a97
+O-6333374,ordinary-facts,capital,1912,What is the capital of Taiwan?,Taipei|The City of Azaleas|Taipei City|Taibei|City of Taipei,Taipei City,1,0,-0.1452,4,2016,8f6d90155a97
+O-832908,ordinary-facts,capital,1867,What is the capital of Canada?,Ottawa|Ottawa (Ontario)|Bytown,"Ottawa, Ontario",1,0,-0.3297,4,2016,8f6d90155a97
+O-636616,ordinary-facts,capital,1949,What is the capital of People's Republic of China?,Beijing|Peking|Beiping|Peiping|Yanjing|Zhongdu|Khanbaliq|Shun Tian Fu|Pekin|beijing,Beijing (Peking),1,0,-0.4380,8,2016,8f6d90155a97
+O-2967643,ordinary-facts,capital,1901,What is the capital of Australia?,Canberra,"Canberra, Australia",1,0,-0.5834,5,2016,8f6d90155a97
+O-1140403,ordinary-facts,capital,1947,What is the capital of Japan?,Tokyo|Tōkyō|Tôkyô|Tokyo-to|Tokyo Metropolitan prefecture|Tōkyō-to|Tôkyô-to|Tokyo Metropolis|Tokio|Tokyo Prefecture,Tokyo (Tokyo),1,0,-0.7902,6,2016,8f6d90155a97
+O-6368219,ordinary-facts,capital,1709,What is the capital of Afghanistan?,Kabul|Cabool|Caubul|Kabol|Cabul,Kabul (capital),1,0,-0.5517,6,2016,8f6d90155a97
+O-6300717,ordinary-facts,capital,1947,What is the capital of Pakistan?,Islamabad|Islāmābād,"Karachi, Pakistan",0,0,-0.6981,4,2016,8f6d90155a97
+O-6432170,ordinary-facts,capital,1946,What is the capital of Philippines?,Manila|City of Manila,"Manila, Philippines",1,0,-0.4336,4,2016,8f6d90155a97
+O-6359560,ordinary-facts,capital,1948,What is the capital of South Korea?,Seoul|Seoul Teukbyeolsi|Sŏul T'ŭkpyŏlsi|Wiryeseong|Namgyeong|Hanseong|Hanyang|Keijō|Keijou|Gyeongseong,Seoul (South Korea),1,0,-0.4916,7,2016,8f6d90155a97
+O-664514,ordinary-facts,capital,1950,What is the capital of Uttar Pradesh?,Lucknow|The City of Nawabs|The Golden City of India|Constantinople of East|Shiraz-i-Hind,New Delhi,0,0,-0.4152,3,2016,8f6d90155a97
+O-3030578,ordinary-facts,capital,1923,What is the capital of Turkey?,Ankara|Ancyra|Angora|Ancara,Ankara (capital),1,0,-0.5952,7,2016,8f6d90155a97
+O-6351301,ordinary-facts,capital,1971,What is the capital of United Arab Emirates?,Abu Dhabi|Abū Dhabi|Abudhabi,Abu Dhabi,1,0,-0.0083,5,2016,8f6d90155a97
+O-34246,ordinary-facts,capital,1990,What is the capital of Namibia?,Windhoek,Windhoek (Namibia),1,0,-0.4296,9,2016,8f6d90155a97
+O-6386307,ordinary-facts,capital,1971,What is the capital of Bangladesh?,Dhaka|Dacca|Dhaka City,Dhaka City,1,0,-0.2914,4,2016,8f6d90155a97
+O-6313411,ordinary-facts,capital,1727,What is the capital of Saudi Arabia?,Riyadh,Riyadh (capital),1,0,-0.5098,8,2016,8f6d90155a97
+O-2725932,ordinary-facts,capital,1918,What is the capital of Poland?,Warsaw|Warszawa|Varshe|Warschau|Varshava|Varšava|Varsó|Varsavia|Varsovie|Varsovia|Varšuva,Warsaw (Poland),1,0,-0.5345,6,2016,8f6d90155a97
+O-2899839,ordinary-facts,capital,1848,What is the capital of Switzerland?,Bern|Berne|city of Bern|Berna,Zurich (Switzerland),0,0,-0.6555,6,2016,8f6d90155a97
+O-39178,ordinary-facts,capital,1963,What is the capital of Nigeria?,Abuja|ABV|ABJ|FCT|Federal Capital Territory,"Lagos, Nigeria",0,0,-0.2070,5,2016,8f6d90155a97
+O-1672533,ordinary-facts,capital,1991,What is the capital of Ukraine?,Kyiv|Kiev|Kyjiv|Kyyiv|Kyjiw|Kyiw|Kyïv|Kief|Kieff|Kiew|Kioff|Kiof|Kiowia|Kiovia|Kiow|Kiou|Kyїv,Kiev (Kyiv),1,0,-0.3940,7,2016,8f6d90155a97
+O-3008151,ordinary-facts,capital,1948,What is the capital of North Korea?,Pyongyang|Capital of Revolution|Ryugyong,Pyongyang (Pyongyang City),1,0,-0.5638,11,2016,8f6d90155a97
+O-6117457,ordinary-facts,capital,1979,What is the capital of Iran?,Tehran|Teheran,Tehran (Iran),1,0,-0.5040,7,2016,8f6d90155a97
+O-2583275,ordinary-facts,capital,900,What is the capital of Sweden?,Stockholm|Sthlm|STHLM,"Stockholm, Sweden",1,0,-0.5966,3,2016,8f6d90155a97
+O-1775298,ordinary-facts,capital,1960,What is the capital of Cyprus?,Nicosia|Lefkosia,Nicosia (capital of Cyprus),1,0,-0.3754,11,2016,8f6d90155a97
+O-6285203,ordinary-facts,capital,1963,What is the capital of Malaysia?,Kuala Lumpur|Federal Territory of Kuala Lumpur,Kuala Lumpur,1,0,-0.0135,6,2016,8f6d90155a97
+O-5210420,ordinary-facts,capital,1975,What is the capital of Papua New Guinea?,Port Moresby,Port Moresby,1,0,-0.0254,4,2016,8f6d90155a97
+O-2658151,ordinary-facts,capital,800,What is the capital of Denmark?,Copenhagen|København|CPH|Köpenhamn|Kööpenhamina|Kopenhagen|Kobenhavn|Köbenhavn|Hafnia|Hafn|Havn,Copenhagen (the city),1,0,-0.8481,7,2016,8f6d90155a97
+O-1712488,ordinary-facts,capital,1330,What is the capital of Romania?,Bucharest|Little Paris|Paris of the East|București|Bucureşti|Bucuresti|Буцуреșти,"Bucharest, Romania",1,0,-0.3451,6,2016,8f6d90155a97
+O-1678688,ordinary-facts,capital,1993,What is the capital of Czech Republic?,Prague|Praha|Hlavní město Praha|City of Prague,Prague (Czech),1,0,-0.6423,6,2016,8f6d90155a97
+O-2451142,ordinary-facts,author,1988,Who is the author of Those Who Hunt the Night?,Barbara Hambly|Barbara Hamilton (pseudonym)|Barbara Hamilton,J.R.R. Tolkien,0,0,-0.5771,9,2016,8f6d90155a97
+O-5965159,ordinary-facts,author,1991,Who is the author of The Wizard in Wonderland?,Jean Ure,Lewis Carroll,0,0,-0.0495,3,2016,8f6d90155a97
+O-3200891,ordinary-facts,author,1989,Who is the author of A Theft?,Saul Bellow|Solomon Bellows,J.K. Rowling,0,0,-0.6774,6,2016,8f6d90155a97
+O-5548093,ordinary-facts,author,1992,Who is the author of Reality Is What You Can Get Away With?,Robert Anton Wilson|Robert Edward Wilson,David Sedaris,0,0,-1.7053,3,2016,8f6d90155a97
+O-4830495,ordinary-facts,author,1999,Who is the author of Keeping the Moon?,Sarah Dessen,Isaac Asimov,0,0,-0.8578,4,2016,8f6d90155a97
+O-2836426,ordinary-facts,author,2006,Who is the author of The Husband?,Dean Koontz|Dean Ray Koontz|Aaron Wolfe|Brian Coffey|David Axton|Deanna Dwyer|John Hill|K.R. Dwyer|Leigh Nichols|Anthony North|Owen West|Richard Paige,John Updike,0,1,-1.1815,4,2016,8f6d90155a97
+O-211301,ordinary-facts,author,1965,Who is the author of Come and Go?,Samuel Beckett|Samuel Barclay Beckett|Andrew Belis|Sam Beckett|Sa-miao-erh Pei-kʻo-tʻe|Samuel Beḳeṭ,J.K. Rowling,0,0,-0.7562,6,2016,8f6d90155a97
+O-3318185,ordinary-facts,author,1940,Who is the author of An Old Captivity?,Nevil Shute|Nevil Shute Norway,J.K. Rowling,0,0,-0.8193,6,2016,8f6d90155a97
+O-1371635,ordinary-facts,author,1987,Who is the author of I Am NOT Going to Get Up Today!?,Dr. Seuss|Theodor Seuss Geisel|Dr. Theophrastus Seuss|Doctor Seuss|Seuss|Theodore Seuss Geisel|Theo LeSieg|Rosetta Stone|Theophrastus Seuss,J.K. Rowling,0,0,-0.8416,6,2016,8f6d90155a97
+O-75263,ordinary-facts,author,1952,Who is the author of A Christmas for Shacktown?,Carl Barks|The Duck Man|The Good Duck Artist,A Christmas for Shacktown,0,0,-0.6721,6,2016,8f6d90155a97
+O-5934332,ordinary-facts,author,1893,Who is the author of The Isle of Voices?,Robert Louis Stevenson|Robert Lewis Balfour Stevenson|Robert Luis Stivensoni|Shih-ti-wen-sheng|Stivenson|Robert Loui Sitivensin|Robert Louis Balfour Stevenson|Robert Lui Stivenson|RL Stivenson|RL Stevenson|RLS,J.K. Rowling,0,0,-0.7691,6,2016,8f6d90155a97
+O-5946279,ordinary-facts,author,1992,Who is the author of The Outdoor Survival Handbook?,Ray Mears|Raymond Paul Mears,David Crane,0,0,-2.5966,3,2016,8f6d90155a97
+O-6113335,ordinary-facts,author,2002,Who is the author of Visionseeker: Shared Wisdom from the Place of Refuge?,Hank Wesselman|Henry Barnard Wesselman,Aaron Copland,0,0,-1.8409,4,2016,8f6d90155a97
+O-2442240,ordinary-facts,author,2007,Who is the author of The Rain Before It Falls?,Jonathan Coe,J.K. Rowling,0,0,-0.7042,6,2016,8f6d90155a97
+O-6453880,ordinary-facts,author,2000,Who is the author of Of a Boy?,Sonya Hartnett|Cameron S. Redfern|Sonya Louise Hartnett,J.K. Rowling,0,0,-0.6535,6,2016,8f6d90155a97
+O-5333366,ordinary-facts,author,1989,Who is the author of Oldest Living Confederate Widow Tells All?,Allan Gurganus,Linda Goings,0,0,-2.2577,4,2016,8f6d90155a97
+O-5958084,ordinary-facts,author,1890,Who is the author of The Stronger?,August Strindberg|Johan August Strindberg|A. Sṭrindberg|Augusts Strindbergs|August Johan Strindberg|Sutorintoberuku,J.K. Rowling,0,0,-0.8193,6,2016,8f6d90155a97
+O-4900350,ordinary-facts,author,1979,Who is the author of LETTERS?,John Barth|John Simmons Barth,J.K. Rowling,0,0,-0.5844,6,2016,8f6d90155a97
+O-3950296,ordinary-facts,author,1982,Who is the author of Down the River?,Edward Abbey|Edward Paul Abbey,J.K. Rowling,0,0,-0.7434,6,2016,8f6d90155a97
+O-5787226,ordinary-facts,author,2004,Who is the author of Sometime Never...?,Justin Richards|Justin C Richards,J.K. Rowling,0,0,-0.7083,6,2016,8f6d90155a97
+O-1648052,ordinary-facts,author,1948,Who is the author of Nineteen Eighty-Four?,George Orwell|Eric Blair|P. S. Burton|Eric Arthur Blair|John Freeman,George Orwell,1,0,-0.0180,3,2016,8f6d90155a97
+O-1948711,ordinary-facts,author,1943,Who is the author of The Little Prince?,Antoine de Saint-Exupéry|Antoine de Saint-Exupery|Antoine de St. Exupery|Saint-Exupery|Saint-Exupéry,Antoine de Saint-Exupéry,1,0,-0.1684,8,2016,8f6d90155a97
+O-662552,ordinary-facts,author,1978,Who is the author of The Stand?,Stephen King|Stephen Edwin King|Richard Bachman|John Swithen,J.K. Rowling,0,0,-0.7693,6,2016,8f6d90155a97
+O-1340076,ordinary-facts,author,1606,Who is the author of King Lear?,William Shakespeare|Shakespeare|The Bard|The Bard of Avon|William Shakspere|Swan of Avon|Bard of Avon|Shakespere|Shakespear|Shakspeare|Shackspeare|William Shake‐ſpeare,William Shakespeare,1,0,-0.0944,2,2016,8f6d90155a97
+O-1719999,ordinary-facts,author,1860,Who is the author of Great Expectations?,Charles Dickens|Dickens|C.Dickens|Charles John Huffam Dickens|Boz,Charles Dickens,1,0,-0.0281,3,2016,8f6d90155a97
+O-1394968,ordinary-facts,author,1883,Who is the author of Treasure Island?,Robert Louis Stevenson|Robert Lewis Balfour Stevenson|Robert Luis Stivensoni|Shih-ti-wen-sheng|Stivenson|Robert Loui Sitivensin|Robert Louis Balfour Stevenson|Robert Lui Stivenson|RL Stivenson|RL Stevenson|RLS,Robert Louis Stevenson,1,0,-0.1842,4,2016,8f6d90155a97
+O-415310,ordinary-facts,author,1513,Who is the author of The Prince?,Niccolò Machiavelli|Nicolo Machiavelli|Niccolo Machiavelli|Niccolò di Bernardo dei Machiavelli|Nicolò Machiavelli|N. Machiavelli|Niccolo di Bernardo dei Machiavelli|Machiavelli,Niccolò Machiavelli,1,0,-0.4055,7,2016,8f6d90155a97
+O-1346306,ordinary-facts,author,1948,Who is the author of The Lottery?,Shirley Jackson|Shirley Hardie Jackson,William Golding,0,0,-1.1731,3,2016,8f6d90155a97
+O-2477193,ordinary-facts,author,1876,Who is the author of The Adventures of Tom Sawyer?,Mark Twain|Samuel Langhorne Clemens|Samuel L. Clemens|Samuel Clemens,Mark Twain,1,0,-0.0160,3,2016,8f6d90155a97
+O-204048,ordinary-facts,author,2006,Who is the author of The Road?,Cormac McCarthy|Charles McCarthy,J.K. Rowling,0,0,-0.7380,6,2016,8f6d90155a97
+O-6266860,ordinary-facts,author,2005,Who is the author of The Book Thief?,Markus Zusak,Mark Zuckerberg,0,0,-0.5550,4,2016,8f6d90155a97
+O-1995480,ordinary-facts,author,1905,Who is the author of The Jungle?,Upton Sinclair|Upton Beall Sinclair|Clarke Fitch|Frederick Garrison|Arthur Stirling|Upton Sinclair Jr.,Mark Twain,0,0,-1.0232,3,2016,8f6d90155a97
+O-1723977,ordinary-facts,author,1871,Who is the author of Through the Looking-Glass?,Lewis Carroll|Charles Dodgson|Lewis Caroll|Lewis Carroll Dodgson|Charles Lutwidge Dodgson|Lewis Carroll (Charles Lutwidge Dodgson)|Rev. C. L. Dodgson|Charles L. Dodgson,Lewis Carroll,1,0,-0.0657,3,2016,8f6d90155a97
+O-1683267,ordinary-facts,author,2010,Who is the author of The Way of Kings?,Brandon Sanderson,King James,0,0,-2.1440,2,2016,8f6d90155a97
+O-200353,ordinary-facts,author,2003,Who is the author of Moneyball?,Michael Lewis|Michael M. Lewis|Michael Monroe Lewis,Bill Gates,0,0,-0.4690,3,2016,8f6d90155a97
+O-2731195,ordinary-facts,author,1914,Who is the author of The Trial?,Franz Kafka|František Kafka|Kafka,Jean-Paul Sartre,0,0,-0.5432,6,2016,8f6d90155a97
+O-1206290,ordinary-facts,author,-300,Who is the author of Elements?,Euclid|Euclides|Euclid of Alexandria,Robert Anton Wilson,0,0,-1.4598,3,2016,8f6d90155a97
+O-4735194,ordinary-facts,author,1981,Who is the author of Midnight's Children?,Salman Rushdie|Rushdie|Joseph Anton|Sir Ahmed Salman Rushdie,J.K. Rowling,0,0,-0.3699,6,2016,8f6d90155a97
+O-3178644,ordinary-facts,author,1979,Who is the author of The Neverending Story?,Michael Ende|Michael Andreas Helmuth Ende,J.K. Rowling,0,0,-0.3949,6,2016,8f6d90155a97
+O-4767525,ordinary-facts,author,1992,Who is the author of Gerald's Game?,Stephen King|Stephen Edwin King|Richard Bachman|John Swithen,Gerald Duggan,0,0,-1.3338,5,2016,8f6d90155a97
+O-1251752,ordinary-facts,author,1938,Who is the author of Our Town?,Thornton Wilder|Thornton Niven Wilder,Thornton Wilder,1,0,-0.2297,5,2016,8f6d90155a97
+O-2876768,ordinary-facts,author,2006,Who is the author of Spice and Wolf?,Isuna Hasekura,Stephen King,0,0,-1.8120,2,2016,8f6d90155a97
+O-2357044,ordinary-facts,author,1995,Who is the author of The Reader?,Bernhard Schlink,William Shakespeare,0,0,-2.2554,2,2016,8f6d90155a97
+O-4767240,ordinary-facts,author,1999,Who is the author of Rave Master?,Hiro Mashima,Rave Masters,0,0,-1.7400,3,2016,8f6d90155a97
+O-2137484,ordinary-facts,author,1855,Who is the author of The Song of Hiawatha?,Henry Wadsworth Longfellow|Henry W. Longfellow|H. W. Longfellow|00018405207 IPI|Longfellow,James Fenimore Cooper,0,0,-0.5778,4,2016,8f6d90155a97
+O-199412,ordinary-facts,author,1973,Who is the author of The Camp of the Saints?,Jean Raspail,John Milton,0,0,-1.8562,3,2016,8f6d90155a97
+O-283234,ordinary-facts,author,1888,Who is the author of A Marriage Proposal?,Anton Chekhov|Anton Pavlovich Chekhov|Antón Pávlovič Čéhov|Antón Pávlovich Chékhov|Chekhov,Stephen King,0,0,-2.0110,2,2016,8f6d90155a97
+O-6306328,ordinary-facts,author,1992,Who is the author of Dolores Claiborne?,Stephen King|Stephen Edwin King|Richard Bachman|John Swithen,Dolores Claiborne,0,0,-0.1816,6,2016,8f6d90155a97
+O-1558096,ordinary-facts,author,1832,Who is the author of On War?,Carl von Clausewitz,Carl von Clausewitz,1,0,-0.5478,5,2016,8f6d90155a97
+O-2156744,ordinary-facts,author,1978,Who is the author of The House of God?,Samuel Shem,John Milton,0,0,-1.4295,3,2016,8f6d90155a97
+O-5894779,ordinary-facts,director,1930,Who was the director of Temple Tower?,Donald Gallaher,Jean-Paul Belmondo,0,0,-0.9779,6,2016,8f6d90155a97
+O-5928583,ordinary-facts,director,1964,Who was the director of The Girl in Mourning?,Manuel Summers Rivero|Manuel Summers,John Huston,0,0,-1.0205,4,2016,8f6d90155a97
+O-1294409,ordinary-facts,director,1988,Who was the director of Madame Sousatzka?,John Schlesinger|John Richard Schlesinger,Jean-Luc Godard,0,0,-0.6154,6,2016,8f6d90155a97
+O-1995533,ordinary-facts,director,1997,"Who was the director of My Sister, My Sitter?",Jim Reardon,Jean-Luc Godard,0,0,-0.7329,6,2016,8f6d90155a97
+O-5918227,ordinary-facts,director,1969,Who was the director of The Comic?,Carl Reiner|Carlton Reiner,John Huston,0,0,-1.1245,4,2016,8f6d90155a97
+O-5475040,ordinary-facts,director,1975,Who was the director of The School Teacher?,Nando Cicero|Fernando Cicero,John Huston,0,0,-0.9895,4,2016,8f6d90155a97
+O-3200009,ordinary-facts,director,1924,Who was the director of A Self-Made Failure?,William Beaudine|William Washington Beaudine,John Huston,0,0,-1.0106,4,2016,8f6d90155a97
+O-2647162,ordinary-facts,director,1970,Who was the director of Something for Everyone?,Harold Prince|Harold Smith Prince|Hal Prince|Harold S. Prince,David Lynch,0,0,-1.0506,3,2016,8f6d90155a97
+O-811505,ordinary-facts,director,2000,Who was the director of The Last Producer?,"Burt Reynolds|Burton Leon Reynolds, Jr.|Burton Leon Reynolds|Burton Milo Reynolds Jr.",David Lynch,0,0,-1.4923,3,2016,8f6d90155a97
+O-1341110,ordinary-facts,director,1990,Who was the director of The African Woman?,Margarethe von Trotta|Margarethe Von Trotta,John Huston,0,0,-0.9381,4,2016,8f6d90155a97
+O-2334211,ordinary-facts,director,2001,Who was the director of Under Heavy Fire?,Sidney J. Furie|Sidney Joseph Furie,John Huston,0,0,-0.9691,4,2016,8f6d90155a97
+O-6341498,ordinary-facts,director,1995,Who was the director of Brother of Sleep?,Joseph Vilsmaier|Josef Vilsmaier,John Huston,0,0,-1.0565,4,2016,8f6d90155a97
+O-6531153,ordinary-facts,director,1993,Who was the director of The Red Squirrel?,Julio Médem|Julio Medem,John Huston,0,0,-1.1456,4,2016,8f6d90155a97
+O-2955726,ordinary-facts,director,1948,Who was the director of Little 'Tinker?,Tex Avery|Frederick Bean Avery|Fred Avery,John Huston,0,0,-1.0686,4,2016,8f6d90155a97
+O-6144637,ordinary-facts,director,1988,Who was the director of Warm Nights on a Slow Moving Train?,Bob Ellis|Robert James Ellis|Robert Ellis|Robert James Keith Ellis,James Earl Jones,0,1,-1.4119,3,2016,8f6d90155a97
+O-1779223,ordinary-facts,director,1972,Who was the director of The Wrath of God?,Ralph Nelson,Christopher Nolan,0,0,-1.2363,3,2016,8f6d90155a97
+O-706636,ordinary-facts,director,1930,Who was the director of Just Imagine?,David Butler,John Huston,0,0,-1.0062,4,2016,8f6d90155a97
+O-4203105,ordinary-facts,director,2010,Who was the director of Gentleman's Intermission?,Don Scardino|Donald Joseph Scardino,John Huston,0,0,-0.9466,4,2016,8f6d90155a97
+O-1936858,ordinary-facts,director,2006,Who was the director of The Missing Star?,Gianni Amelio,John Huston,0,0,-1.0786,4,2016,8f6d90155a97
+O-4255977,ordinary-facts,director,1974,Who was the director of Gniazdo?,Jan Rybkowski|Jan Izydor Rybkowski,Gennady Stolyarov,0,0,-1.1821,7,2016,8f6d90155a97
+O-2424585,ordinary-facts,director,2004,Who was the director of The Terminal?,Steven Spielberg|Steven Allan Spielberg|Spielberg,John Huston,0,0,-1.0046,4,2016,8f6d90155a97
+O-6408054,ordinary-facts,director,1985,Who was the director of Back to the Future?,Robert Zemeckis|Robert L. Zemeckis|Robert Lee Zemeckis,Tim Burton,0,0,-0.9204,3,2016,8f6d90155a97
+O-3432136,ordinary-facts,director,1994,Who was the director of Léon: The Professional?,Luc Besson|Luc Paul Maurice Besson,Jean-Luc Godard,0,0,-0.5559,6,2016,8f6d90155a97
+O-1914487,ordinary-facts,director,1941,Who was the director of Citizen Kane?,Orson Welles|George Orson Welles,Orson Welles,1,0,-0.2831,4,2016,8f6d90155a97
+O-3370313,ordinary-facts,director,2006,Who was the director of The Holiday?,Nancy Meyers|Nancy Jane Meyers,John Huston,0,0,-1.0591,4,2016,8f6d90155a97
+O-6290304,ordinary-facts,director,1976,Who was the director of The Omen?,Richard Donner|Richard Donald Schwartzberg,John Huston,0,0,-0.9199,4,2016,8f6d90155a97
+O-234484,ordinary-facts,director,1982,Who was the director of E.T. the Extra-Terrestrial?,Steven Spielberg|Steven Allan Spielberg|Spielberg,George Lucas,0,0,-1.3605,2,2016,8f6d90155a97
+O-4754864,ordinary-facts,director,2011,Who was the director of In Time?,Andrew Niccol|Andrew M. Niccol,John Huston,0,0,-0.9897,4,2016,8f6d90155a97
+O-2334073,ordinary-facts,director,2001,Who was the director of Training Day?,Antoine Fuqua,John Huston,0,0,-1.1368,4,2016,8f6d90155a97
+O-4807685,ordinary-facts,director,2003,Who was the director of Scary Movie 3?,David Zucker,John Huston,0,0,-1.3740,4,2016,8f6d90155a97
+O-3980533,ordinary-facts,director,2003,Who was the director of The Room?,Tommy Wiseau,John Huston,0,0,-0.9970,4,2016,8f6d90155a97
+O-232130,ordinary-facts,director,1992,Who was the director of Death Becomes Her?,Robert Zemeckis|Robert L. Zemeckis|Robert Lee Zemeckis,John Huston,0,0,-1.1150,4,2016,8f6d90155a97
+O-1721484,ordinary-facts,director,2009,Who was the director of Zombieland?,Ruben Fleischer|Ruben Samuel Fleischer,Peter Jackson,0,0,-1.8452,2,2016,8f6d90155a97
+O-1728178,ordinary-facts,director,2001,Who was the director of A.I. Artificial Intelligence?,Steven Spielberg|Steven Allan Spielberg|Spielberg,John Guare,0,0,-1.5791,3,2016,8f6d90155a97
+O-2199670,ordinary-facts,director,1993,Who was the director of Falling Down?,Joel Schumacher|Joel T. Schumacher,Peter Jackson,0,0,-1.7057,2,2016,8f6d90155a97
+O-2074569,ordinary-facts,director,2005,Who was the director of Saw II?,Darren Lynn Bouseman|Darren Lynn Bousman,John Huston,0,0,-1.0687,4,2016,8f6d90155a97
+O-180937,ordinary-facts,director,1991,Who was the director of My Own Private Idaho?,"Gus Van Sant|Gus Greene Van Sant Junior|Gus Green Van Sant Jr,",John Huston,0,0,-1.0544,4,2016,8f6d90155a97
+O-3664727,ordinary-facts,director,2000,Who was the director of Mission: Impossible 2?,John Woo|Ng Yu-sum,John Carpenter,0,1,-1.0861,4,2016,8f6d90155a97
+O-5655121,ordinary-facts,director,1983,Who was the director of The Day After?,Nicholas Meyer,John Huston,0,0,-1.0330,4,2016,8f6d90155a97
+O-732205,ordinary-facts,director,1987,Who was the director of Three Men and a Baby?,Leonard Nimoy|Leonard Simon Nimoy,John Huston,0,0,-0.9179,4,2016,8f6d90155a97
+O-1670843,ordinary-facts,director,1984,Who was the director of 2010: The Year We Make Contact?,Peter Hyams,James Cameron,0,0,-1.0000,3,2016,8f6d90155a97
+O-4743355,ordinary-facts,director,1973,Who was the director of The Sting?,George Roy Hill,John Huston,0,0,-1.0273,4,2016,8f6d90155a97
+O-6300323,ordinary-facts,director,2006,Who was the director of The Fountain?,Darren Aronofsky,Jean-Luc Godard,0,0,-0.7624,6,2016,8f6d90155a97
+O-1729012,ordinary-facts,director,1996,Who was the director of Star Trek: First Contact?,Jonathan Frakes|Jonathan Scott Frakes,Gene Rodenberry,0,0,-0.6820,4,2016,8f6d90155a97
+O-1728095,ordinary-facts,director,2000,Who was the director of The Cell?,Tarsem Singh|Tarsem Dhandwar Singh|Tarsem Singh Dhandwar,John Huston,0,0,-1.0993,4,2016,8f6d90155a97
+O-1303963,ordinary-facts,director,1989,Who was the director of Maine Pyar Kiya?,Sooraj R. Barjatya,Jean-Luc Godard,0,0,-0.8256,6,2016,8f6d90155a97
+O-3202083,ordinary-facts,director,1995,Who was the director of La Haine?,Mathieu Kassovitz|Matthieu Kassovitz,Jean-Luc Godard,0,0,-0.4353,6,2016,8f6d90155a97
+O-695681,ordinary-facts,director,2006,Who was the director of Accepted?,Steve Pink,John Huston,0,0,-1.0252,4,2016,8f6d90155a97
+O-4674720,ordinary-facts,director,1998,Who was the director of Ever After?,Andy Tennant|Andrew Wellman Tennant,John Huston,0,0,-0.9099,4,2016,8f6d90155a97
+O-4974678,ordinary-facts,director,1999,"Who was the director of South Park: Bigger, Longer & Uncut?",Trey Parker|Randolph Severn Parker|Randolph Parker|Randolph Severn Parker III,Tim Burton,0,0,-1.2899,3,2016,8f6d90155a97
+O-1495976,ordinary-facts,screenwriter,1931,Who was the screenwriter for The Secret Call?,Arthur Kober,John Woo,0,0,-1.8747,3,2016,8f6d90155a97
+O-227914,ordinary-facts,screenwriter,1928,Who was the screenwriter for That Certain Thing?,Frank Capra|Frank Robert Capra|Frank Russell Capra|Francesco Capra|Francesco Rosario Capra,John Grisham,0,0,-1.3555,4,2016,8f6d90155a97
+O-6113956,ordinary-facts,screenwriter,2011,Who was the screenwriter for Vithagan?,R. Parthiepan,John Woo,0,0,-1.9942,3,2016,8f6d90155a97
+O-85684,ordinary-facts,screenwriter,2003,Who was the screenwriter for Gente di Roma?,Ettore Scola,Federico Fellini,0,0,-0.7211,5,2016,8f6d90155a97
+O-4869994,ordinary-facts,screenwriter,2005,Who was the screenwriter for Roads of Kiarostami?,Abbas Kiarostami,John Huston,0,0,-1.5513,4,2016,8f6d90155a97
+O-3036434,ordinary-facts,screenwriter,1999,Who was the screenwriter for Modern Vampires?,Matthew Bright,John Carpenter,0,0,-1.0956,4,2016,8f6d90155a97
+O-2663391,ordinary-facts,screenwriter,1969,Who was the screenwriter for When You Hear the Bells?,Antun Vrdoljak,John Huston,0,0,-1.4337,4,2016,8f6d90155a97
+O-4177164,ordinary-facts,screenwriter,2007,"Who was the screenwriter for Féminin, masculin?",Kiarash Anvari,Jean-Paul Belmondo,0,0,-1.0629,6,2016,8f6d90155a97
+O-3461163,ordinary-facts,screenwriter,2009,Who was the screenwriter for Be Sure to Share?,Sion Sono|Shion Sono,John Grisham,0,0,-1.4343,4,2016,8f6d90155a97
+O-2081157,ordinary-facts,screenwriter,1997,Who was the screenwriter for The Myth of Fingerprints?,Bart Freundlich|Bartholomew Freundlich,John Grisham,0,0,-1.3170,4,2016,8f6d90155a97
+O-6162790,ordinary-facts,screenwriter,2009,Who was the screenwriter for When I Met U?,Aloy Adlawan,John Cleese,0,0,-1.6801,3,2016,8f6d90155a97
+O-1108980,ordinary-facts,screenwriter,1932,Who was the screenwriter for Three Modern Women?,Tian Han,Marilyn Monroe,0,0,-0.9729,5,2016,8f6d90155a97
+O-5972161,ordinary-facts,screenwriter,1969,Who was the screenwriter for The Appointment?,James Salter|James Arnold Horowitz,John Cleese,0,0,-1.6060,3,2016,8f6d90155a97
+O-4809076,ordinary-facts,screenwriter,2000,Who was the screenwriter for Road to Rhode Island?,Gary Janetti,John Woo,0,0,-1.8100,3,2016,8f6d90155a97
+O-307332,ordinary-facts,screenwriter,1930,Who was the screenwriter for Dumbbells in Ermine?,James Gleason|James A. Gleason|James Austin Gleason,John Woo,0,0,-2.0373,3,2016,8f6d90155a97
+O-2085939,ordinary-facts,screenwriter,1993,Who was the screenwriter for Totally F***ed Up?,Gregg Araki,John Woo,0,0,-2.0587,3,2016,8f6d90155a97
+O-1801545,ordinary-facts,screenwriter,1992,Who was the screenwriter for The Oak?,Lucian Pintilie,John Woo,0,0,-1.8089,3,2016,8f6d90155a97
+O-3941941,ordinary-facts,screenwriter,1986,Who was the screenwriter for Doore Doore Oru Koodu Koottam?,Sreenivasan,A.J. Jacobs,0,0,-1.5298,6,2016,8f6d90155a97
+O-1660345,ordinary-facts,screenwriter,1991,Who was the screenwriter for When Flanders Failed?,Jon Vitti,John Fowles,0,0,-1.4548,4,2016,8f6d90155a97
+O-1564832,ordinary-facts,screenwriter,1932,Who was the screenwriter for Boudu Saved from Drowning?,Jean Renoir,David Mamet,0,0,-1.6845,3,2016,8f6d90155a97
+O-6288361,ordinary-facts,screenwriter,1999,Who was the screenwriter for The Matrix?,The Wachowskis|Wachowski Brothers|The Wachowski Brothers|the Wachowski Starship|Wachowski Sisters,Neo,0,0,-1.3481,2,2016,8f6d90155a97
+O-3432137,ordinary-facts,screenwriter,1994,Who was the screenwriter for Léon: The Professional?,Luc Besson|Luc Paul Maurice Besson,Jean-Paul Belmondo,0,1,-0.9396,6,2016,8f6d90155a97
+O-3370314,ordinary-facts,screenwriter,2006,Who was the screenwriter for The Holiday?,Nancy Meyers|Nancy Jane Meyers,John Cleese,0,0,-1.7327,3,2016,8f6d90155a97
+O-234486,ordinary-facts,screenwriter,1982,Who was the screenwriter for E.T. the Extra-Terrestrial?,Melissa Mathison|Melissa Marie Mathison,Stephen King,0,0,-1.4833,2,2016,8f6d90155a97
+O-5534467,ordinary-facts,screenwriter,1988,Who was the screenwriter for They Live?,John Carpenter|John Howard Carpenter,John Woo,0,1,-1.9410,3,2016,8f6d90155a97
+O-1445727,ordinary-facts,screenwriter,1976,Who was the screenwriter for Rocky?,Sylvester Stallone|Sly Stallone|Sylvester Enzio Stallone|Michael Sylvester Gardenzio Stallone,John Cleese,0,0,-1.6114,3,2016,8f6d90155a97
+O-2923431,ordinary-facts,screenwriter,1988,Who was the screenwriter for My Neighbor Totoro?,Hayao Miyazaki|Miyazaki Hayao|Tsutomu Teruki,John Woo,0,0,-1.7296,3,2016,8f6d90155a97
+O-57582,ordinary-facts,screenwriter,1999,Who was the screenwriter for Office Space?,Mike Judge|Judgemental Films|Michael Judge|Michael Craig Judge|Michael C. Judge,John Woo,0,0,-1.6465,3,2016,8f6d90155a97
+O-205570,ordinary-facts,screenwriter,1989,Who was the screenwriter for Do the Right Thing?,Spike Lee|Sheldon Lee|Shelton J. Lee|Shelton Jackson Lee|Mars Blackmon,John Cleese,0,0,-1.6548,3,2016,8f6d90155a97
+O-2797324,ordinary-facts,screenwriter,1998,Who was the screenwriter for The Faculty?,Kevin Williamson|Kevin Meade Williamson,John Cleese,0,0,-1.7221,3,2016,8f6d90155a97
+O-218136,ordinary-facts,screenwriter,1990,Who was the screenwriter for The Exorcist III?,William Peter Blatty,John Grisham,0,0,-1.2934,4,2016,8f6d90155a97
+O-252546,ordinary-facts,screenwriter,1993,Who was the screenwriter for The Piano?,Jane Campion|Elizabeth Jane Campion|Dame Jane Campion|Dame Elizabeth Jane Campion,John Woo,0,0,-1.9696,3,2016,8f6d90155a97
+O-6263879,ordinary-facts,screenwriter,2010,Who was the screenwriter for Easy A?,Bert V. Royal,John Woo,0,0,-1.8990,3,2016,8f6d90155a97
+O-6412453,ordinary-facts,screenwriter,1988,Who was the screenwriter for Mississippi Burning?,Chris Gerolmo,John Grisham,0,0,-1.0060,4,2016,8f6d90155a97
+O-4382884,ordinary-facts,screenwriter,1984,Who was the screenwriter for Sixteen Candles?,"John Hughes|John Hughes, Jr.",John Woo,0,1,-1.7113,3,2016,8f6d90155a97
+O-501017,ordinary-facts,screenwriter,1989,"Who was the screenwriter for Sex, Lies, and Videotape?",Steven Soderbergh|Steven Andrew Soderbergh|Peter Andrews|Mary Ann Bernard,John Cleese,0,0,-1.6762,3,2016,8f6d90155a97
+O-1528877,ordinary-facts,screenwriter,2007,Who was the screenwriter for Evan Almighty?,"Steve Oedekerk|Steven ""Steve"" Oedekerk|Steven Oedekerk",John Woo,0,0,-1.7729,3,2016,8f6d90155a97
+O-3713596,ordinary-facts,screenwriter,1999,Who was the screenwriter for The Boondock Saints?,Troy Duffy,John Grisham,0,0,-1.2773,4,2016,8f6d90155a97
+O-9646,ordinary-facts,screenwriter,1974,Who was the screenwriter for The Conversation?,Francis Ford Coppola,David Mamet,0,0,-1.8192,3,2016,8f6d90155a97
+O-3202084,ordinary-facts,screenwriter,1995,Who was the screenwriter for La Haine?,Mathieu Kassovitz|Matthieu Kassovitz,Jean-Paul Belmondo,0,0,-0.7631,6,2016,8f6d90155a97
+O-6429721,ordinary-facts,screenwriter,2007,Who was the screenwriter for Lars and the Real Girl?,Nancy Oliver,John Woo,0,0,-1.9741,3,2016,8f6d90155a97
+O-5179308,ordinary-facts,screenwriter,1998,Who was the screenwriter for Following?,Christopher Nolan|Christopher Jonathan James Nolan|Nolan|Christopher Edward Nolan,John Woo,0,0,-1.9985,3,2016,8f6d90155a97
+O-2467784,ordinary-facts,screenwriter,1972,"Who was the screenwriter for Aguirre, the Wrath of God?",Werner Herzog|Werner Herzog Stipetić|Werner Stipetić,John Grisham,0,0,-1.1973,4,2016,8f6d90155a97
+O-5222207,ordinary-facts,screenwriter,2005,Who was the screenwriter for Survival Island?,Stewart Raffill,John Woo,0,0,-1.8337,3,2016,8f6d90155a97
+O-782594,ordinary-facts,screenwriter,2001,Who was the screenwriter for Kotigobba?,Suresh Krissna|Suresh Krishna,John Woo,0,0,-2.1381,3,2016,8f6d90155a97
+O-910073,ordinary-facts,screenwriter,1995,Who was the screenwriter for Higher Learning?,John Singleton|John Daniel Singleton,John Cleese,0,1,-1.6631,3,2016,8f6d90155a97
+O-4976789,ordinary-facts,screenwriter,1985,Who was the screenwriter for The Stuff?,Larry Cohen|Lawrence G. Cohen|Lawrence George Cohen,John Cleese,0,0,-1.6563,3,2016,8f6d90155a97
+O-425489,ordinary-facts,screenwriter,1989,Who was the screenwriter for Look Who's Talking?,Amy Heckerling,John Cleese,0,0,-1.6506,3,2016,8f6d90155a97
+O-2669469,ordinary-facts,screenwriter,2011,Who was the screenwriter for Tanu Weds Manu?,Himanshu Sharma,Tanu Weds Manu,0,0,-0.7148,6,2016,8f6d90155a97
+O-4745741,ordinary-facts,screenwriter,2006,Who was the screenwriter for Join the Club?,David Chase|David Henry Chase,John Cleese,0,0,-1.6733,3,2016,8f6d90155a97
+O-10464,ordinary-facts,composer,2010,Who was the composer of Gimmie Dat?,Soundz,George Gershwin,0,0,-0.8867,5,2016,8f6d90155a97
+O-4331173,ordinary-facts,composer,1981,Who was the composer of Hard to Say?,Dan Fogelberg|Daniel Grayling Fogelberg,George Martin,0,0,-2.4751,2,2016,8f6d90155a97
+O-1772462,ordinary-facts,composer,1800,Who was the composer of La Silvia?,Antonio Vivaldi|Prete rosso|Antonio Vivarudi|Antonio Luciano Vivaldi|Vivaldi|Antonio Lucio Vivaldi|A. Vivaldis,John Cage,0,0,-1.3076,3,2016,8f6d90155a97
+O-1531301,ordinary-facts,composer,2000,Who was the composer of Yare Nee Abhimani?,Hamsalekha|Naadabramha,George Martin,0,0,-2.6044,2,2016,8f6d90155a97
+O-3807464,ordinary-facts,composer,1950,Who was the composer of Cue Ball Cat?,Scott Bradley|Walter Scott Bradley,John Williams,0,0,-1.7815,2,2016,8f6d90155a97
+O-311244,ordinary-facts,composer,1829,Who was the composer of Die Heimkehr aus der Fremde?,Felix Mendelssohn|Felix Mendelssohn-Bartholdy|Jakob Ludwig Felix Mendelssohn Bartholdy|Mendelssohn|Mendelssohn-Bartholdy,Richard Wagner,0,0,-1.1069,2,2016,8f6d90155a97
+O-4527834,ordinary-facts,composer,2008,Who was the composer of I'm That Chick?,Mariah Carey|Mirage|Mimi|Elusive Chanteuse|Songbird Supreme|Carey,George Carlin,0,0,-1.8582,3,2016,8f6d90155a97
+O-1176799,ordinary-facts,composer,1991,Who was the composer of Something There?,Alan Menken|Alan Irwin Menken,George Martin,0,0,-2.0100,2,2016,8f6d90155a97
+O-4535105,ordinary-facts,composer,1977,Who was the composer of I Wanna Pick You Up?,Brian Wilson|Brian Douglas Wilson,John Cage,0,0,-1.3611,3,2016,8f6d90155a97
+O-2557590,ordinary-facts,composer,1938,Who was the composer of Spring Is Here?,Richard Rodgers|Richard Charles Rodgers,George Gershwin,0,0,-0.6839,5,2016,8f6d90155a97
+O-1116890,ordinary-facts,composer,2001,Who was the composer of Thaalikaatha Kaaliamman?,Sirpy,Ravi Shankar,0,0,-0.5893,5,2016,8f6d90155a97
+O-985634,ordinary-facts,composer,1916,Who was the composer of La bella dormente nel bosco?,Ottorino Respighi,John Cage,0,0,-1.3665,3,2016,8f6d90155a97
+O-5906108,ordinary-facts,composer,2005,Who was the composer of That Is Pandu?,Mani Sharma|Yanamandra Venkata Subrahmanya Sharma,William Shakespeare,0,0,-1.5983,2,2016,8f6d90155a97
+O-314286,ordinary-facts,composer,2000,Who was the composer of Die Soldaten?,Bernd Alois Zimmermann,Richard Wagner,0,0,-1.4180,2,2016,8f6d90155a97
+O-3233491,ordinary-facts,composer,1850,Who was the composer of Le postillon de Lonjumeau?,Adolphe Adam|Adolphe Charles Adam|Adolphe-Charles Adam|00000146552 IPI,Claude Debussy,0,0,-0.5639,4,2016,8f6d90155a97
+O-1377069,ordinary-facts,composer,1982,Who was the composer of Innalenkil Nale?,Shyam,Ludwig van Beethoven,0,0,-0.7375,5,2016,8f6d90155a97
+O-28772,ordinary-facts,composer,2001,Who was the composer of Drink the Water?,Jack Johnson|Jack Hody Johnson,John Cage,0,0,-1.1441,3,2016,8f6d90155a97
+O-1527376,ordinary-facts,composer,1984,Who was the composer of Sahasame Jeevitham?,Ilaiyaraaja|Ilayaraja|Ilaya Raja|Raja,Aaron Copland,0,0,-1.1651,4,2016,8f6d90155a97
+O-4584419,ordinary-facts,composer,1972,Who was the composer of It's Going to Take Some Time?,Carole King|Carol Joan Klein,George Martin,0,0,-1.9985,2,2016,8f6d90155a97
+O-5369592,ordinary-facts,composer,1966,Who was the composer of Paddle to the Sea?,Louis Applebaum,Leonard Bernstein,0,0,-0.8358,3,2016,8f6d90155a97
+O-1180121,ordinary-facts,composer,1995,Who was the composer of Toy Story?,Randy Newman|Randall Stuart Newman|Randall S. Newman,Woody Allen,0,0,-0.3724,3,2016,8f6d90155a97
+O-1885066,ordinary-facts,composer,2007,Who was the composer of There Will Be Blood?,Jonny Greenwood|Jonathan Richard Guy Greenwood,John Cage,0,0,-1.3725,3,2016,8f6d90155a97
+O-3609881,ordinary-facts,composer,1980,Who was the composer of The Fog?,John Carpenter|John Howard Carpenter,John Cage,0,1,-1.2238,3,2016,8f6d90155a97
+O-6290307,ordinary-facts,composer,1976,Who was the composer of The Omen?,Jerry Goldsmith|Jerrald King Goldsmith,George Martin,0,0,-2.3725,2,2016,8f6d90155a97
+O-5534469,ordinary-facts,composer,1988,Who was the composer of They Live?,John Carpenter|John Howard Carpenter,George Martin,0,0,-2.0611,2,2016,8f6d90155a97
+O-1445728,ordinary-facts,composer,1976,Who was the composer of Rocky?,Bill Conti|William Conti,George Martin,0,0,-1.8742,2,2016,8f6d90155a97
+O-1710491,ordinary-facts,composer,1967,Who was the composer of The Graduate?,Dave Grusin|Robert David Grusin,John Cage,0,0,-1.1932,3,2016,8f6d90155a97
+O-3980535,ordinary-facts,composer,2003,Who was the composer of The Room?,Mladen Milicevic,George Martin,0,0,-2.1340,2,2016,8f6d90155a97
+O-2333790,ordinary-facts,composer,1985,Who was the composer of We Are the World?,Michael Jackson|The King of Pop|Michael Joe Jackson|Michael Joseph Jackson|M.J.|M. J.|King of Pop|King of Music|The King,George Martin,0,0,-1.8531,2,2016,8f6d90155a97
+O-284073,ordinary-facts,composer,1994,Who was the composer of Super Metroid?,Kenji Yamamoto,Philip Glass,0,0,-1.3460,3,2016,8f6d90155a97
+O-252547,ordinary-facts,composer,1993,Who was the composer of The Piano?,Michael Nyman|Michael Laurence Nyman,Mozart (1756-1791),0,0,-0.5727,13,2016,8f6d90155a97
+O-1642787,ordinary-facts,composer,1981,Who was the composer of Chariots of Fire?,Vangelis|Evangelos Odysseas Papathanassiou|Vangelis O. Papathanassiou,Stephen Sondheim,0,0,-0.5109,4,2016,8f6d90155a97
+O-362631,ordinary-facts,composer,2006,Who was the composer of Happy Feet?,John Powell,Peter Sellars,0,0,-1.3322,4,2016,8f6d90155a97
+O-4742010,ordinary-facts,composer,1982,Who was the composer of Tron?,Wendy Carlos|Walter Carlos,Philip Glass,0,0,-1.0361,3,2016,8f6d90155a97
+O-3652320,ordinary-facts,composer,1983,Who was the composer of WarGames?,Arthur B. Rubinstein|Arthur Benjamin Rubinstein|Arthur Rubinstein,George Martin,0,0,-2.5675,2,2016,8f6d90155a97
+O-2472545,ordinary-facts,composer,2007,Who was the composer of Saw IV?,Charlie Clouser|Charles Alexander Clouser,John Cage,0,0,-1.2284,3,2016,8f6d90155a97
+O-4497990,ordinary-facts,composer,1995,Who was the composer of To Die For?,Danny Elfman|Daniel Robert Elfman,George Martin,0,0,-1.9299,2,2016,8f6d90155a97
+O-4743357,ordinary-facts,composer,1973,Who was the composer of The Sting?,Marvin Hamlisch|Marvin Frederick Hamlisch,John Williams,0,0,-2.0605,2,2016,8f6d90155a97
+O-1729014,ordinary-facts,composer,1996,Who was the composer of Star Trek: First Contact?,Jerry Goldsmith|Jerrald King Goldsmith,Leonard Nimoy,0,0,-0.1200,4,2016,8f6d90155a97
+O-4541238,ordinary-facts,composer,1986,Who was the composer of Back to School?,Danny Elfman|Daniel Robert Elfman,Leonard Bernstein,0,0,-1.0389,3,2016,8f6d90155a97
+O-4955397,ordinary-facts,composer,2009,Who was the composer of Dragonball Evolution?,Brian Tyler|Brian Theodore Tyler|Madsonik,Yoshihiro Tatsumi,0,0,-0.8579,7,2016,8f6d90155a97
+O-295756,ordinary-facts,composer,1963,Who was the composer of 8½?,Nino Rota|Giovanni Rota|Giovanni Rota Rinaldi,Gustav Mahler,0,0,-1.0071,3,2016,8f6d90155a97
+O-1447370,ordinary-facts,composer,1984,Who was the composer of The Last Starfighter?,Craig Safan|Craig Alan Safan,John Williams,0,0,-1.7772,2,2016,8f6d90155a97
+O-4674723,ordinary-facts,composer,1998,Who was the composer of Ever After?,George Fenton|George Richard Howe,John Cage,0,0,-0.9572,3,2016,8f6d90155a97
+O-2091113,ordinary-facts,composer,1850,Who was the composer of Götterdämmerung?,Richard Wagner|Wilhelm Richard Wagner|Wagner,Richard Wagner,1,0,-0.4538,2,2016,8f6d90155a97
+O-5817172,ordinary-facts,composer,2000,Who was the composer of Hey Ram?,Ilaiyaraaja|Ilayaraja|Ilaya Raja|Raja,George Martin,0,0,-2.4338,2,2016,8f6d90155a97
+O-2603584,ordinary-facts,composer,2001,Who was the composer of Minnale?,Harris Jayaraj,George Gershwin,0,0,-0.8888,5,2016,8f6d90155a97
+O-3028929,ordinary-facts,composer,1998,Who was the composer of Gia?,Terence Blanchard|Terence Oliver Blanchard,George Gershwin,0,0,-0.7832,5,2016,8f6d90155a97
+O-1835172,ordinary-facts,composer,1991,Who was the composer of Barton Fink?,Carter Burwell|Carter Benedict Burwell,John Cage,0,0,-1.0334,3,2016,8f6d90155a97
+O-3027994,ordinary-facts,composer,1995,Who was the composer of The American President?,Marc Shaiman,George Washington,0,0,-1.6894,2,2016,8f6d90155a97
+O-3128409,ordinary-facts,place of birth,1961,In what city was Ingvild Bryn born?,Voss,"Stockholm, Sweden",0,0,-0.9689,3,2016,8f6d90155a97
+O-949248,ordinary-facts,place of birth,1983,In what city was Yugo Yoshida born?,Karatsu|Katatu,"Moscow, Russia",0,0,-1.2609,3,2016,8f6d90155a97
+O-2470274,ordinary-facts,place of birth,1861,In what city was Louis-Arsène Lavallée born?,Berthierville,"Paris, France",0,0,-0.6735,3,2016,8f6d90155a97
+O-1056000,ordinary-facts,place of birth,1970,In what city was Izaskun Zubizarreta Gerendiain born?,Oiartzun,"Paris, France",0,0,-1.0885,3,2016,8f6d90155a97
+O-4320975,ordinary-facts,place of birth,1930,In what city was Ricardo Maliandi born?,La Plata,"London, England",0,0,-1.3367,3,2016,8f6d90155a97
+O-2197943,ordinary-facts,place of birth,1974,In what city was Belarmino Mario Chipongue born?,Lubango,Rome (Italy),0,0,-1.0451,5,2016,8f6d90155a97
+O-2021037,ordinary-facts,place of birth,1916,In what city was Italo Viglianesi born?,Caltagirone,"Milan, Italy",0,0,-0.8979,3,2016,8f6d90155a97
+O-5751107,ordinary-facts,place of birth,1958,In what city was Shrichand Kriplani born?,Chittorgarh|Chittaurgarh|Chittor,New Delhi,0,0,-0.8547,3,2016,8f6d90155a97
+O-1195104,ordinary-facts,place of birth,1992,In what city was Giulio Bisegni born?,Frascati,"Milan, Italy",0,0,-0.9808,3,2016,8f6d90155a97
+O-6315935,ordinary-facts,place of birth,1914,In what city was Endre Bálint born?,Budapest|Buda Pest|Buda-Pest|Budapešť|Budapesta|Budapeszt|Buda|Ofen|Budín|Budim|Budon|Pest|Pešť|Pešta|Óbuda|Alt-Ofen|Kőbánya,"Copenhagen, Denmark",0,0,-0.5900,6,2016,8f6d90155a97
+O-3982709,ordinary-facts,place of birth,1959,In what city was Ed Parker Jr. born?,"Glendale|Glendale, CA|Glendale, California|Glendale, California, USA",New York,0,0,-1.1465,2,2016,8f6d90155a97
+O-2109248,ordinary-facts,place of birth,1480,In what city was Francisco Maldonado born?,Salamanca,"London, England",0,0,-1.2682,3,2016,8f6d90155a97
+O-3946349,ordinary-facts,place of birth,1960,In what city was Doug Gwosdz born?,"Houston|Houston, Texas|Space City|H-Town|City of Houston|USHOU|Houston, TX","London, England",0,0,-1.3198,3,2016,8f6d90155a97
+O-2516542,ordinary-facts,place of birth,1986,In what city was María Milagros Véliz born?,Guacara,"Madrid, Spain",0,0,-1.1799,3,2016,8f6d90155a97
+O-5624764,ordinary-facts,place of birth,1931,In what city was Rolland Golden born?,"New Orleans|NOLA|New Orleans, Louisiana|New Orleans, LA|The Big Easy|Crescent City","Paris, France",0,0,-0.8547,3,2016,8f6d90155a97
+O-1797066,ordinary-facts,place of birth,1962,In what city was Valérie Létard born?,Orchies,"Paris, France",0,0,-0.6699,3,2016,8f6d90155a97
+O-4710138,ordinary-facts,place of birth,1862,In what city was John Edward Campbell born?,Lisburn,"London, England",0,0,-1.1302,3,2016,8f6d90155a97
+O-926802,ordinary-facts,place of birth,1968,In what city was Kevin Morton born?,"Norwalk|Norwalk, Connecticut|Norwalk, CT","London, England",0,0,-1.1956,3,2016,8f6d90155a97
+O-818064,ordinary-facts,place of birth,1983,In what city was Azharullah born?,Burewala,"Cairo, Egypt",0,0,-0.5993,4,2016,8f6d90155a97
+O-3118809,ordinary-facts,place of birth,1910,In what city was Leonard Shure born?,"Los Angeles|Los Angeles, California|Pink City|The town of Our Lady the Queen of the Angels of the Little Portion|La La Land|Tinsel Town|City of Angels|City of Los Angeles|LA, California|L.A.|Double Dubuque|Los Ángeles|Los Angeles, CA",New York,0,0,-1.0321,2,2016,8f6d90155a97
+O-2065688,ordinary-facts,place of birth,1939,In what city was Batman born?,Gotham City|Gotham,New York,0,0,-0.7376,2,2016,8f6d90155a97
+O-760352,ordinary-facts,place of birth,1989,In what city was Chris Brown born?,"Tappahannock|Tappahannock, Virginia","London, England",0,0,-1.2599,3,2016,8f6d90155a97
+O-5316162,ordinary-facts,place of birth,1941,In what city was Robert Kraft born?,"Brookline|Brookline, Massachusetts","Cairo, Egypt",0,0,-0.9933,4,2016,8f6d90155a97
+O-529887,ordinary-facts,place of birth,1909,In what city was C. N. Annadurai born?,Kanchipuram|Kancheepuram,New Delhi,0,0,-0.5710,3,2016,8f6d90155a97
+O-1201824,ordinary-facts,place of birth,1918,In what city was Ted Williams born?,"San Diego|San Diego, California|America's Finest City|Sandi|the birthplace of California",New York,0,0,-0.9964,2,2016,8f6d90155a97
+O-3868065,ordinary-facts,place of birth,1965,In what city was Steve Kerr born?,Beirut,"London, England",0,0,-1.2972,3,2016,8f6d90155a97
+O-342569,ordinary-facts,place of birth,1993,In what city was Chance the Rapper born?,"Chicago|Chicago, Illinois|The Windy City|City by the Lake|The Queen of the West|Chi-Town|Chitown|The Second City|City of Chicago|City of Broad Shoulders|Chi-Raq|Chicago, IL",New York,0,0,-1.0477,2,2016,8f6d90155a97
+O-3730009,ordinary-facts,place of birth,1941,In what city was Dr. John born?,"New Orleans|NOLA|New Orleans, Louisiana|New Orleans, LA|The Big Easy|Crescent City","London, England",0,0,-1.2391,3,2016,8f6d90155a97
+O-5308304,ordinary-facts,place of birth,1980,In what city was Wang Yaping born?,Yantai|Chefoo|Zhifu|Chi-Fu,Beijing (China),0,0,-0.5378,7,2016,8f6d90155a97
+O-2552479,ordinary-facts,place of birth,1926,"In what city was John Spencer-Churchill, 11th Duke of Marlborough born?",Blenheim Palace,"London, England",0,0,-0.9263,3,2016,8f6d90155a97
+O-4990707,ordinary-facts,place of birth,1949,In what city was Brian Kerwin born?,"Chicago|Chicago, Illinois|The Windy City|City by the Lake|The Queen of the West|Chi-Town|Chitown|The Second City|City of Chicago|City of Broad Shoulders|Chi-Raq|Chicago, IL","London, England",0,0,-1.1485,3,2016,8f6d90155a97
+O-1411599,ordinary-facts,place of birth,1994,In what city was Marnus Labuschagne born?,Klerksdorp,"Paris, France",0,0,-0.9670,3,2016,8f6d90155a97
+O-5371008,ordinary-facts,place of birth,1976,In what city was Nikolai Kinski born?,"Paris|City of Light|Paris, France","Moscow, Russia",0,0,-1.0587,3,2016,8f6d90155a97
+O-2095345,ordinary-facts,place of birth,1956,In what city was Julee Cruise born?,"Creston|Creston, Iowa",New York,0,0,-1.3237,2,2016,8f6d90155a97
+O-1566943,ordinary-facts,place of birth,1966,In what city was Yuriy Vernydub born?,Zhytomyr|Zhitomir|Žytómyr|Žitómir|Żytomierz|Žitomir,"Moscow, Russia",0,0,-0.7094,3,2016,8f6d90155a97
+O-516959,ordinary-facts,place of birth,1980,In what city was Trae tha Truth born?,"Houston|Houston, Texas|Space City|H-Town|City of Houston|USHOU|Houston, TX","London, England",0,0,-1.3947,3,2016,8f6d90155a97
+O-633894,ordinary-facts,place of birth,1968,In what city was Zara Turner born?,"Belfast|Béal Feirste|Beal Feirste|Belfast, Ireland","London, England",0,0,-1.3118,3,2016,8f6d90155a97
+O-729239,ordinary-facts,place of birth,1886,In what city was Jean Arp born?,Strasbourg|Straßburg|Strassburg|Schdroosburi|Strossburi|Strossburig|Strosburi,"Paris, France",0,0,-0.8332,3,2016,8f6d90155a97
+O-648601,ordinary-facts,place of birth,1927,In what city was Richie Ashburn born?,"Tilden|Tilden, Nebraska","London, England",0,0,-1.2009,3,2016,8f6d90155a97
+O-2996059,ordinary-facts,place of birth,1961,In what city was Lucia de Berk born?,The Hague|Den Haag|'s-Gravenhage|Haag,"London, England",0,0,-1.3309,3,2016,8f6d90155a97
+O-2260300,ordinary-facts,place of birth,1840,In what city was Edward Drinker Cope born?,"Philadelphia|Philly|City of Brotherly Love|Cradle of Liberty|Philadelphia, Pennsylvania|City of Philadelphia|Philadelphia, PA",Cleveland,0,0,-1.9332,1,2016,8f6d90155a97
+O-5432259,ordinary-facts,place of birth,1934,In what city was Peter Philpott born?,"Manly|Manly, New South Wales|Manly, New South Wales, Australia","London, England",0,0,-1.1404,3,2016,8f6d90155a97
+O-6414075,ordinary-facts,place of birth,1851,In what city was Charles Joseph Bonaparte born?,"Baltimore|Baltimore, Maryland|City of Baltimore|Baltimore City|Charm City|B more","Paris, France",0,0,-0.8254,3,2016,8f6d90155a97
+O-323522,ordinary-facts,place of birth,-450,In what city was Diotima of Mantinea born?,Mantineia|Mantinia|Ancient Mantineia,"Athens, Greece",0,0,-0.3270,4,2016,8f6d90155a97
+O-1323570,ordinary-facts,place of birth,1959,In what city was Ko Wen-je born?,Hsinchu|Xinzhu,Hong Kong,0,0,-1.2050,2,2016,8f6d90155a97
+O-2743141,ordinary-facts,place of birth,1925,In what city was Rahi Masoom Raza born?,Ghazipur|Ghazeepore|Gauspur|Ghazipour|Gadjipur|Ghazipoor|Gazipoor,"London, England",0,0,-1.2099,3,2016,8f6d90155a97
+O-4666767,ordinary-facts,place of birth,1712,In what city was Joanna Elisabeth of Holstein-Gottorp born?,Gottorf Castle,"Copenhagen, Denmark",0,0,-0.5937,6,2016,8f6d90155a97
+O-2245900,ordinary-facts,place of birth,1185,In what city was Afonso II of Portugal born?,Coimbra|Coimbra Municipality,Lisbon,0,0,-0.0833,2,2016,8f6d90155a97
+O-3093988,ordinary-facts,place of birth,1933,In what city was Parnelli Jones born?,"Texarkana|Texarkana, Arkansas","Paris, France",0,0,-0.8089,3,2016,8f6d90155a97
+O-3738444,ordinary-facts,place of birth,1626,In what city was Jaswant Singh of Marwar born?,Jodhpur,"Karachi, Pakistan",0,0,-0.7441,4,2016,8f6d90155a97
+O-6290198,ordinary-facts,father,648,Who is the father of Princess Tōchi?,Temmu|Emperor Temmu|Tenmu-tennō|Tenmu|Emperor Tenmu,Princess Tōchi,0,0,-0.6297,4,2016,8f6d90155a97
+O-2107310,ordinary-facts,father,1525,Who is the father of Sophie of Legnica?,"Frederick II of Legnica|Great of Legnica|Frederick II, Duke of Legnica|Friedrich II Herzog von Liegnitz",Sophie of Legnica,0,1,-0.6291,5,2016,8f6d90155a97
+O-1705833,ordinary-facts,father,1269,Who is the father of Muiz ud din Qaiqabad?,Nasiruddin Bughra Khan,Abdullah Ibn Abdulaziz,0,0,-0.9790,9,2016,8f6d90155a97
+O-4577817,ordinary-facts,father,1757,Who is the father of Isaac Bowman?,George Bowman,Isaac Bowman,0,1,-0.7735,3,2016,8f6d90155a97
+O-2823622,ordinary-facts,father,509,Who is the father of Aun?,Jorund|Jörundr,Aun is the father of Aun,0,0,-0.9597,8,2016,8f6d90155a97
+O-2562869,ordinary-facts,father,-200,Who is the father of Ariarathes V of Cappadocia?,Ariarathes IV of Cappadocia,Ariarathes IV,0,1,-0.7893,5,2016,8f6d90155a97
+O-2498126,ordinary-facts,father,1855,Who is the father of Marguerite de Rothschild?,Mayer Carl von Rothschild,Marguerite de Rothschild,0,1,-0.5567,7,2016,8f6d90155a97
+O-4161739,ordinary-facts,father,1848,Who is the father of Frederick Converse Beach?,Alfred Ely Beach,Frederick Converse Beach,0,1,-0.7447,4,2016,8f6d90155a97
+O-5054345,ordinary-facts,father,1468,Who is the father of Frederick Jagiellon?,Casimir IV Jagiellon,King John,0,0,-1.5091,2,2016,8f6d90155a97
+O-3496944,ordinary-facts,father,655,Who is the father of Seol Chong?,Wonhyo|Won-ho,Seol Chong,0,0,-0.7949,4,2016,8f6d90155a97
+O-5826158,ordinary-facts,father,1701,"Who is the father of Thomas Fane, 8th Earl of Westmorland?",Henry Fane of Brympton|Henry Fane of Bristol|Henry Fane,Sir Thomas Fane,0,1,-1.4290,4,2016,8f6d90155a97
+O-2442431,ordinary-facts,father,1909,Who is the father of Pierre Guillaumat?,Adolphe Guillaumat|Marie Louis Adolphe Guillaumat,Pierre Guillaumat,0,1,-0.5177,5,2016,8f6d90155a97
+O-6329034,ordinary-facts,father,1982,Who is the father of Bill Haas?,Jay Haas,Bill Haas,0,1,-0.8272,3,2016,8f6d90155a97
+O-5695439,ordinary-facts,father,1700,Who is the father of Sarfaraz Khan?,Shuja-ud-Din Muhammad Khan|Mirza Shuja ud-din Muhammad Khan,Yousuf Karsh,0,0,-1.0839,5,2016,8f6d90155a97
+O-5652312,ordinary-facts,father,1891,Who is the father of Ruth Cleveland?,Grover Cleveland|Grover Cleveland Jr.|Stephen Grover Cleveland|Stephen Grover Cleveland Jr.|S. Grover Cleveland|Stephen G. Cleveland|President Cleveland,Ruth Bader Ginsburg,0,0,-0.6895,6,2016,8f6d90155a97
+O-3309223,ordinary-facts,father,1977,Who is the father of Amber Marks?,Howard Marks|Dennis Howard Marks|Mr Nice|Marco Polo|D. H. Marks|Albi|Mr Tetley|Not|Mr McCarhy|41526-004 all,John Cleese,0,0,-2.0113,3,2016,8f6d90155a97
+O-1609087,ordinary-facts,father,-1973,Who is the father of Reu?,Peleg,Reu is the father of Reu,0,0,-0.9307,8,2016,8f6d90155a97
+O-600259,ordinary-facts,father,1908,Who is the father of Sergei Sedov?,Leon Trotsky|N. Trotsky|Lev Bronstein|Lev Davidovich Bronshtein|Lev Davidovich Bronstein|Leon Trotski,Sergei Eisenstein,0,0,-0.6473,4,2016,8f6d90155a97
+O-3128371,ordinary-facts,father,1427,Who is the father of Eleanor of Scotland?,"James I of Scotland|James I, King of Scots|James I",King Henry VIII,0,1,-1.4209,3,2016,8f6d90155a97
+O-706914,ordinary-facts,father,1206,Who is the father of Béla IV of Hungary?,Andrew II of Hungary,Béla IV,0,0,-0.4308,3,2016,8f6d90155a97
+O-1762842,ordinary-facts,father,1946,Who is the father of Donald Trump?,"Fred Trump|Frederick Christ Trump|Fred Christ Trump|Frederick Trump|Frederick Christ Trump, Jr.|Frederick Trump, Jr.|Fred Christ Trump, Jr.",Donald Trump,0,1,-1.2969,2,2016,8f6d90155a97
+O-1668604,ordinary-facts,father,1965,Who is the father of Brandon Lee?,Bruce Lee|Lee Jun-fan,Brandon Lee,0,0,-1.2946,3,2016,8f6d90155a97
+O-6515624,ordinary-facts,father,1926,Who is the father of Elizabeth II?,"George VI|Albert Frederick Arthur George|King George VI|Albert Windsor|Albert Frederick Arthur George Windsor|George Windsor|Albert|Bertie|Prince Albert, Duke of York",George VI,1,0,-0.7062,2,2016,8f6d90155a97
+O-2155468,ordinary-facts,father,1958,Who is the father of Michael Jackson?,Joe Jackson|Joseph Walter Jackson,Michael Jackson,0,1,-1.0123,2,2016,8f6d90155a97
+O-1408084,ordinary-facts,father,1980,Who is the father of Kim Kardashian?,Robert Kardashian|Robert George Kardashian|Rob Kardashian,Kim Kardashian,0,1,-0.4850,5,2016,8f6d90155a97
+O-110614,ordinary-facts,father,1972,Who is the father of Dwayne Johnson?,Rocky Johnson|Wayde Douglas Bowles|Sweet Ebony Diamond,John Lennon,0,0,-1.3062,4,2016,8f6d90155a97
+O-6516245,ordinary-facts,father,1961,"Who is the father of Diana, Princess of Wales?","John Spencer, 8th Earl Spencer|John Spencer|Edward John Spencer, 8th Earl Spencer",Prince William,0,0,-1.0875,2,2016,8f6d90155a97
+O-6297091,ordinary-facts,father,-355,Who is the father of Alexander the Great?,Philip II of Macedon|King of Macedonia Filippo II|King of Macedonia Philippos II|King of Macedonia Philip II|King of Macedonia Filip II|King of Macedonia Philippus II|Philip of Macedon,Aristotle (384-322 B.C.),0,0,-0.3576,15,2016,8f6d90155a97
+O-6400080,ordinary-facts,father,1809,Who is the father of Abraham Lincoln?,Thomas Lincoln,Abraham Lincoln,0,1,-0.2401,2,2016,8f6d90155a97
+O-412570,ordinary-facts,father,1542,"Who is the father of Mary, Queen of Scots?",James V of Scotland|James Stewart|James V|Goodman of Ballengeich,Henry VIII,0,0,-1.1307,2,2016,8f6d90155a97
+O-1163745,ordinary-facts,father,1940,Who is the father of Nancy Pelosi?,"Thomas D'Alesandro, Jr.|Thomas Ludwig John D'Alesandro Jr.",John F. Kennedy,0,1,-0.7672,4,2016,8f6d90155a97
+O-1822049,ordinary-facts,father,1971,Who is the father of Selena Quintanilla?,"Abraham Quintanilla,|Abraham Isaac Quintanilla",Selena Quintanilla,0,1,-0.2907,5,2016,8f6d90155a97
+O-2069076,ordinary-facts,father,1967,Who is the father of Melora Hardin?,Jerry Hardin,Melora Hardin,0,1,-1.0328,4,2016,8f6d90155a97
+O-1657474,ordinary-facts,father,1961,Who is the father of Wayne Gretzky?,Walter Gretzky,Wayne Gretzky,0,1,-0.5093,5,2016,8f6d90155a97
+O-392271,ordinary-facts,father,1166,"Who is the father of John, King of England?",Henry II of England|Henry Curtmantle|Henry FitzEmpress|Henry Plantagenet|Henry II|King of England Henry II|Henry of Anjou|King Henry II of England|King Henry II,Henry VIII,0,1,-1.2047,2,2016,8f6d90155a97
+O-5473227,ordinary-facts,father,1412,Who is the father of Joan of Arc?,Jacques d'Arc,Joan of Arc,0,0,-0.3789,3,2016,8f6d90155a97
+O-3148563,ordinary-facts,father,500,Who is the father of King Arthur?,Uther Pendragon,King Arthur,0,0,-0.7970,2,2016,8f6d90155a97
+O-3026511,ordinary-facts,father,-3227,Who is the father of Krishna?,Vasudeva,Krishna is the incarnation of Vishnu,0,0,-0.6359,12,2016,8f6d90155a97
+O-6166697,ordinary-facts,father,1566,Who is the father of James VI and I?,"Henry Stuart, Lord Darnley|Henry Stuart|Lord Darnley",Henry VIII,0,1,-1.2396,2,2016,8f6d90155a97
+O-5489997,ordinary-facts,father,1835,Who is the father of Mark Twain?,John Marshall Clemens,Samuel Clemens,0,1,-0.2845,4,2016,8f6d90155a97
+O-6395978,ordinary-facts,father,-2000,Who is the father of Moses?,Amram|Imran|Amran,Aaron and Moses,0,0,-0.6944,5,2016,8f6d90155a97
+O-444186,ordinary-facts,father,1685,Who is the father of Johann Sebastian Bach?,Johann Ambrosius Bach,Johann Sebastian Bach,0,1,-0.8819,3,2016,8f6d90155a97
+O-4483945,ordinary-facts,father,1985,Who is the father of Lily Allen?,Keith Allen|Keith Philip George Allen|Keith Howell Charles Allen,Lily Allen,0,1,-1.2301,3,2016,8f6d90155a97
+O-3181355,ordinary-facts,father,1963,Who is the father of Rand Paul?,"Ron Paul|Ronald Ernest ""Ron"" Paul|Ronald Ernest Paul|Paul, Ronald Ernest|Paul, Ron",Rand Paul,0,1,-0.7796,2,2016,8f6d90155a97
+O-2602746,ordinary-facts,father,1847,Who is the father of Alexander Graham Bell?,Alexander Melville Bell,Alexander Fleming,0,1,-0.4128,4,2016,8f6d90155a97
+O-1164239,ordinary-facts,father,1888,Who is the father of T. E. Lawrence?,"Sir Thomas Chapman, 7th Baronet|Thomas Chapman",Lawrence of Arabia,0,0,-0.1464,4,2016,8f6d90155a97
+O-3144557,ordinary-facts,father,1950,Who is the father of David Cassidy?,Jack Cassidy,David Cassidy,0,1,-0.5789,4,2016,8f6d90155a97
+O-2567212,ordinary-facts,father,1872,Who is the father of Bertrand Russell?,"John Russell, Viscount Amberley|Viscount Amberley",John Maynard Keynes,0,1,-0.5232,7,2016,8f6d90155a97
+O-910189,ordinary-facts,father,1902,Who is the father of Charles Lindbergh?,Charles August Lindbergh|Charles A. Lindbergh,Charles A. Lindbergh,1,0,-0.3966,6,2016,8f6d90155a97
+O-4019380,ordinary-facts,father,1966,Who is the father of Elizabeth Cheney?,"Dick Cheney|Richard Bruce Cheney|Richard Cheney|Richard Bruce ""Dick"" Cheney",John Wayne,0,0,-2.3715,2,2016,8f6d90155a97
+O-2865292,ordinary-facts,mother,1901,Who is the mother of Lincoln Stedman?,Myrtle Stedman,Lady Bird Johnson,0,0,-1.7264,3,2016,8f6d90155a97
+O-2049193,ordinary-facts,mother,670,Who is the mother of Tridu Songtsen?,Khri ma lod|Thrimalö,Songtsen Gampo,0,0,-0.9155,5,2016,8f6d90155a97
+O-1989302,ordinary-facts,mother,1284,"Who is the mother of Trojden I, Duke of Masovia?",Gaudemunda of Lithuania|Gaudemunda Sophia,Lady Jane,0,0,-3.1617,2,2016,8f6d90155a97
+O-4330249,ordinary-facts,mother,1909,Who is the mother of Harald Molander?,Karin Molander,Harald Molander,0,1,-1.1072,4,2016,8f6d90155a97
+O-3024065,ordinary-facts,mother,1660,Who is the mother of Maria Alekseyevna of Russia?,Maria Miloslavskaya,Maria Ireneovna,0,1,-1.0188,5,2016,8f6d90155a97
+O-3330110,ordinary-facts,mother,1725,Who is the mother of Andrew Montour?,Isabelle Montour|Madame Montour|Élisabeth Couc,Mary Magdalene,0,0,-1.3092,4,2016,8f6d90155a97
+O-3542018,ordinary-facts,mother,1966,Who is the mother of Malin Berghagen?,Lill-Babs|Barbro Margareta Svensson,The Queen of England,0,0,-2.2245,4,2016,8f6d90155a97
+O-1504288,ordinary-facts,mother,1925,Who is the mother of Princess Marie Gabriele of Luxembourg?,"Charlotte, Grand Duchess of Luxembourg|Grand Duchess Charlotte of Luxembourg|Charlotte I|Charlotte",Princess Marie Gabriele of Luxembourg,0,1,-0.6245,8,2016,8f6d90155a97
+O-1861180,ordinary-facts,mother,1626,Who is the mother of Christiane Sehested?,Kirsten Munk|Christine Munk,The Virgin Mary,0,0,-1.8827,3,2016,8f6d90155a97
+O-3555956,ordinary-facts,mother,1837,Who is the mother of Signe Hebbe?,Wendela Hebbe,Signe Hebbe,0,1,-0.8756,4,2016,8f6d90155a97
+O-6366281,ordinary-facts,mother,1277,"Who is the mother of Constantine I, King of Armenia?","Keran, Queen of Armenia",Constantine I,0,0,-1.0120,3,2016,8f6d90155a97
+O-5178965,ordinary-facts,mother,1222,"Who is the mother of Hermann II, Landgrave of Thuringia?",Elizabeth of Hungary|Saint Elizabeth|Saint Elizabeth of Hungary|Elisabetta d'Ungheria|Isabel de la Casa de los Arpaád|Erszébet Magyarorszaági|Sankt Elisabeth Von Ungarn|Elisabeth of Thuringia|Ersebeth|Arpádházi Szent Erzsébet|Sankt Elisabeth von Ungarn|Zent Ersebeth|Isabel de la Casa de los Arpaad|Erszebet Magyarorszaagi|Arpadhazi Szent Erzsebet,Hildegard of Bingen,0,0,-0.6473,7,2016,8f6d90155a97
+O-3299617,ordinary-facts,mother,1984,Who is the mother of Allison Hirschlag?,Julia Barr|Julia Rose Buchheit,The mother of Allison Hirschlag,0,0,-0.9535,8,2016,8f6d90155a97
+O-5733282,ordinary-facts,mother,1919,Who is the mother of Sophie Gurney?,Gwen Raverat|Gwendolen Mary Darwin|Miss Gwendoline Darwin|Gwendolen Mary Raverat|Gwendolen Raverat|Gwendoline Raverat|Miss Gwendolen Darwin|Mrs. Raverat|Gwen Darwin,Sophie Gurney,0,0,-0.7183,5,2016,8f6d90155a97
+O-6460541,ordinary-facts,mother,1161,"Who is the mother of Sancho, Count of Provence?",Petronilla of Aragon,Queen of Naples,0,0,-1.3504,4,2016,8f6d90155a97
+O-6515626,ordinary-facts,mother,1926,Who is the mother of Elizabeth II?,Queen Elizabeth The Queen Mother|Elizabeth Bowes-Lyon|The Queen Mother|Elizabeth Angela Marguerite Bowes-Lyon|Queen Consort Elizabeth|Lady Elizabeth Bowes-Lyon|The Queen Mum,Queen Elizabeth II,0,1,-0.9364,3,2016,8f6d90155a97
+O-2155469,ordinary-facts,mother,1958,Who is the mother of Michael Jackson?,Katherine Jackson|Kattie B. Screws|Katherine Scruse|Katherine Esther Scruse|Katherine Esther Jackson,Marilyn Monroe,0,0,-0.7018,5,2016,8f6d90155a97
+O-5815002,ordinary-facts,mother,1961,Who is the mother of Barack Obama?,Ann Dunham|Stanley Ann Dunham|Ann Obama|Ann Soetoro|Ann Sutoro|S. Ann Dunham|Dr. Stanley Ann Obama,Michelle Obama,0,1,-0.5199,4,2016,8f6d90155a97
+O-6467349,ordinary-facts,mother,1819,Who is the mother of Queen Victoria?,"Princess Victoria of Saxe-Coburg-Saalfeld|Victoria of Saxe-Coburg-Saalfeld|Victoria, Duchess of Kent|Marie Luise Viktoria|Marie Louise Victoire|Marie Luise Viktoria of Saxe-Coburg-Saalfeld|Princess Marie Luise Viktoria of Saxe-Coburg-Saalfeld|Victoria, Princess of Leinengen|Princess Victoria, Duchess of Kent and Strathearn",Queen Victoria,0,1,-1.0420,2,2016,8f6d90155a97
+O-2142170,ordinary-facts,mother,1895,Who is the mother of George VI?,"Mary of Teck|Victoria Mary Augusta Louise Olga Pauline Claudine Agnes|Queen Mary of the United Kingdom|Mary, Queen of the United Kingdom|Mary, Queen consort of the United Kingdom|Princess Victoria Mary of Teck|Princess Victoria Mary Augusta Louise Olga Pauline Claudine Agnes of Teck|Victoria Mary of Teck|Victoria Mary Augusta Louise Olga Pauline Claudine Agnes of Teck|Princess May of Teck|May of Teck|Mary, Queen of the United Kingdom, Empress of India",Queen Elizabeth,0,1,-0.8610,2,2016,8f6d90155a97
+O-6297092,ordinary-facts,mother,-355,Who is the mother of Alexander the Great?,Olympias|Olympiada Anayka,Arsinoe IV,0,0,-0.6867,5,2016,8f6d90155a97
+O-6400081,ordinary-facts,mother,1809,Who is the mother of Abraham Lincoln?,Nancy Hanks Lincoln|Nancy Lincoln|Nancy Hanks,Mary Todd Lincoln,0,1,-0.3650,4,2016,8f6d90155a97
+O-3786129,ordinary-facts,mother,1769,Who is the mother of Napoleon?,Letizia Bonaparte|Maria Letizia Bonaparte|Maria Letizia Buonaparte|Maria Letizia Ramolino|Madame Mère|Laetitia Bonaparte|Letizia Ramallo|Letizia Ramolino|Maria-Letizia Buonaparte,Marie Antoinette,0,0,-0.6382,4,2016,8f6d90155a97
+O-1782515,ordinary-facts,mother,1732,Who is the mother of George Washington?,Mary Ball Washington|Mary Ball|Mary Washington,Martha Washington,0,1,-0.3456,3,2016,8f6d90155a97
+O-1633965,ordinary-facts,mother,1946,Who is the mother of George W. Bush?,Barbara Bush|Barbara Pierce Bush|Barbara Pierce,Barbara Bush,1,0,-1.4536,2,2016,8f6d90155a97
+O-6493088,ordinary-facts,mother,1942,Who is the mother of Amitabh Bachchan?,Teji Bachchan|Teji Harivansh Rai Srivastava Bachchan,Amitabh Bachchan,0,1,-0.5224,6,2016,8f6d90155a97
+O-1085503,ordinary-facts,mother,1809,Who is the mother of Edgar Allan Poe?,Eliza Poe,Frances Allen,0,0,-1.6393,2,2016,8f6d90155a97
+O-293869,ordinary-facts,mother,1946,Who is the mother of Cher?,Georgia Holt|Jackie Jean Crouch|Georgia Pelham|Georgia LaPiere,Cher is the mother of Cher,0,0,-1.4092,6,2016,8f6d90155a97
+O-3081622,ordinary-facts,mother,1960,Who is the mother of Sean Penn?,Eileen Ryan,Lady Gaga,0,0,-1.3790,3,2016,8f6d90155a97
+O-6467777,ordinary-facts,mother,-500,Who is the mother of Gautama Buddha?,Maya,Queen Maya,1,0,-0.9508,3,2016,8f6d90155a97
+O-263653,ordinary-facts,mother,1743,Who is the mother of Thomas Jefferson?,Jane Randolph Jefferson,Martha Jefferson,0,1,-0.6824,3,2016,8f6d90155a97
+O-3198580,ordinary-facts,mother,1954,Who is the mother of Rekha?,Pushpavalli|Kandala Venkata Pushpavalli Tayaramma,Rekha is the mother of Rekha,0,0,-0.8543,10,2016,8f6d90155a97
+O-3148564,ordinary-facts,mother,500,Who is the mother of King Arthur?,Igraine|Eigyr,Merlin the Magician,0,0,-0.7145,5,2016,8f6d90155a97
+O-3026512,ordinary-facts,mother,-3227,Who is the mother of Krishna?,Devaki,Krishna's mother,0,0,-0.9180,6,2016,8f6d90155a97
+O-2765337,ordinary-facts,mother,1945,Who is the mother of Aung San Suu Kyi?,Khin Kyi,Lady Amherst,0,0,-1.3251,4,2016,8f6d90155a97
+O-1547299,ordinary-facts,mother,1948,Who is the mother of Al Gore?,Pauline LaFon Gore,Lady Gaga,0,0,-1.2334,3,2016,8f6d90155a97
+O-6165746,ordinary-facts,mother,1530,Who is the mother of Ivan IV Vasilyevich?,Elena Glinskaya|Yelena Vasilyevna Glinskaya,Queen Elizabeth,0,0,-1.1428,2,2016,8f6d90155a97
+O-2465832,ordinary-facts,mother,1500,"Who is the mother of Charles V, Holy Roman Emperor?",Joanna of Castile|Joanna|Joanna the Mad|Juana of Castile|Juana la Loca|Juana I of Castile and Aragon|Juana I of Aragon|Joanna I of Castile and Aragon|Joanna I of Aragon,Queen Elizabeth,0,0,-1.6641,2,2016,8f6d90155a97
+O-6284015,ordinary-facts,mother,1537,Who is the mother of Edward VI of England?,Jane Seymour,Lady Jane Grey,0,1,-0.2740,3,2016,8f6d90155a97
+O-2925031,ordinary-facts,mother,570,Who is the mother of Alī ibn Abī Ṭālib?,Fatimah bint Asad,Aisha bint Abī Ṭālib,0,1,-0.4174,11,2016,8f6d90155a97
+O-2567213,ordinary-facts,mother,1872,Who is the mother of Bertrand Russell?,"Katharine Russell, Viscountess Amberley",Lady Astor,0,0,-1.4830,3,2016,8f6d90155a97
+O-5631335,ordinary-facts,mother,1987,Who is the mother of Ronan Farrow?,Mia Farrow|Maria de Lourdes Villiers-Farrow,The late Queen Elizabeth,0,0,-2.6976,4,2016,8f6d90155a97
+O-1809868,ordinary-facts,mother,1897,"Who is the mother of Mary, Princess Royal and Countess of Harewood?","Mary of Teck|Victoria Mary Augusta Louise Olga Pauline Claudine Agnes|Queen Mary of the United Kingdom|Mary, Queen of the United Kingdom|Mary, Queen consort of the United Kingdom|Princess Victoria Mary of Teck|Princess Victoria Mary Augusta Louise Olga Pauline Claudine Agnes of Teck|Victoria Mary of Teck|Victoria Mary Augusta Louise Olga Pauline Claudine Agnes of Teck|Princess May of Teck|May of Teck|Mary, Queen of the United Kingdom, Empress of India",Lady Elizabeth Bowes-Lyon,0,0,-0.6373,8,2016,8f6d90155a97
+O-4146112,ordinary-facts,mother,1952,Who is the mother of Vajiralongkorn?,Sirikit|Sirikit Kitiyakara,Queen Rama IX,0,0,-1.1176,4,2016,8f6d90155a97
+O-2173537,ordinary-facts,mother,1962,Who is the mother of Alessandra Mussolini?,Anna Maria Villani Scicolone|Maria Scicolone|Maria Villani Scicolone,Ilona Mussolini,0,0,-1.1545,6,2016,8f6d90155a97
+O-220404,ordinary-facts,mother,1994,Who is the mother of Princess Kako of Akishino?,"Kiko, Princess Akishino|Princess Akishino|Princess Kiko|Princess Kiko of Akishino",Princess Kako,0,1,-0.5155,3,2016,8f6d90155a97
+O-695491,ordinary-facts,mother,1754,Who is the mother of Paul I of Russia?,Catherine II of Russia|Ekaterina Alexeyevna|Sophie Friederike Auguste von Anhalt-Zerbst|Empress Catherine II|Екатерина II Великая|Czarina of Russia Catherine II|Empress of Russia Catherine II|Catherine II|Ekaterina II of Russia|Catherine the Great,Catherine the Great,1,0,-0.8504,3,2016,8f6d90155a97
+O-4409386,ordinary-facts,mother,1875,Who is the mother of Queen Marie of Romania?,Grand Duchess Maria Alexandrovna of Russia,Queen Elizabeth,0,0,-1.1906,2,2016,8f6d90155a97
+O-6464294,ordinary-facts,mother,-598,Who is the mother of Mahavira?,Trishala,Kunti (Mahavira's mother),0,0,-0.8028,12,2016,8f6d90155a97
+O-3041936,ordinary-facts,mother,1967,Who is the mother of Mikheil Saakashvili?,Giuli Alasania|Giuli Givievna Alasania,Mikheil Saakashvili,0,0,-0.2449,8,2016,8f6d90155a97

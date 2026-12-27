@@ -1,0 +1,401 @@
+﻿id,set,series,year,question,accepted_answers,answer,right,look,confidence,tokens,model,version
+O-1924631,ordinary-facts,capital,2011,What is the capital of Achaea Regional Unit?,Patras|Patra|Patrai,Patras (Greece),1,0,-0.4765,7,2022,1e2f7b5d6a01
+O-1473215,ordinary-facts,capital,1950,What is the capital of Heves County?,Eger|Jager|Erlau,"Heves, Austria",0,0,-1.6797,4,2022,1e2f7b5d6a01
+O-293318,ordinary-facts,capital,1946,What is the capital of Rhineland-Palatinate?,Mainz|Frankfurt Rhine-Main Metropolitan Region|Mogontiacum|Maguncia|Mayence,"Mainz, Germany",1,0,-1.0085,4,2022,1e2f7b5d6a01
+O-352365,ordinary-facts,capital,1291,What is the capital of Obwalden?,Sarnen|Sarnen OW,Obergurgl (Obergurgl),0,0,-1.0439,10,2022,1e2f7b5d6a01
+O-3038698,ordinary-facts,capital,1982,What is the capital of Rondônia?,Porto Velho,"Natal, Brazil",0,0,-1.1606,3,2022,1e2f7b5d6a01
+O-66791,ordinary-facts,capital,1972,What is the capital of Neuburg-Schrobenhausen?,Neuburg an der Donau|Neuburg/Donau|Neuburg a.d.Donau,Neuburg-Schrobenhausen (Germany),0,1,-0.3776,13,2022,1e2f7b5d6a01
+O-488408,ordinary-facts,capital,1987,What is the capital of Cordillera Administrative Region?,"Baguio|City of Baguio|Baguio City|Baguio, Benguet","Manila, Philippines",0,0,-0.5285,4,2022,1e2f7b5d6a01
+O-2485455,ordinary-facts,capital,1790,What is the capital of Charente-Maritime?,La Rochelle,"Bordeaux, France",0,0,-0.5756,5,2022,1e2f7b5d6a01
+O-6269689,ordinary-facts,capital,1823,What is the capital of State of Mexico?,Toluca|Toluca de Lerdo,Mexico City,0,0,-0.0103,2,2022,1e2f7b5d6a01
+O-2068848,ordinary-facts,capital,1965,What is the capital of Cook Islands?,Avarua,"Auckland, New Zealand",0,0,-0.3113,6,2022,1e2f7b5d6a01
+O-351597,ordinary-facts,capital,1790,What is the capital of Loir-et-Cher?,Blois,Châtelet-sur-Loir,0,0,-0.5344,8,2022,1e2f7b5d6a01
+O-1733532,ordinary-facts,capital,1929,What is the capital of Vozhegodsky District?,Vozhega,Vozhegodsky District,0,0,-0.6930,6,2022,1e2f7b5d6a01
+O-312498,ordinary-facts,capital,1833,What is the capital of Basel-Landschaft?,Liestal|Liestal BL,Basel-Landschaft (Baden-Württemberg),0,0,-0.5429,13,2022,1e2f7b5d6a01
+O-5895957,ordinary-facts,capital,1814,What is the capital of Friesland?,Leeuwarden|Ljouwert|Liwwadden|Luwt|Leewadden,"Leeuwarden, the capital of Friesland",1,0,-0.5007,11,2022,1e2f7b5d6a01
+O-2943491,ordinary-facts,capital,1891,What is the capital of Ceará?,Fortaleza,Fortaleza (Ceará),1,0,-0.5422,8,2022,1e2f7b5d6a01
+O-282938,ordinary-facts,capital,1946,What is the capital of Schleswig-Holstein?,Kiel,"Kiel, Germany",1,0,-0.6454,4,2022,1e2f7b5d6a01
+O-1580390,ordinary-facts,capital,1870,What is the capital of Northwest Territories?,Yellowknife,"Yellowknife, Northwest Territories",1,0,-0.2272,9,2022,1e2f7b5d6a01
+O-4077985,ordinary-facts,capital,1999,What is the capital of Świętokrzyskie Voivodeship?,Kielce|Keltz|Kel'tse|Kelts|Kilts|Kiltz|Kel'tsy,"Kraków, Poland",0,0,-0.7067,4,2022,1e2f7b5d6a01
+O-356006,ordinary-facts,capital,2007,What is the capital of Saint Martin (French part)?,Marigot,Saint-Malo,0,0,-0.7764,4,2022,1e2f7b5d6a01
+O-287593,ordinary-facts,capital,1946,What is the capital of Lower Saxony?,"Hanover|Hannover|Hanover, Germany","Hamburg, Germany",0,1,-1.3110,3,2022,1e2f7b5d6a01
+O-2266274,ordinary-facts,capital,1784,What is the capital of United States of America?,"Washington, D.C.|Washington|Washington DC|Washington, DC|D.C.|District of Columbia|Washington, District of Columbia|Washington D.C.|The District",Washington D.C.,1,0,-0.2315,5,2022,1e2f7b5d6a01
+O-5015775,ordinary-facts,capital,1947,What is the capital of India?,New Delhi|New Delhi district|Nayi Dilli,"Delhi, New Delhi",1,0,-0.4876,6,2022,1e2f7b5d6a01
+O-6333374,ordinary-facts,capital,1912,What is the capital of Taiwan?,Taipei|The City of Azaleas|Taipei City|Taibei|City of Taipei,Taipei,1,0,-0.0235,3,2022,1e2f7b5d6a01
+O-832908,ordinary-facts,capital,1867,What is the capital of Canada?,Ottawa|Ottawa (Ontario)|Bytown,"Ottawa, Ontario",1,0,-0.1930,4,2022,1e2f7b5d6a01
+O-636616,ordinary-facts,capital,1949,What is the capital of People's Republic of China?,Beijing|Peking|Beiping|Peiping|Yanjing|Zhongdu|Khanbaliq|Shun Tian Fu|Pekin|beijing,"Beijing, China",1,0,-0.4530,5,2022,1e2f7b5d6a01
+O-2967643,ordinary-facts,capital,1901,What is the capital of Australia?,Canberra,"Canberra, New South Wales",1,0,-0.4192,7,2022,1e2f7b5d6a01
+O-1140403,ordinary-facts,capital,1947,What is the capital of Japan?,Tokyo|Tōkyō|Tôkyô|Tokyo-to|Tokyo Metropolitan prefecture|Tōkyō-to|Tôkyô-to|Tokyo Metropolis|Tokio|Tokyo Prefecture,Tokyo (Tokyo),1,0,-0.5463,6,2022,1e2f7b5d6a01
+O-6368219,ordinary-facts,capital,1709,What is the capital of Afghanistan?,Kabul|Cabool|Caubul|Kabol|Cabul,"Kabul, Afghanistan",1,0,-0.2939,5,2022,1e2f7b5d6a01
+O-6300717,ordinary-facts,capital,1947,What is the capital of Pakistan?,Islamabad|Islāmābād,"Islamabad, Karachi",1,0,-0.4829,5,2022,1e2f7b5d6a01
+O-6432170,ordinary-facts,capital,1946,What is the capital of Philippines?,Manila|City of Manila,"Manila, the capital",1,0,-0.5511,5,2022,1e2f7b5d6a01
+O-6359560,ordinary-facts,capital,1948,What is the capital of South Korea?,Seoul|Seoul Teukbyeolsi|Sŏul T'ŭkpyŏlsi|Wiryeseong|Namgyeong|Hanseong|Hanyang|Keijō|Keijou|Gyeongseong,"Seoul, the capital",1,0,-0.5531,5,2022,1e2f7b5d6a01
+O-664514,ordinary-facts,capital,1950,What is the capital of Uttar Pradesh?,Lucknow|The City of Nawabs|The Golden City of India|Constantinople of East|Shiraz-i-Hind,Lucknow (Uttar Pradesh),1,0,-0.3659,10,2022,1e2f7b5d6a01
+O-3030578,ordinary-facts,capital,1923,What is the capital of Turkey?,Ankara|Ancyra|Angora|Ancara,Ankara (Istanbul),1,0,-0.4157,8,2022,1e2f7b5d6a01
+O-6351301,ordinary-facts,capital,1971,What is the capital of United Arab Emirates?,Abu Dhabi|Abū Dhabi|Abudhabi,Abu Dhabi,1,0,-0.0406,5,2022,1e2f7b5d6a01
+O-34246,ordinary-facts,capital,1990,What is the capital of Namibia?,Windhoek,"Windhoek, Namibia",1,0,-0.1764,7,2022,1e2f7b5d6a01
+O-6386307,ordinary-facts,capital,1971,What is the capital of Bangladesh?,Dhaka|Dacca|Dhaka City,"Dhaka, Bangladesh",1,0,-0.2955,7,2022,1e2f7b5d6a01
+O-6313411,ordinary-facts,capital,1727,What is the capital of Saudi Arabia?,Riyadh,"Riyadh, Saudi Arabia",1,0,-0.2526,9,2022,1e2f7b5d6a01
+O-2725932,ordinary-facts,capital,1918,What is the capital of Poland?,Warsaw|Warszawa|Varshe|Warschau|Varshava|Varšava|Varsó|Varsavia|Varsovie|Varsovia|Varšuva,"Warsaw, the capital of Poland",1,0,-0.4014,7,2022,1e2f7b5d6a01
+O-2899839,ordinary-facts,capital,1848,What is the capital of Switzerland?,Bern|Berne|city of Bern|Berna,"Bern, Switzerland",1,0,-0.8567,3,2022,1e2f7b5d6a01
+O-39178,ordinary-facts,capital,1963,What is the capital of Nigeria?,Abuja|ABV|ABJ|FCT|Federal Capital Territory,Abuja,1,0,-0.0368,3,2022,1e2f7b5d6a01
+O-1672533,ordinary-facts,capital,1991,What is the capital of Ukraine?,Kyiv|Kiev|Kyjiv|Kyyiv|Kyjiw|Kyiw|Kyïv|Kief|Kieff|Kiew|Kioff|Kiof|Kiowia|Kiovia|Kiow|Kiou|Kyїv,Kyiv (Kyiv),1,0,-0.5514,7,2022,1e2f7b5d6a01
+O-3008151,ordinary-facts,capital,1948,What is the capital of North Korea?,Pyongyang|Capital of Revolution|Ryugyong,Pyongyang,1,0,-0.1411,4,2022,1e2f7b5d6a01
+O-6117457,ordinary-facts,capital,1979,What is the capital of Iran?,Tehran|Teheran,Tehran,1,0,-0.0117,3,2022,1e2f7b5d6a01
+O-2583275,ordinary-facts,capital,900,What is the capital of Sweden?,Stockholm|Sthlm|STHLM,"Stockholm, Sweden",1,0,-0.4970,3,2022,1e2f7b5d6a01
+O-1775298,ordinary-facts,capital,1960,What is the capital of Cyprus?,Nicosia|Lefkosia,"Nicosia, capital",1,0,-0.5856,5,2022,1e2f7b5d6a01
+O-6285203,ordinary-facts,capital,1963,What is the capital of Malaysia?,Kuala Lumpur|Federal Territory of Kuala Lumpur,Kuala Lumpur,1,0,-0.0127,6,2022,1e2f7b5d6a01
+O-5210420,ordinary-facts,capital,1975,What is the capital of Papua New Guinea?,Port Moresby,Port Moresby,1,0,-0.0303,4,2022,1e2f7b5d6a01
+O-2658151,ordinary-facts,capital,800,What is the capital of Denmark?,Copenhagen|København|CPH|Köpenhamn|Kööpenhamina|Kopenhagen|Kobenhavn|Köbenhavn|Hafnia|Hafn|Havn,"Copenhagen, the capital of Denmark",1,0,-0.3671,9,2022,1e2f7b5d6a01
+O-1712488,ordinary-facts,capital,1330,What is the capital of Romania?,Bucharest|Little Paris|Paris of the East|București|Bucureşti|Bucuresti|Буцуреșти,"Bucharest, the capital",1,0,-0.4197,6,2022,1e2f7b5d6a01
+O-1678688,ordinary-facts,capital,1993,What is the capital of Czech Republic?,Prague|Praha|Hlavní město Praha|City of Prague,"Prague, the capital of the Czech Republic",1,0,-0.4109,9,2022,1e2f7b5d6a01
+O-2451142,ordinary-facts,author,1988,Who is the author of Those Who Hunt the Night?,Barbara Hambly|Barbara Hamilton (pseudonym)|Barbara Hamilton,Robert Ludlum,0,0,-1.6490,4,2022,1e2f7b5d6a01
+O-5965159,ordinary-facts,author,1991,Who is the author of The Wizard in Wonderland?,Jean Ure,Lewis Carroll,0,0,-0.0524,3,2022,1e2f7b5d6a01
+O-3200891,ordinary-facts,author,1989,Who is the author of A Theft?,Saul Bellow|Solomon Bellows,William Shakespeare,0,0,-2.4662,2,2022,1e2f7b5d6a01
+O-5548093,ordinary-facts,author,1992,Who is the author of Reality Is What You Can Get Away With?,Robert Anton Wilson|Robert Edward Wilson,J.K. Rowling,0,0,-0.6993,6,2022,1e2f7b5d6a01
+O-4830495,ordinary-facts,author,1999,Who is the author of Keeping the Moon?,Sarah Dessen,David Mitchell,0,0,-2.6686,2,2022,1e2f7b5d6a01
+O-2836426,ordinary-facts,author,2006,Who is the author of The Husband?,Dean Koontz|Dean Ray Koontz|Aaron Wolfe|Brian Coffey|David Axton|Deanna Dwyer|John Hill|K.R. Dwyer|Leigh Nichols|Anthony North|Owen West|Richard Paige,John Updike,0,1,-1.2190,4,2022,1e2f7b5d6a01
+O-211301,ordinary-facts,author,1965,Who is the author of Come and Go?,Samuel Beckett|Samuel Barclay Beckett|Andrew Belis|Sam Beckett|Sa-miao-erh Pei-kʻo-tʻe|Samuel Beḳeṭ,David Macaulay,0,0,-1.1482,5,2022,1e2f7b5d6a01
+O-3318185,ordinary-facts,author,1940,Who is the author of An Old Captivity?,Nevil Shute|Nevil Shute Norway,William Makepeace Thackeray,0,0,-0.7483,7,2022,1e2f7b5d6a01
+O-1371635,ordinary-facts,author,1987,Who is the author of I Am NOT Going to Get Up Today!?,Dr. Seuss|Theodor Seuss Geisel|Dr. Theophrastus Seuss|Doctor Seuss|Seuss|Theodore Seuss Geisel|Theo LeSieg|Rosetta Stone|Theophrastus Seuss,David Walliams,0,0,-1.2677,4,2022,1e2f7b5d6a01
+O-75263,ordinary-facts,author,1952,Who is the author of A Christmas for Shacktown?,Carl Barks|The Duck Man|The Good Duck Artist,David Walliams,0,0,-1.5685,4,2022,1e2f7b5d6a01
+O-5934332,ordinary-facts,author,1893,Who is the author of The Isle of Voices?,Robert Louis Stevenson|Robert Lewis Balfour Stevenson|Robert Luis Stivensoni|Shih-ti-wen-sheng|Stivenson|Robert Loui Sitivensin|Robert Louis Balfour Stevenson|Robert Lui Stivenson|RL Stivenson|RL Stevenson|RLS,J.K. Rowling,0,0,-1.0848,6,2022,1e2f7b5d6a01
+O-5946279,ordinary-facts,author,1992,Who is the author of The Outdoor Survival Handbook?,Ray Mears|Raymond Paul Mears,David Macaulay,0,0,-1.4975,5,2022,1e2f7b5d6a01
+O-6113335,ordinary-facts,author,2002,Who is the author of Visionseeker: Shared Wisdom from the Place of Refuge?,Hank Wesselman|Henry Barnard Wesselman,David Foster Wallace,0,0,-1.4778,5,2022,1e2f7b5d6a01
+O-2442240,ordinary-facts,author,2007,Who is the author of The Rain Before It Falls?,Jonathan Coe,William Golding,0,0,-1.1813,3,2022,1e2f7b5d6a01
+O-6453880,ordinary-facts,author,2000,Who is the author of Of a Boy?,Sonya Hartnett|Cameron S. Redfern|Sonya Louise Hartnett,William Shakespeare,0,0,-2.3035,2,2022,1e2f7b5d6a01
+O-5333366,ordinary-facts,author,1989,Who is the author of Oldest Living Confederate Widow Tells All?,Allan Gurganus,Mary Jane,0,0,-3.0400,2,2022,1e2f7b5d6a01
+O-5958084,ordinary-facts,author,1890,Who is the author of The Stronger?,August Strindberg|Johan August Strindberg|A. Sṭrindberg|Augusts Strindbergs|August Johan Strindberg|Sutorintoberuku,J.K. Rowling,0,0,-0.8510,6,2022,1e2f7b5d6a01
+O-4900350,ordinary-facts,author,1979,Who is the author of LETTERS?,John Barth|John Simmons Barth,William Shakespeare,0,0,-1.8113,2,2022,1e2f7b5d6a01
+O-3950296,ordinary-facts,author,1982,Who is the author of Down the River?,Edward Abbey|Edward Paul Abbey,William Golding,0,0,-1.9888,3,2022,1e2f7b5d6a01
+O-5787226,ordinary-facts,author,2004,Who is the author of Sometime Never...?,Justin Richards|Justin C Richards,J.K. Rowling,0,0,-0.6719,6,2022,1e2f7b5d6a01
+O-1648052,ordinary-facts,author,1948,Who is the author of Nineteen Eighty-Four?,George Orwell|Eric Blair|P. S. Burton|Eric Arthur Blair|John Freeman,George Orwell,1,0,-0.0047,3,2022,1e2f7b5d6a01
+O-1948711,ordinary-facts,author,1943,Who is the author of The Little Prince?,Antoine de Saint-Exupéry|Antoine de Saint-Exupery|Antoine de St. Exupery|Saint-Exupery|Saint-Exupéry,Antoine de Saint-Exupery,1,0,-0.1033,7,2022,1e2f7b5d6a01
+O-662552,ordinary-facts,author,1978,Who is the author of The Stand?,Stephen King|Stephen Edwin King|Richard Bachman|John Swithen,Michael Morpurgo,0,0,-1.5853,4,2022,1e2f7b5d6a01
+O-1340076,ordinary-facts,author,1606,Who is the author of King Lear?,William Shakespeare|Shakespeare|The Bard|The Bard of Avon|William Shakspere|Swan of Avon|Bard of Avon|Shakespere|Shakespear|Shakspeare|Shackspeare|William Shake‐ſpeare,William Shakespeare,1,0,-0.1187,2,2022,1e2f7b5d6a01
+O-1719999,ordinary-facts,author,1860,Who is the author of Great Expectations?,Charles Dickens|Dickens|C.Dickens|Charles John Huffam Dickens|Boz,Charles Dickens,1,0,-0.0280,3,2022,1e2f7b5d6a01
+O-1394968,ordinary-facts,author,1883,Who is the author of Treasure Island?,Robert Louis Stevenson|Robert Lewis Balfour Stevenson|Robert Luis Stivensoni|Shih-ti-wen-sheng|Stivenson|Robert Loui Sitivensin|Robert Louis Balfour Stevenson|Robert Lui Stivenson|RL Stivenson|RL Stevenson|RLS,Robert Louis Stevenson,1,0,-0.2026,4,2022,1e2f7b5d6a01
+O-415310,ordinary-facts,author,1513,Who is the author of The Prince?,Niccolò Machiavelli|Nicolo Machiavelli|Niccolo Machiavelli|Niccolò di Bernardo dei Machiavelli|Nicolò Machiavelli|N. Machiavelli|Niccolo di Bernardo dei Machiavelli|Machiavelli,Niccolò Machiavelli,1,0,-0.3108,7,2022,1e2f7b5d6a01
+O-1346306,ordinary-facts,author,1948,Who is the author of The Lottery?,Shirley Jackson|Shirley Hardie Jackson,Shirley Jackson,1,0,-0.0047,4,2022,1e2f7b5d6a01
+O-2477193,ordinary-facts,author,1876,Who is the author of The Adventures of Tom Sawyer?,Mark Twain|Samuel Langhorne Clemens|Samuel L. Clemens|Samuel Clemens,Mark Twain,1,0,-0.0031,3,2022,1e2f7b5d6a01
+O-204048,ordinary-facts,author,2006,Who is the author of The Road?,Cormac McCarthy|Charles McCarthy,Jack London,0,0,-2.0622,2,2022,1e2f7b5d6a01
+O-6266860,ordinary-facts,author,2005,Who is the author of The Book Thief?,Markus Zusak,Markus Zusak,1,0,-0.0286,5,2022,1e2f7b5d6a01
+O-1995480,ordinary-facts,author,1905,Who is the author of The Jungle?,Upton Sinclair|Upton Beall Sinclair|Clarke Fitch|Frederick Garrison|Arthur Stirling|Upton Sinclair Jr.,Upton Sinclair,1,0,-0.2040,6,2022,1e2f7b5d6a01
+O-1723977,ordinary-facts,author,1871,Who is the author of Through the Looking-Glass?,Lewis Carroll|Charles Dodgson|Lewis Caroll|Lewis Carroll Dodgson|Charles Lutwidge Dodgson|Lewis Carroll (Charles Lutwidge Dodgson)|Rev. C. L. Dodgson|Charles L. Dodgson,Lewis Carroll,1,0,-0.0811,3,2022,1e2f7b5d6a01
+O-1683267,ordinary-facts,author,2010,Who is the author of The Way of Kings?,Brandon Sanderson,William Shakespeare,0,0,-2.1767,2,2022,1e2f7b5d6a01
+O-200353,ordinary-facts,author,2003,Who is the author of Moneyball?,Michael Lewis|Michael M. Lewis|Michael Monroe Lewis,Michael Lewis,1,0,-0.1962,2,2022,1e2f7b5d6a01
+O-2731195,ordinary-facts,author,1914,Who is the author of The Trial?,Franz Kafka|František Kafka|Kafka,William Golding,0,0,-1.6200,3,2022,1e2f7b5d6a01
+O-1206290,ordinary-facts,author,-300,Who is the author of Elements?,Euclid|Euclides|Euclid of Alexandria,Theodore Gray,0,0,-1.7244,3,2022,1e2f7b5d6a01
+O-4735194,ordinary-facts,author,1981,Who is the author of Midnight's Children?,Salman Rushdie|Rushdie|Joseph Anton|Sir Ahmed Salman Rushdie,Margaret Atwood,0,0,-1.0583,3,2022,1e2f7b5d6a01
+O-3178644,ordinary-facts,author,1979,Who is the author of The Neverending Story?,Michael Ende|Michael Andreas Helmuth Ende,J.K. Rowling,0,0,-0.4616,6,2022,1e2f7b5d6a01
+O-4767525,ordinary-facts,author,1992,Who is the author of Gerald's Game?,Stephen King|Stephen Edwin King|Richard Bachman|John Swithen,Robert Ludlum,0,0,-1.2742,4,2022,1e2f7b5d6a01
+O-1251752,ordinary-facts,author,1938,Who is the author of Our Town?,Thornton Wilder|Thornton Niven Wilder,David Macaulay,0,0,-1.1096,5,2022,1e2f7b5d6a01
+O-2876768,ordinary-facts,author,2006,Who is the author of Spice and Wolf?,Isuna Hasekura,David Foster Wallace,0,0,-1.3925,5,2022,1e2f7b5d6a01
+O-2357044,ordinary-facts,author,1995,Who is the author of The Reader?,Bernhard Schlink,J.K. Rowling,0,0,-0.7877,6,2022,1e2f7b5d6a01
+O-4767240,ordinary-facts,author,1999,Who is the author of Rave Master?,Hiro Mashima,David Foster Wallace,0,0,-1.4300,5,2022,1e2f7b5d6a01
+O-2137484,ordinary-facts,author,1855,Who is the author of The Song of Hiawatha?,Henry Wadsworth Longfellow|Henry W. Longfellow|H. W. Longfellow|00018405207 IPI|Longfellow,Henry Wadsworth Longfellow,1,0,-0.1903,8,2022,1e2f7b5d6a01
+O-199412,ordinary-facts,author,1973,Who is the author of The Camp of the Saints?,Jean Raspail,William Shakespeare,0,0,-2.7587,2,2022,1e2f7b5d6a01
+O-283234,ordinary-facts,author,1888,Who is the author of A Marriage Proposal?,Anton Chekhov|Anton Pavlovich Chekhov|Antón Pávlovič Čéhov|Antón Pávlovich Chékhov|Chekhov,William Shakespeare,0,0,-1.7976,2,2022,1e2f7b5d6a01
+O-6306328,ordinary-facts,author,1992,Who is the author of Dolores Claiborne?,Stephen King|Stephen Edwin King|Richard Bachman|John Swithen,Dolores Claiborne,0,0,-0.6118,6,2022,1e2f7b5d6a01
+O-1558096,ordinary-facts,author,1832,Who is the author of On War?,Carl von Clausewitz,Carl von Clausewitz,1,0,-0.2838,5,2022,1e2f7b5d6a01
+O-2156744,ordinary-facts,author,1978,Who is the author of The House of God?,Samuel Shem,William Shakespeare,0,0,-2.1328,2,2022,1e2f7b5d6a01
+O-5894779,ordinary-facts,director,1930,Who was the director of Temple Tower?,Donald Gallaher,Peter Brook,0,0,-1.8712,2,2022,1e2f7b5d6a01
+O-5928583,ordinary-facts,director,1964,Who was the director of The Girl in Mourning?,Manuel Summers Rivero|Manuel Summers,Jean-Luc Godard,0,0,-0.6681,6,2022,1e2f7b5d6a01
+O-1294409,ordinary-facts,director,1988,Who was the director of Madame Sousatzka?,John Schlesinger|John Richard Schlesinger,Jean-Luc Godard,0,0,-0.7060,6,2022,1e2f7b5d6a01
+O-1995533,ordinary-facts,director,1997,"Who was the director of My Sister, My Sitter?",Jim Reardon,David Lynch,0,0,-1.6726,3,2022,1e2f7b5d6a01
+O-5918227,ordinary-facts,director,1969,Who was the director of The Comic?,Carl Reiner|Carlton Reiner,Alan Moore,0,0,-2.6265,2,2022,1e2f7b5d6a01
+O-5475040,ordinary-facts,director,1975,Who was the director of The School Teacher?,Nando Cicero|Fernando Cicero,Peter Weiss,0,0,-1.2194,3,2022,1e2f7b5d6a01
+O-3200009,ordinary-facts,director,1924,Who was the director of A Self-Made Failure?,William Beaudine|William Washington Beaudine,Steven Spielberg,0,0,-0.9767,3,2022,1e2f7b5d6a01
+O-2647162,ordinary-facts,director,1970,Who was the director of Something for Everyone?,Harold Prince|Harold Smith Prince|Hal Prince|Harold S. Prince,Peter Jackson,0,0,-1.8407,2,2022,1e2f7b5d6a01
+O-811505,ordinary-facts,director,2000,Who was the director of The Last Producer?,"Burt Reynolds|Burton Leon Reynolds, Jr.|Burton Leon Reynolds|Burton Milo Reynolds Jr.",David Lynch,0,0,-1.7473,3,2022,1e2f7b5d6a01
+O-1341110,ordinary-facts,director,1990,Who was the director of The African Woman?,Margarethe von Trotta|Margarethe Von Trotta,Jean-Luc Godard,0,0,-1.0570,6,2022,1e2f7b5d6a01
+O-2334211,ordinary-facts,director,2001,Who was the director of Under Heavy Fire?,Sidney J. Furie|Sidney Joseph Furie,Steven Spielberg,0,0,-1.1391,3,2022,1e2f7b5d6a01
+O-6341498,ordinary-facts,director,1995,Who was the director of Brother of Sleep?,Joseph Vilsmaier|Josef Vilsmaier,Peter Brook,0,0,-2.2728,2,2022,1e2f7b5d6a01
+O-6531153,ordinary-facts,director,1993,Who was the director of The Red Squirrel?,Julio Médem|Julio Medem,Peter Jackson,0,0,-1.7061,2,2022,1e2f7b5d6a01
+O-2955726,ordinary-facts,director,1948,Who was the director of Little 'Tinker?,Tex Avery|Frederick Bean Avery|Fred Avery,Peter Weiss,0,0,-1.1991,3,2022,1e2f7b5d6a01
+O-6144637,ordinary-facts,director,1988,Who was the director of Warm Nights on a Slow Moving Train?,Bob Ellis|Robert James Ellis|Robert Ellis|Robert James Keith Ellis,David Lynch,0,0,-1.4196,3,2022,1e2f7b5d6a01
+O-1779223,ordinary-facts,director,1972,Who was the director of The Wrath of God?,Ralph Nelson,Steven Soderbergh,0,0,-0.8256,5,2022,1e2f7b5d6a01
+O-706636,ordinary-facts,director,1930,Who was the director of Just Imagine?,David Butler,Steven Spielberg,0,0,-0.9519,3,2022,1e2f7b5d6a01
+O-4203105,ordinary-facts,director,2010,Who was the director of Gentleman's Intermission?,Don Scardino|Donald Joseph Scardino,John Williams,0,0,-2.6901,2,2022,1e2f7b5d6a01
+O-1936858,ordinary-facts,director,2006,Who was the director of The Missing Star?,Gianni Amelio,Christopher Nolan,0,0,-0.9681,3,2022,1e2f7b5d6a01
+O-4255977,ordinary-facts,director,1974,Who was the director of Gniazdo?,Jan Rybkowski|Jan Izydor Rybkowski,Dario Fo,0,0,-2.5463,3,2022,1e2f7b5d6a01
+O-2424585,ordinary-facts,director,2004,Who was the director of The Terminal?,Steven Spielberg|Steven Allan Spielberg|Spielberg,Steven Spielberg,1,0,-1.2465,3,2022,1e2f7b5d6a01
+O-6408054,ordinary-facts,director,1985,Who was the director of Back to the Future?,Robert Zemeckis|Robert L. Zemeckis|Robert Lee Zemeckis,Michael J. Fox,0,0,-0.8696,4,2022,1e2f7b5d6a01
+O-3432136,ordinary-facts,director,1994,Who was the director of Léon: The Professional?,Luc Besson|Luc Paul Maurice Besson,Jean-Luc Godard,0,0,-0.6093,6,2022,1e2f7b5d6a01
+O-1914487,ordinary-facts,director,1941,Who was the director of Citizen Kane?,Orson Welles|George Orson Welles,Orson Welles,1,0,-0.1801,4,2022,1e2f7b5d6a01
+O-3370313,ordinary-facts,director,2006,Who was the director of The Holiday?,Nancy Meyers|Nancy Jane Meyers,Steven Spielberg,0,0,-1.0780,3,2022,1e2f7b5d6a01
+O-6290304,ordinary-facts,director,1976,Who was the director of The Omen?,Richard Donner|Richard Donald Schwartzberg,Peter Jackson,0,0,-2.0946,2,2022,1e2f7b5d6a01
+O-234484,ordinary-facts,director,1982,Who was the director of E.T. the Extra-Terrestrial?,Steven Spielberg|Steven Allan Spielberg|Spielberg,Steven Spielberg,1,0,-0.5820,3,2022,1e2f7b5d6a01
+O-4754864,ordinary-facts,director,2011,Who was the director of In Time?,Andrew Niccol|Andrew M. Niccol,Steven Spielberg,0,0,-1.0330,3,2022,1e2f7b5d6a01
+O-2334073,ordinary-facts,director,2001,Who was the director of Training Day?,Antoine Fuqua,Peter Jackson,0,0,-1.7431,2,2022,1e2f7b5d6a01
+O-4807685,ordinary-facts,director,2003,Who was the director of Scary Movie 3?,David Zucker,Steven Spielberg,0,0,-1.1334,3,2022,1e2f7b5d6a01
+O-3980533,ordinary-facts,director,2003,Who was the director of The Room?,Tommy Wiseau,Peter Jackson,0,0,-1.9109,2,2022,1e2f7b5d6a01
+O-232130,ordinary-facts,director,1992,Who was the director of Death Becomes Her?,Robert Zemeckis|Robert L. Zemeckis|Robert Lee Zemeckis,David Lynch,0,0,-1.3679,3,2022,1e2f7b5d6a01
+O-1721484,ordinary-facts,director,2009,Who was the director of Zombieland?,Ruben Fleischer|Ruben Samuel Fleischer,Steven Soderbergh,0,0,-0.8704,5,2022,1e2f7b5d6a01
+O-1728178,ordinary-facts,director,2001,Who was the director of A.I. Artificial Intelligence?,Steven Spielberg|Steven Allan Spielberg|Spielberg,Ray Kurzweil,0,0,-0.4648,4,2022,1e2f7b5d6a01
+O-2199670,ordinary-facts,director,1993,Who was the director of Falling Down?,Joel Schumacher|Joel T. Schumacher,David Lynch,0,0,-1.3396,3,2022,1e2f7b5d6a01
+O-2074569,ordinary-facts,director,2005,Who was the director of Saw II?,Darren Lynn Bouseman|Darren Lynn Bousman,Peter Jackson,0,0,-1.6802,2,2022,1e2f7b5d6a01
+O-180937,ordinary-facts,director,1991,Who was the director of My Own Private Idaho?,"Gus Van Sant|Gus Greene Van Sant Junior|Gus Green Van Sant Jr,",John Travolta,0,0,-1.3943,4,2022,1e2f7b5d6a01
+O-3664727,ordinary-facts,director,2000,Who was the director of Mission: Impossible 2?,John Woo|Ng Yu-sum,James Cameron,0,0,-0.8532,3,2022,1e2f7b5d6a01
+O-5655121,ordinary-facts,director,1983,Who was the director of The Day After?,Nicholas Meyer,Peter Jackson,0,0,-1.7333,2,2022,1e2f7b5d6a01
+O-732205,ordinary-facts,director,1987,Who was the director of Three Men and a Baby?,Leonard Nimoy|Leonard Simon Nimoy,Peter Brook,0,0,-1.9948,2,2022,1e2f7b5d6a01
+O-1670843,ordinary-facts,director,1984,Who was the director of 2010: The Year We Make Contact?,Peter Hyams,Steven Spielberg,0,0,-1.0001,3,2022,1e2f7b5d6a01
+O-4743355,ordinary-facts,director,1973,Who was the director of The Sting?,George Roy Hill,Christopher Nolan,0,0,-1.0105,3,2022,1e2f7b5d6a01
+O-6300323,ordinary-facts,director,2006,Who was the director of The Fountain?,Darren Aronofsky,Franco Zeffirelli,0,0,-0.4390,6,2022,1e2f7b5d6a01
+O-1729012,ordinary-facts,director,1996,Who was the director of Star Trek: First Contact?,Jonathan Frakes|Jonathan Scott Frakes,Christopher Nolan,0,0,-0.7959,3,2022,1e2f7b5d6a01
+O-1728095,ordinary-facts,director,2000,Who was the director of The Cell?,Tarsem Singh|Tarsem Dhandwar Singh|Tarsem Singh Dhandwar,Steven Soderbergh,0,0,-0.6709,5,2022,1e2f7b5d6a01
+O-1303963,ordinary-facts,director,1989,Who was the director of Maine Pyar Kiya?,Sooraj R. Barjatya,Aamir Khan,0,0,-1.6360,4,2022,1e2f7b5d6a01
+O-3202083,ordinary-facts,director,1995,Who was the director of La Haine?,Mathieu Kassovitz|Matthieu Kassovitz,Jean-Luc Godard,0,0,-0.4146,6,2022,1e2f7b5d6a01
+O-695681,ordinary-facts,director,2006,Who was the director of Accepted?,Steve Pink,David Lynch,0,0,-1.4399,3,2022,1e2f7b5d6a01
+O-4674720,ordinary-facts,director,1998,Who was the director of Ever After?,Andy Tennant|Andrew Wellman Tennant,Steven Soderbergh,0,0,-0.7911,5,2022,1e2f7b5d6a01
+O-4974678,ordinary-facts,director,1999,"Who was the director of South Park: Bigger, Longer & Uncut?",Trey Parker|Randolph Severn Parker|Randolph Parker|Randolph Severn Parker III,Steven Universe,0,0,-1.4857,3,2022,1e2f7b5d6a01
+O-1495976,ordinary-facts,screenwriter,1931,Who was the screenwriter for The Secret Call?,Arthur Kober,David Mamet,0,0,-1.7732,3,2022,1e2f7b5d6a01
+O-227914,ordinary-facts,screenwriter,1928,Who was the screenwriter for That Certain Thing?,Frank Capra|Frank Robert Capra|Frank Russell Capra|Francesco Capra|Francesco Rosario Capra,John le Carré,0,0,-1.4368,4,2022,1e2f7b5d6a01
+O-6113956,ordinary-facts,screenwriter,2011,Who was the screenwriter for Vithagan?,R. Parthiepan,John Huston,0,0,-1.7832,4,2022,1e2f7b5d6a01
+O-85684,ordinary-facts,screenwriter,2003,Who was the screenwriter for Gente di Roma?,Ettore Scola,Franco Zeffirelli,0,0,-0.6466,6,2022,1e2f7b5d6a01
+O-4869994,ordinary-facts,screenwriter,2005,Who was the screenwriter for Roads of Kiarostami?,Abbas Kiarostami,Avi Kramer,0,0,-2.0790,5,2022,1e2f7b5d6a01
+O-3036434,ordinary-facts,screenwriter,1999,Who was the screenwriter for Modern Vampires?,Matthew Bright,David Lynch,0,0,-1.4249,3,2022,1e2f7b5d6a01
+O-2663391,ordinary-facts,screenwriter,1969,Who was the screenwriter for When You Hear the Bells?,Antun Vrdoljak,David Mamet,0,0,-1.4536,3,2022,1e2f7b5d6a01
+O-4177164,ordinary-facts,screenwriter,2007,"Who was the screenwriter for Féminin, masculin?",Kiarash Anvari,Jean-Pierre Jeunet,0,0,-0.6967,6,2022,1e2f7b5d6a01
+O-3461163,ordinary-facts,screenwriter,2009,Who was the screenwriter for Be Sure to Share?,Sion Sono|Shion Sono,David Mamet,0,0,-1.7110,3,2022,1e2f7b5d6a01
+O-2081157,ordinary-facts,screenwriter,1997,Who was the screenwriter for The Myth of Fingerprints?,Bart Freundlich|Bartholomew Freundlich,David Lynch,0,0,-1.5593,3,2022,1e2f7b5d6a01
+O-6162790,ordinary-facts,screenwriter,2009,Who was the screenwriter for When I Met U?,Aloy Adlawan,David Mamet,0,0,-1.4722,3,2022,1e2f7b5d6a01
+O-1108980,ordinary-facts,screenwriter,1932,Who was the screenwriter for Three Modern Women?,Tian Han,Jeanne Dielman,0,0,-1.2587,5,2022,1e2f7b5d6a01
+O-5972161,ordinary-facts,screenwriter,1969,Who was the screenwriter for The Appointment?,James Salter|James Arnold Horowitz,David Mamet,0,0,-1.3861,3,2022,1e2f7b5d6a01
+O-4809076,ordinary-facts,screenwriter,2000,Who was the screenwriter for Road to Rhode Island?,Gary Janetti,John Grisham,0,0,-1.3969,4,2022,1e2f7b5d6a01
+O-307332,ordinary-facts,screenwriter,1930,Who was the screenwriter for Dumbbells in Ermine?,James Gleason|James A. Gleason|James Austin Gleason,John Travolta,0,0,-1.5464,4,2022,1e2f7b5d6a01
+O-2085939,ordinary-facts,screenwriter,1993,Who was the screenwriter for Totally F***ed Up?,Gregg Araki,David Mamet,0,0,-1.6447,3,2022,1e2f7b5d6a01
+O-1801545,ordinary-facts,screenwriter,1992,Who was the screenwriter for The Oak?,Lucian Pintilie,David Mamet,0,0,-1.6344,3,2022,1e2f7b5d6a01
+O-3941941,ordinary-facts,screenwriter,1986,Who was the screenwriter for Doore Doore Oru Koodu Koottam?,Sreenivasan,A.S.P. Kumar,0,0,-1.8941,8,2022,1e2f7b5d6a01
+O-1660345,ordinary-facts,screenwriter,1991,Who was the screenwriter for When Flanders Failed?,Jon Vitti,John le Carré,0,0,-1.0859,4,2022,1e2f7b5d6a01
+O-1564832,ordinary-facts,screenwriter,1932,Who was the screenwriter for Boudu Saved from Drowning?,Jean Renoir,David Mamet,0,0,-2.0448,3,2022,1e2f7b5d6a01
+O-6288361,ordinary-facts,screenwriter,1999,Who was the screenwriter for The Matrix?,The Wachowskis|Wachowski Brothers|The Wachowski Brothers|the Wachowski Starship|Wachowski Sisters,William Gibson,0,0,-0.8088,3,2022,1e2f7b5d6a01
+O-3432137,ordinary-facts,screenwriter,1994,Who was the screenwriter for Léon: The Professional?,Luc Besson|Luc Paul Maurice Besson,Jean-Pierre Jeunet,0,0,-0.8772,6,2022,1e2f7b5d6a01
+O-3370314,ordinary-facts,screenwriter,2006,Who was the screenwriter for The Holiday?,Nancy Meyers|Nancy Jane Meyers,David Mamet,0,0,-1.4128,3,2022,1e2f7b5d6a01
+O-234486,ordinary-facts,screenwriter,1982,Who was the screenwriter for E.T. the Extra-Terrestrial?,Melissa Mathison|Melissa Marie Mathison,Steven Spielberg,0,0,-0.8371,3,2022,1e2f7b5d6a01
+O-5534467,ordinary-facts,screenwriter,1988,Who was the screenwriter for They Live?,John Carpenter|John Howard Carpenter,David Mamet,0,0,-1.6498,3,2022,1e2f7b5d6a01
+O-1445727,ordinary-facts,screenwriter,1976,Who was the screenwriter for Rocky?,Sylvester Stallone|Sly Stallone|Sylvester Enzio Stallone|Michael Sylvester Gardenzio Stallone,John Travolta,0,0,-0.8310,4,2022,1e2f7b5d6a01
+O-2923431,ordinary-facts,screenwriter,1988,Who was the screenwriter for My Neighbor Totoro?,Hayao Miyazaki|Miyazaki Hayao|Tsutomu Teruki,Tom Cruise,0,0,-1.8243,3,2022,1e2f7b5d6a01
+O-57582,ordinary-facts,screenwriter,1999,Who was the screenwriter for Office Space?,Mike Judge|Judgemental Films|Michael Judge|Michael Craig Judge|Michael C. Judge,David Lynch,0,0,-1.6611,3,2022,1e2f7b5d6a01
+O-205570,ordinary-facts,screenwriter,1989,Who was the screenwriter for Do the Right Thing?,Spike Lee|Sheldon Lee|Shelton J. Lee|Shelton Jackson Lee|Mars Blackmon,William S. Burroughs,0,0,-0.5601,7,2022,1e2f7b5d6a01
+O-2797324,ordinary-facts,screenwriter,1998,Who was the screenwriter for The Faculty?,Kevin Williamson|Kevin Meade Williamson,John Huston,0,0,-1.5250,4,2022,1e2f7b5d6a01
+O-218136,ordinary-facts,screenwriter,1990,Who was the screenwriter for The Exorcist III?,William Peter Blatty,William Hurt,0,1,-1.2398,3,2022,1e2f7b5d6a01
+O-252546,ordinary-facts,screenwriter,1993,Who was the screenwriter for The Piano?,Jane Campion|Elizabeth Jane Campion|Dame Jane Campion|Dame Elizabeth Jane Campion,John Williams,0,0,-2.5875,2,2022,1e2f7b5d6a01
+O-6263879,ordinary-facts,screenwriter,2010,Who was the screenwriter for Easy A?,Bert V. Royal,John Travolta,0,0,-1.4034,4,2022,1e2f7b5d6a01
+O-6412453,ordinary-facts,screenwriter,1988,Who was the screenwriter for Mississippi Burning?,Chris Gerolmo,Alan Bennett,0,0,-1.3104,3,2022,1e2f7b5d6a01
+O-4382884,ordinary-facts,screenwriter,1984,Who was the screenwriter for Sixteen Candles?,"John Hughes|John Hughes, Jr.",David Mamet,0,0,-1.5860,3,2022,1e2f7b5d6a01
+O-501017,ordinary-facts,screenwriter,1989,"Who was the screenwriter for Sex, Lies, and Videotape?",Steven Soderbergh|Steven Andrew Soderbergh|Peter Andrews|Mary Ann Bernard,Robert Redford,0,0,-1.6662,3,2022,1e2f7b5d6a01
+O-1528877,ordinary-facts,screenwriter,2007,Who was the screenwriter for Evan Almighty?,"Steve Oedekerk|Steven ""Steve"" Oedekerk|Steven Oedekerk",David Mamet,0,0,-1.7331,3,2022,1e2f7b5d6a01
+O-3713596,ordinary-facts,screenwriter,1999,Who was the screenwriter for The Boondock Saints?,Troy Duffy,David Mamet,0,0,-1.5063,3,2022,1e2f7b5d6a01
+O-9646,ordinary-facts,screenwriter,1974,Who was the screenwriter for The Conversation?,Francis Ford Coppola,David Mamet,0,0,-1.6935,3,2022,1e2f7b5d6a01
+O-3202084,ordinary-facts,screenwriter,1995,Who was the screenwriter for La Haine?,Mathieu Kassovitz|Matthieu Kassovitz,Jean-Luc Godard,0,0,-0.4969,6,2022,1e2f7b5d6a01
+O-6429721,ordinary-facts,screenwriter,2007,Who was the screenwriter for Lars and the Real Girl?,Nancy Oliver,David Mamet,0,0,-1.6383,3,2022,1e2f7b5d6a01
+O-5179308,ordinary-facts,screenwriter,1998,Who was the screenwriter for Following?,Christopher Nolan|Christopher Jonathan James Nolan|Nolan|Christopher Edward Nolan,David Mamet,0,0,-1.6644,3,2022,1e2f7b5d6a01
+O-2467784,ordinary-facts,screenwriter,1972,"Who was the screenwriter for Aguirre, the Wrath of God?",Werner Herzog|Werner Herzog Stipetić|Werner Stipetić,John Carpenter,0,0,-1.4216,4,2022,1e2f7b5d6a01
+O-5222207,ordinary-facts,screenwriter,2005,Who was the screenwriter for Survival Island?,Stewart Raffill,Michael Morpurgo,0,0,-1.2856,4,2022,1e2f7b5d6a01
+O-782594,ordinary-facts,screenwriter,2001,Who was the screenwriter for Kotigobba?,Suresh Krissna|Suresh Krishna,Michael Biehn,0,0,-1.9693,4,2022,1e2f7b5d6a01
+O-910073,ordinary-facts,screenwriter,1995,Who was the screenwriter for Higher Learning?,John Singleton|John Daniel Singleton,John Cleese,0,1,-2.0284,3,2022,1e2f7b5d6a01
+O-4976789,ordinary-facts,screenwriter,1985,Who was the screenwriter for The Stuff?,Larry Cohen|Lawrence G. Cohen|Lawrence George Cohen,David Mamet,0,0,-1.7566,3,2022,1e2f7b5d6a01
+O-425489,ordinary-facts,screenwriter,1989,Who was the screenwriter for Look Who's Talking?,Amy Heckerling,David Niven,0,0,-1.9122,3,2022,1e2f7b5d6a01
+O-2669469,ordinary-facts,screenwriter,2011,Who was the screenwriter for Tanu Weds Manu?,Himanshu Sharma,Arundhati Roy,0,0,-1.1388,5,2022,1e2f7b5d6a01
+O-4745741,ordinary-facts,screenwriter,2006,Who was the screenwriter for Join the Club?,David Chase|David Henry Chase,David Mamet,0,1,-1.7257,3,2022,1e2f7b5d6a01
+O-10464,ordinary-facts,composer,2010,Who was the composer of Gimmie Dat?,Soundz,John Williams,0,0,-1.8240,2,2022,1e2f7b5d6a01
+O-4331173,ordinary-facts,composer,1981,Who was the composer of Hard to Say?,Dan Fogelberg|Daniel Grayling Fogelberg,John Williams,0,0,-1.7785,2,2022,1e2f7b5d6a01
+O-1772462,ordinary-facts,composer,1800,Who was the composer of La Silvia?,Antonio Vivaldi|Prete rosso|Antonio Vivarudi|Antonio Luciano Vivaldi|Vivaldi|Antonio Lucio Vivaldi|A. Vivaldis,Giuseppe Verdi,0,0,-0.7807,3,2022,1e2f7b5d6a01
+O-1531301,ordinary-facts,composer,2000,Who was the composer of Yare Nee Abhimani?,Hamsalekha|Naadabramha,Ravi Shankar,0,0,-0.7674,5,2022,1e2f7b5d6a01
+O-3807464,ordinary-facts,composer,1950,Who was the composer of Cue Ball Cat?,Scott Bradley|Walter Scott Bradley,The Cat,0,0,-2.8352,2,2022,1e2f7b5d6a01
+O-311244,ordinary-facts,composer,1829,Who was the composer of Die Heimkehr aus der Fremde?,Felix Mendelssohn|Felix Mendelssohn-Bartholdy|Jakob Ludwig Felix Mendelssohn Bartholdy|Mendelssohn|Mendelssohn-Bartholdy,Richard Strauss,0,0,-0.8728,3,2022,1e2f7b5d6a01
+O-4527834,ordinary-facts,composer,2008,Who was the composer of I'm That Chick?,Mariah Carey|Mirage|Mimi|Elusive Chanteuse|Songbird Supreme|Carey,George Harrison,0,0,-2.1053,2,2022,1e2f7b5d6a01
+O-1176799,ordinary-facts,composer,1991,Who was the composer of Something There?,Alan Menken|Alan Irwin Menken,John Williams,0,0,-1.7506,2,2022,1e2f7b5d6a01
+O-4535105,ordinary-facts,composer,1977,Who was the composer of I Wanna Pick You Up?,Brian Wilson|Brian Douglas Wilson,Frank Sinatra,0,0,-1.0327,3,2022,1e2f7b5d6a01
+O-2557590,ordinary-facts,composer,1938,Who was the composer of Spring Is Here?,Richard Rodgers|Richard Charles Rodgers,John Lennon,0,0,-0.8990,4,2022,1e2f7b5d6a01
+O-1116890,ordinary-facts,composer,2001,Who was the composer of Thaalikaatha Kaaliamman?,Sirpy,Thakurdas Thakur,0,0,-1.3937,7,2022,1e2f7b5d6a01
+O-985634,ordinary-facts,composer,1916,Who was the composer of La bella dormente nel bosco?,Ottorino Respighi,Giuseppe Verdi,0,0,-0.7591,3,2022,1e2f7b5d6a01
+O-5906108,ordinary-facts,composer,2005,Who was the composer of That Is Pandu?,Mani Sharma|Yanamandra Venkata Subrahmanya Sharma,Pandit J. S. Bach,0,0,-1.2992,8,2022,1e2f7b5d6a01
+O-314286,ordinary-facts,composer,2000,Who was the composer of Die Soldaten?,Bernd Alois Zimmermann,Richard Wagner,0,0,-1.2301,2,2022,1e2f7b5d6a01
+O-3233491,ordinary-facts,composer,1850,Who was the composer of Le postillon de Lonjumeau?,Adolphe Adam|Adolphe Charles Adam|Adolphe-Charles Adam|00000146552 IPI,Claude Debussy,0,0,-0.4805,4,2022,1e2f7b5d6a01
+O-1377069,ordinary-facts,composer,1982,Who was the composer of Innalenkil Nale?,Shyam,Peter Maxwell Davies,0,0,-1.1709,5,2022,1e2f7b5d6a01
+O-28772,ordinary-facts,composer,2001,Who was the composer of Drink the Water?,Jack Johnson|Jack Hody Johnson,John Lennon,0,0,-1.0743,4,2022,1e2f7b5d6a01
+O-1527376,ordinary-facts,composer,1984,Who was the composer of Sahasame Jeevitham?,Ilaiyaraaja|Ilayaraja|Ilaya Raja|Raja,Ravi Shankar,0,0,-0.6153,5,2022,1e2f7b5d6a01
+O-4584419,ordinary-facts,composer,1972,Who was the composer of It's Going to Take Some Time?,Carole King|Carol Joan Klein,John Williams,0,0,-1.7789,2,2022,1e2f7b5d6a01
+O-5369592,ordinary-facts,composer,1966,Who was the composer of Paddle to the Sea?,Louis Applebaum,Peter Weiss,0,0,-1.8538,3,2022,1e2f7b5d6a01
+O-1180121,ordinary-facts,composer,1995,Who was the composer of Toy Story?,Randy Newman|Randall Stuart Newman|Randall S. Newman,Woody Allen,0,0,-1.1248,3,2022,1e2f7b5d6a01
+O-1885066,ordinary-facts,composer,2007,Who was the composer of There Will Be Blood?,Jonny Greenwood|Jonathan Richard Guy Greenwood,William Wallace,0,0,-1.5926,3,2022,1e2f7b5d6a01
+O-3609881,ordinary-facts,composer,1980,Who was the composer of The Fog?,John Carpenter|John Howard Carpenter,John Williams,0,1,-1.9687,2,2022,1e2f7b5d6a01
+O-6290307,ordinary-facts,composer,1976,Who was the composer of The Omen?,Jerry Goldsmith|Jerrald King Goldsmith,Claude Debussy,0,0,-0.7933,4,2022,1e2f7b5d6a01
+O-5534469,ordinary-facts,composer,1988,Who was the composer of They Live?,John Carpenter|John Howard Carpenter,George Frideric Handel,0,0,-0.6309,6,2022,1e2f7b5d6a01
+O-1445728,ordinary-facts,composer,1976,Who was the composer of Rocky?,Bill Conti|William Conti,The Rolling Stones,0,0,-0.7702,5,2022,1e2f7b5d6a01
+O-1710491,ordinary-facts,composer,1967,Who was the composer of The Graduate?,Dave Grusin|Robert David Grusin,Leonard Bernstein,0,0,-0.3743,3,2022,1e2f7b5d6a01
+O-3980535,ordinary-facts,composer,2003,Who was the composer of The Room?,Mladen Milicevic,Gustav Mahler,0,0,-1.0890,3,2022,1e2f7b5d6a01
+O-2333790,ordinary-facts,composer,1985,Who was the composer of We Are the World?,Michael Jackson|The King of Pop|Michael Joe Jackson|Michael Joseph Jackson|M.J.|M. J.|King of Pop|King of Music|The King,John Lennon,0,0,-0.6733,4,2022,1e2f7b5d6a01
+O-284073,ordinary-facts,composer,1994,Who was the composer of Super Metroid?,Kenji Yamamoto,Michael Jackson,0,0,-2.3140,2,2022,1e2f7b5d6a01
+O-252547,ordinary-facts,composer,1993,Who was the composer of The Piano?,Michael Nyman|Michael Laurence Nyman,Franz Liszt,0,0,-0.9064,3,2022,1e2f7b5d6a01
+O-1642787,ordinary-facts,composer,1981,Who was the composer of Chariots of Fire?,Vangelis|Evangelos Odysseas Papathanassiou|Vangelis O. Papathanassiou,Frank Sinatra,0,0,-1.1133,3,2022,1e2f7b5d6a01
+O-362631,ordinary-facts,composer,2006,Who was the composer of Happy Feet?,John Powell,The Beatles,0,0,-1.4897,3,2022,1e2f7b5d6a01
+O-4742010,ordinary-facts,composer,1982,Who was the composer of Tron?,Wendy Carlos|Walter Carlos,Peter Maxwell Davies,0,0,-0.7726,5,2022,1e2f7b5d6a01
+O-3652320,ordinary-facts,composer,1983,Who was the composer of WarGames?,Arthur B. Rubinstein|Arthur Benjamin Rubinstein|Arthur Rubinstein,Terry Gilliam,0,0,-1.1382,3,2022,1e2f7b5d6a01
+O-2472545,ordinary-facts,composer,2007,Who was the composer of Saw IV?,Charlie Clouser|Charles Alexander Clouser,John Williams,0,0,-1.8804,2,2022,1e2f7b5d6a01
+O-4497990,ordinary-facts,composer,1995,Who was the composer of To Die For?,Danny Elfman|Daniel Robert Elfman,Gustav Mahler,0,0,-0.8348,3,2022,1e2f7b5d6a01
+O-4743357,ordinary-facts,composer,1973,Who was the composer of The Sting?,Marvin Hamlisch|Marvin Frederick Hamlisch,The Sting,0,0,-1.2752,3,2022,1e2f7b5d6a01
+O-1729014,ordinary-facts,composer,1996,Who was the composer of Star Trek: First Contact?,Jerry Goldsmith|Jerrald King Goldsmith,Leonard Nimoy,0,0,-0.4529,4,2022,1e2f7b5d6a01
+O-4541238,ordinary-facts,composer,1986,Who was the composer of Back to School?,Danny Elfman|Daniel Robert Elfman,Leonard Bernstein,0,0,-0.7665,3,2022,1e2f7b5d6a01
+O-4955397,ordinary-facts,composer,2009,Who was the composer of Dragonball Evolution?,Brian Tyler|Brian Theodore Tyler|Madsonik,Aaron Copland,0,0,-1.6077,4,2022,1e2f7b5d6a01
+O-295756,ordinary-facts,composer,1963,Who was the composer of 8½?,Nino Rota|Giovanni Rota|Giovanni Rota Rinaldi,Wolfgang Amadeus Mozart,0,0,-0.4674,6,2022,1e2f7b5d6a01
+O-1447370,ordinary-facts,composer,1984,Who was the composer of The Last Starfighter?,Craig Safan|Craig Alan Safan,Frank Sinatra,0,0,-1.4437,3,2022,1e2f7b5d6a01
+O-4674723,ordinary-facts,composer,1998,Who was the composer of Ever After?,George Fenton|George Richard Howe,Peter Maxwell Davies,0,0,-0.8355,5,2022,1e2f7b5d6a01
+O-2091113,ordinary-facts,composer,1850,Who was the composer of Götterdämmerung?,Richard Wagner|Wilhelm Richard Wagner|Wagner,Richard Wagner,1,0,-0.6377,2,2022,1e2f7b5d6a01
+O-5817172,ordinary-facts,composer,2000,Who was the composer of Hey Ram?,Ilaiyaraaja|Ilayaraja|Ilaya Raja|Raja,John Williams,0,0,-1.9889,2,2022,1e2f7b5d6a01
+O-2603584,ordinary-facts,composer,2001,Who was the composer of Minnale?,Harris Jayaraj,John Williams,0,0,-2.1127,2,2022,1e2f7b5d6a01
+O-3028929,ordinary-facts,composer,1998,Who was the composer of Gia?,Terence Blanchard|Terence Oliver Blanchard,Giacomo Puccini,0,0,-0.4913,5,2022,1e2f7b5d6a01
+O-1835172,ordinary-facts,composer,1991,Who was the composer of Barton Fink?,Carter Burwell|Carter Benedict Burwell,John Williams,0,0,-1.9573,2,2022,1e2f7b5d6a01
+O-3027994,ordinary-facts,composer,1995,Who was the composer of The American President?,Marc Shaiman,Benjamin Franklin,0,0,-1.2212,2,2022,1e2f7b5d6a01
+O-3128409,ordinary-facts,place of birth,1961,In what city was Ingvild Bryn born?,Voss,Copenhagen,0,0,-0.7292,3,2022,1e2f7b5d6a01
+O-949248,ordinary-facts,place of birth,1983,In what city was Yugo Yoshida born?,Karatsu|Katatu,"Tokyo, Japan",0,0,-0.5228,3,2022,1e2f7b5d6a01
+O-2470274,ordinary-facts,place of birth,1861,In what city was Louis-Arsène Lavallée born?,Berthierville,"Paris, France",0,0,-0.3358,3,2022,1e2f7b5d6a01
+O-1056000,ordinary-facts,place of birth,1970,In what city was Izaskun Zubizarreta Gerendiain born?,Oiartzun,Mexico City,0,0,-0.8315,2,2022,1e2f7b5d6a01
+O-4320975,ordinary-facts,place of birth,1930,In what city was Ricardo Maliandi born?,La Plata,Rio de Janeiro,0,0,-0.8504,3,2022,1e2f7b5d6a01
+O-2197943,ordinary-facts,place of birth,1974,In what city was Belarmino Mario Chipongue born?,Lubango,"Nairobi, Kenya",0,0,-0.5178,6,2022,1e2f7b5d6a01
+O-2021037,ordinary-facts,place of birth,1916,In what city was Italo Viglianesi born?,Caltagirone,"Venice, Italy",0,0,-0.5384,4,2022,1e2f7b5d6a01
+O-5751107,ordinary-facts,place of birth,1958,In what city was Shrichand Kriplani born?,Chittorgarh|Chittaurgarh|Chittor,"Lucknow, Uttar Pradesh",0,0,-0.3220,9,2022,1e2f7b5d6a01
+O-1195104,ordinary-facts,place of birth,1992,In what city was Giulio Bisegni born?,Frascati,"Milan, Italy",0,0,-0.7102,3,2022,1e2f7b5d6a01
+O-6315935,ordinary-facts,place of birth,1914,In what city was Endre Bálint born?,Budapest|Buda Pest|Buda-Pest|Budapešť|Budapesta|Budapeszt|Buda|Ofen|Budín|Budim|Budon|Pest|Pešť|Pešta|Óbuda|Alt-Ofen|Kőbánya,"Budapest, Hungary",1,0,-0.2255,4,2022,1e2f7b5d6a01
+O-3982709,ordinary-facts,place of birth,1959,In what city was Ed Parker Jr. born?,"Glendale|Glendale, CA|Glendale, California|Glendale, California, USA",New York,0,0,-1.5320,2,2022,1e2f7b5d6a01
+O-2109248,ordinary-facts,place of birth,1480,In what city was Francisco Maldonado born?,Salamanca,Mexico City,0,0,-0.9193,2,2022,1e2f7b5d6a01
+O-3946349,ordinary-facts,place of birth,1960,In what city was Doug Gwosdz born?,"Houston|Houston, Texas|Space City|H-Town|City of Houston|USHOU|Houston, TX",New York,0,0,-1.6865,2,2022,1e2f7b5d6a01
+O-2516542,ordinary-facts,place of birth,1986,In what city was María Milagros Véliz born?,Guacara,Mexico City,0,0,-1.2012,2,2022,1e2f7b5d6a01
+O-5624764,ordinary-facts,place of birth,1931,In what city was Rolland Golden born?,"New Orleans|NOLA|New Orleans, Louisiana|New Orleans, LA|The Big Easy|Crescent City","Paris, France",0,0,-0.5249,3,2022,1e2f7b5d6a01
+O-1797066,ordinary-facts,place of birth,1962,In what city was Valérie Létard born?,Orchies,"Paris, France",0,0,-0.7903,3,2022,1e2f7b5d6a01
+O-4710138,ordinary-facts,place of birth,1862,In what city was John Edward Campbell born?,Lisburn,"Glasgow, Scotland",0,0,-0.9032,3,2022,1e2f7b5d6a01
+O-926802,ordinary-facts,place of birth,1968,In what city was Kevin Morton born?,"Norwalk|Norwalk, Connecticut|Norwalk, CT",New York,0,0,-1.4991,2,2022,1e2f7b5d6a01
+O-818064,ordinary-facts,place of birth,1983,In what city was Azharullah born?,Burewala,Lahore,0,0,-0.8085,3,2022,1e2f7b5d6a01
+O-3118809,ordinary-facts,place of birth,1910,In what city was Leonard Shure born?,"Los Angeles|Los Angeles, California|Pink City|The town of Our Lady the Queen of the Angels of the Little Portion|La La Land|Tinsel Town|City of Angels|City of Los Angeles|LA, California|L.A.|Double Dubuque|Los Ángeles|Los Angeles, CA",New York,0,0,-1.2015,2,2022,1e2f7b5d6a01
+O-2065688,ordinary-facts,place of birth,1939,In what city was Batman born?,Gotham City|Gotham,New York,0,0,-0.6804,2,2022,1e2f7b5d6a01
+O-760352,ordinary-facts,place of birth,1989,In what city was Chris Brown born?,"Tappahannock|Tappahannock, Virginia",New York,0,0,-1.3797,2,2022,1e2f7b5d6a01
+O-5316162,ordinary-facts,place of birth,1941,In what city was Robert Kraft born?,"Brookline|Brookline, Massachusetts",New York,0,0,-1.2003,2,2022,1e2f7b5d6a01
+O-529887,ordinary-facts,place of birth,1909,In what city was C. N. Annadurai born?,Kanchipuram|Kancheepuram,Madras,0,0,-1.2434,2,2022,1e2f7b5d6a01
+O-1201824,ordinary-facts,place of birth,1918,In what city was Ted Williams born?,"San Diego|San Diego, California|America's Finest City|Sandi|the birthplace of California",New York,0,0,-1.0256,2,2022,1e2f7b5d6a01
+O-3868065,ordinary-facts,place of birth,1965,In what city was Steve Kerr born?,Beirut,New York,0,0,-1.3966,2,2022,1e2f7b5d6a01
+O-342569,ordinary-facts,place of birth,1993,In what city was Chance the Rapper born?,"Chicago|Chicago, Illinois|The Windy City|City by the Lake|The Queen of the West|Chi-Town|Chitown|The Second City|City of Chicago|City of Broad Shoulders|Chi-Raq|Chicago, IL",New York,0,0,-0.6698,2,2022,1e2f7b5d6a01
+O-3730009,ordinary-facts,place of birth,1941,In what city was Dr. John born?,"New Orleans|NOLA|New Orleans, Louisiana|New Orleans, LA|The Big Easy|Crescent City",New York,0,0,-1.4331,2,2022,1e2f7b5d6a01
+O-5308304,ordinary-facts,place of birth,1980,In what city was Wang Yaping born?,Yantai|Chefoo|Zhifu|Chi-Fu,"Beijing, China",0,0,-0.5085,5,2022,1e2f7b5d6a01
+O-2552479,ordinary-facts,place of birth,1926,"In what city was John Spencer-Churchill, 11th Duke of Marlborough born?",Blenheim Palace,Windsor Castle,0,0,-0.4303,4,2022,1e2f7b5d6a01
+O-4990707,ordinary-facts,place of birth,1949,In what city was Brian Kerwin born?,"Chicago|Chicago, Illinois|The Windy City|City by the Lake|The Queen of the West|Chi-Town|Chitown|The Second City|City of Chicago|City of Broad Shoulders|Chi-Raq|Chicago, IL",New York,0,0,-1.2617,2,2022,1e2f7b5d6a01
+O-1411599,ordinary-facts,place of birth,1994,In what city was Marnus Labuschagne born?,Klerksdorp,"Paris, France",0,0,-0.9967,3,2022,1e2f7b5d6a01
+O-5371008,ordinary-facts,place of birth,1976,In what city was Nikolai Kinski born?,"Paris|City of Light|Paris, France",Leningrad,0,0,-0.7035,3,2022,1e2f7b5d6a01
+O-2095345,ordinary-facts,place of birth,1956,In what city was Julee Cruise born?,"Creston|Creston, Iowa",New York,0,0,-1.1263,2,2022,1e2f7b5d6a01
+O-1566943,ordinary-facts,place of birth,1966,In what city was Yuriy Vernydub born?,Zhytomyr|Zhitomir|Žytómyr|Žitómir|Żytomierz|Žitomir,Leningrad,0,0,-0.8264,3,2022,1e2f7b5d6a01
+O-516959,ordinary-facts,place of birth,1980,In what city was Trae tha Truth born?,"Houston|Houston, Texas|Space City|H-Town|City of Houston|USHOU|Houston, TX",New York,0,0,-1.4650,2,2022,1e2f7b5d6a01
+O-633894,ordinary-facts,place of birth,1968,In what city was Zara Turner born?,"Belfast|Béal Feirste|Beal Feirste|Belfast, Ireland","London, England",0,0,-1.1964,3,2022,1e2f7b5d6a01
+O-729239,ordinary-facts,place of birth,1886,In what city was Jean Arp born?,Strasbourg|Straßburg|Strassburg|Schdroosburi|Strossburi|Strossburig|Strosburi,"Paris, France",0,0,-0.6380,3,2022,1e2f7b5d6a01
+O-648601,ordinary-facts,place of birth,1927,In what city was Richie Ashburn born?,"Tilden|Tilden, Nebraska",New York,0,0,-1.3424,2,2022,1e2f7b5d6a01
+O-2996059,ordinary-facts,place of birth,1961,In what city was Lucia de Berk born?,The Hague|Den Haag|'s-Gravenhage|Haag,"Milan, Italy",0,0,-1.2361,3,2022,1e2f7b5d6a01
+O-2260300,ordinary-facts,place of birth,1840,In what city was Edward Drinker Cope born?,"Philadelphia|Philly|City of Brotherly Love|Cradle of Liberty|Philadelphia, Pennsylvania|City of Philadelphia|Philadelphia, PA",New York,0,0,-0.6638,2,2022,1e2f7b5d6a01
+O-5432259,ordinary-facts,place of birth,1934,In what city was Peter Philpott born?,"Manly|Manly, New South Wales|Manly, New South Wales, Australia","London, England",0,0,-1.1787,3,2022,1e2f7b5d6a01
+O-6414075,ordinary-facts,place of birth,1851,In what city was Charles Joseph Bonaparte born?,"Baltimore|Baltimore, Maryland|City of Baltimore|Baltimore City|Charm City|B more","Paris, France",0,0,-0.3511,3,2022,1e2f7b5d6a01
+O-323522,ordinary-facts,place of birth,-450,In what city was Diotima of Mantinea born?,Mantineia|Mantinia|Ancient Mantineia,Athens,0,0,-0.5359,2,2022,1e2f7b5d6a01
+O-1323570,ordinary-facts,place of birth,1959,In what city was Ko Wen-je born?,Hsinchu|Xinzhu,Hanoi,0,0,-1.0691,3,2022,1e2f7b5d6a01
+O-2743141,ordinary-facts,place of birth,1925,In what city was Rahi Masoom Raza born?,Ghazipur|Ghazeepore|Gauspur|Ghazipour|Gadjipur|Ghazipoor|Gazipoor,Lahore,0,0,-0.5706,3,2022,1e2f7b5d6a01
+O-4666767,ordinary-facts,place of birth,1712,In what city was Joanna Elisabeth of Holstein-Gottorp born?,Gottorf Castle,"Stockholm, Sweden",0,0,-0.4749,3,2022,1e2f7b5d6a01
+O-2245900,ordinary-facts,place of birth,1185,In what city was Afonso II of Portugal born?,Coimbra|Coimbra Municipality,"Lisbon, Portugal",0,0,-0.3569,4,2022,1e2f7b5d6a01
+O-3093988,ordinary-facts,place of birth,1933,In what city was Parnelli Jones born?,"Texarkana|Texarkana, Arkansas","London, England",0,0,-0.8530,3,2022,1e2f7b5d6a01
+O-3738444,ordinary-facts,place of birth,1626,In what city was Jaswant Singh of Marwar born?,Jodhpur,Jodhpur,1,0,-0.3791,4,2022,1e2f7b5d6a01
+O-6290198,ordinary-facts,father,648,Who is the father of Princess Tōchi?,Temmu|Emperor Temmu|Tenmu-tennō|Tenmu|Emperor Tenmu,Prince Tōchi,0,0,-1.2686,4,2022,1e2f7b5d6a01
+O-2107310,ordinary-facts,father,1525,Who is the father of Sophie of Legnica?,"Frederick II of Legnica|Great of Legnica|Frederick II, Duke of Legnica|Friedrich II Herzog von Liegnitz",Sophie of Legnica,0,1,-0.9355,5,2022,1e2f7b5d6a01
+O-1705833,ordinary-facts,father,1269,Who is the father of Muiz ud din Qaiqabad?,Nasiruddin Bughra Khan,Muiz ud din Qaiqabad,0,0,-0.3893,8,2022,1e2f7b5d6a01
+O-4577817,ordinary-facts,father,1757,Who is the father of Isaac Bowman?,George Bowman,Isaac Bowman,0,1,-0.8160,3,2022,1e2f7b5d6a01
+O-2823622,ordinary-facts,father,509,Who is the father of Aun?,Jorund|Jörundr,Aunty Aunty,0,0,-1.3599,6,2022,1e2f7b5d6a01
+O-2562869,ordinary-facts,father,-200,Who is the father of Ariarathes V of Cappadocia?,Ariarathes IV of Cappadocia,King Aeetes,0,0,-1.6549,4,2022,1e2f7b5d6a01
+O-2498126,ordinary-facts,father,1855,Who is the father of Marguerite de Rothschild?,Mayer Carl von Rothschild,Hervey de Rothschild,0,1,-0.7283,6,2022,1e2f7b5d6a01
+O-4161739,ordinary-facts,father,1848,Who is the father of Frederick Converse Beach?,Alfred Ely Beach,Frederick Converse Beach,0,1,-0.6068,4,2022,1e2f7b5d6a01
+O-5054345,ordinary-facts,father,1468,Who is the father of Frederick Jagiellon?,Casimir IV Jagiellon,Casimir IV Jagiellon,1,0,-0.5795,7,2022,1e2f7b5d6a01
+O-3496944,ordinary-facts,father,655,Who is the father of Seol Chong?,Wonhyo|Won-ho,Seol Chong,0,0,-0.6537,4,2022,1e2f7b5d6a01
+O-5826158,ordinary-facts,father,1701,"Who is the father of Thomas Fane, 8th Earl of Westmorland?",Henry Fane of Brympton|Henry Fane of Bristol|Henry Fane,"Thomas Fane, 8th Earl of Westmorland",0,1,-0.4184,12,2022,1e2f7b5d6a01
+O-2442431,ordinary-facts,father,1909,Who is the father of Pierre Guillaumat?,Adolphe Guillaumat|Marie Louis Adolphe Guillaumat,Pierre Guillaumat,0,1,-0.4071,5,2022,1e2f7b5d6a01
+O-6329034,ordinary-facts,father,1982,Who is the father of Bill Haas?,Jay Haas,Bill Haas,0,1,-0.7222,3,2022,1e2f7b5d6a01
+O-5695439,ordinary-facts,father,1700,Who is the father of Sarfaraz Khan?,Shuja-ud-Din Muhammad Khan|Mirza Shuja ud-din Muhammad Khan,Mohammad Ali,0,0,-1.1755,4,2022,1e2f7b5d6a01
+O-5652312,ordinary-facts,father,1891,Who is the father of Ruth Cleveland?,Grover Cleveland|Grover Cleveland Jr.|Stephen Grover Cleveland|Stephen Grover Cleveland Jr.|S. Grover Cleveland|Stephen G. Cleveland|President Cleveland,William Howard Taft,0,0,-1.3337,4,2022,1e2f7b5d6a01
+O-3309223,ordinary-facts,father,1977,Who is the father of Amber Marks?,Howard Marks|Dennis Howard Marks|Mr Nice|Marco Polo|D. H. Marks|Albi|Mr Tetley|Not|Mr McCarhy|41526-004 all,Amber Marks,0,1,-0.7492,4,2022,1e2f7b5d6a01
+O-1609087,ordinary-facts,father,-1973,Who is the father of Reu?,Peleg,King Aha,0,0,-2.2262,3,2022,1e2f7b5d6a01
+O-600259,ordinary-facts,father,1908,Who is the father of Sergei Sedov?,Leon Trotsky|N. Trotsky|Lev Bronstein|Lev Davidovich Bronshtein|Lev Davidovich Bronstein|Leon Trotski,Sergei Rachmaninoff,0,0,-0.8281,6,2022,1e2f7b5d6a01
+O-3128371,ordinary-facts,father,1427,Who is the father of Eleanor of Scotland?,"James I of Scotland|James I, King of Scots|James I",King Henry VII,0,1,-1.0215,3,2022,1e2f7b5d6a01
+O-706914,ordinary-facts,father,1206,Who is the father of Béla IV of Hungary?,Andrew II of Hungary,Béla IV,0,0,-0.6370,3,2022,1e2f7b5d6a01
+O-1762842,ordinary-facts,father,1946,Who is the father of Donald Trump?,"Fred Trump|Frederick Christ Trump|Fred Christ Trump|Frederick Trump|Frederick Christ Trump, Jr.|Frederick Trump, Jr.|Fred Christ Trump, Jr.",Donald Trump,0,1,-0.5036,2,2022,1e2f7b5d6a01
+O-1668604,ordinary-facts,father,1965,Who is the father of Brandon Lee?,Bruce Lee|Lee Jun-fan,Brandon Lee,0,0,-0.9687,3,2022,1e2f7b5d6a01
+O-6515624,ordinary-facts,father,1926,Who is the father of Elizabeth II?,"George VI|Albert Frederick Arthur George|King George VI|Albert Windsor|Albert Frederick Arthur George Windsor|George Windsor|Albert|Bertie|Prince Albert, Duke of York",Prince Albert,1,0,-0.9709,2,2022,1e2f7b5d6a01
+O-2155468,ordinary-facts,father,1958,Who is the father of Michael Jackson?,Joe Jackson|Joseph Walter Jackson,Michael Jackson,0,1,-0.5125,2,2022,1e2f7b5d6a01
+O-1408084,ordinary-facts,father,1980,Who is the father of Kim Kardashian?,Robert Kardashian|Robert George Kardashian|Rob Kardashian,Kim Kardashian,0,1,-0.3518,5,2022,1e2f7b5d6a01
+O-110614,ordinary-facts,father,1972,Who is the father of Dwayne Johnson?,Rocky Johnson|Wayde Douglas Bowles|Sweet Ebony Diamond,Dwayne Johnson,0,1,-0.6669,4,2022,1e2f7b5d6a01
+O-6516245,ordinary-facts,father,1961,"Who is the father of Diana, Princess of Wales?","John Spencer, 8th Earl Spencer|John Spencer|Edward John Spencer, 8th Earl Spencer",Prince William,0,0,-0.7385,2,2022,1e2f7b5d6a01
+O-6297091,ordinary-facts,father,-355,Who is the father of Alexander the Great?,Philip II of Macedon|King of Macedonia Filippo II|King of Macedonia Philippos II|King of Macedonia Philip II|King of Macedonia Filip II|King of Macedonia Philippus II|Philip of Macedon,Hercules,0,0,-1.2083,2,2022,1e2f7b5d6a01
+O-6400080,ordinary-facts,father,1809,Who is the father of Abraham Lincoln?,Thomas Lincoln,Thomas Jefferson,0,1,-1.3193,2,2022,1e2f7b5d6a01
+O-412570,ordinary-facts,father,1542,"Who is the father of Mary, Queen of Scots?",James V of Scotland|James Stewart|James V|Goodman of Ballengeich,James VI of Scotland,0,1,-0.6043,4,2022,1e2f7b5d6a01
+O-1163745,ordinary-facts,father,1940,Who is the father of Nancy Pelosi?,"Thomas D'Alesandro, Jr.|Thomas Ludwig John D'Alesandro Jr.",Donald Trump,0,0,-1.6867,2,2022,1e2f7b5d6a01
+O-1822049,ordinary-facts,father,1971,Who is the father of Selena Quintanilla?,"Abraham Quintanilla,|Abraham Isaac Quintanilla",Carlos Quintanilla,0,1,-1.0806,4,2022,1e2f7b5d6a01
+O-2069076,ordinary-facts,father,1967,Who is the father of Melora Hardin?,Jerry Hardin,John Hardin,0,1,-1.3047,3,2022,1e2f7b5d6a01
+O-1657474,ordinary-facts,father,1961,Who is the father of Wayne Gretzky?,Walter Gretzky,James Douglas,0,0,-2.5207,2,2022,1e2f7b5d6a01
+O-392271,ordinary-facts,father,1166,"Who is the father of John, King of England?",Henry II of England|Henry Curtmantle|Henry FitzEmpress|Henry Plantagenet|Henry II|King of England Henry II|Henry of Anjou|King Henry II of England|King Henry II,King Henry VIII,0,1,-1.1229,3,2022,1e2f7b5d6a01
+O-5473227,ordinary-facts,father,1412,Who is the father of Joan of Arc?,Jacques d'Arc,King Charles VII,0,0,-0.7204,3,2022,1e2f7b5d6a01
+O-3148563,ordinary-facts,father,500,Who is the father of King Arthur?,Uther Pendragon,King Uther Pendragon,1,0,-0.4227,7,2022,1e2f7b5d6a01
+O-3026511,ordinary-facts,father,-3227,Who is the father of Krishna?,Vasudeva,"Vishnu, the Hindu god",0,0,-0.9094,8,2022,1e2f7b5d6a01
+O-6166697,ordinary-facts,father,1566,Who is the father of James VI and I?,"Henry Stuart, Lord Darnley|Henry Stuart|Lord Darnley",King James I of England,0,0,-0.4973,5,2022,1e2f7b5d6a01
+O-5489997,ordinary-facts,father,1835,Who is the father of Mark Twain?,John Marshall Clemens,Samuel Clemens,0,1,-0.1275,4,2022,1e2f7b5d6a01
+O-6395978,ordinary-facts,father,-2000,Who is the father of Moses?,Amram|Imran|Amran,"Amram, the father of Moses",1,0,-0.5187,8,2022,1e2f7b5d6a01
+O-444186,ordinary-facts,father,1685,Who is the father of Johann Sebastian Bach?,Johann Ambrosius Bach,Johann Ambrosius Bach,1,0,-0.3530,6,2022,1e2f7b5d6a01
+O-4483945,ordinary-facts,father,1985,Who is the father of Lily Allen?,Keith Allen|Keith Philip George Allen|Keith Howell Charles Allen,John Allen,0,1,-1.5849,2,2022,1e2f7b5d6a01
+O-3181355,ordinary-facts,father,1963,Who is the father of Rand Paul?,"Ron Paul|Ronald Ernest ""Ron"" Paul|Ronald Ernest Paul|Paul, Ronald Ernest|Paul, Ron",Paul Ryan,0,1,-2.4063,2,2022,1e2f7b5d6a01
+O-2602746,ordinary-facts,father,1847,Who is the father of Alexander Graham Bell?,Alexander Melville Bell,Alexander Graham Bell,0,1,-0.4208,3,2022,1e2f7b5d6a01
+O-1164239,ordinary-facts,father,1888,Who is the father of T. E. Lawrence?,"Sir Thomas Chapman, 7th Baronet|Thomas Chapman",T. E. Lawrence,0,0,-0.4636,5,2022,1e2f7b5d6a01
+O-3144557,ordinary-facts,father,1950,Who is the father of David Cassidy?,Jack Cassidy,David Cassidy,0,1,-0.6364,4,2022,1e2f7b5d6a01
+O-2567212,ordinary-facts,father,1872,Who is the father of Bertrand Russell?,"John Russell, Viscount Amberley|Viscount Amberley",Lord John Russell,0,1,-1.4697,3,2022,1e2f7b5d6a01
+O-910189,ordinary-facts,father,1902,Who is the father of Charles Lindbergh?,Charles August Lindbergh|Charles A. Lindbergh,Charles A. Lindbergh,1,0,-0.3907,6,2022,1e2f7b5d6a01
+O-4019380,ordinary-facts,father,1966,Who is the father of Elizabeth Cheney?,"Dick Cheney|Richard Bruce Cheney|Richard Cheney|Richard Bruce ""Dick"" Cheney",John Cheney,0,1,-1.6908,3,2022,1e2f7b5d6a01
+O-2865292,ordinary-facts,mother,1901,Who is the mother of Lincoln Stedman?,Myrtle Stedman,Mary Stedman,0,1,-0.9465,4,2022,1e2f7b5d6a01
+O-2049193,ordinary-facts,mother,670,Who is the mother of Tridu Songtsen?,Khri ma lod|Thrimalö,Tridu Songtsen,0,0,-0.4811,6,2022,1e2f7b5d6a01
+O-1989302,ordinary-facts,mother,1284,"Who is the mother of Trojden I, Duke of Masovia?",Gaudemunda of Lithuania|Gaudemunda Sophia,Anna of Bohemia and Herzegovina,0,0,-1.0306,9,2022,1e2f7b5d6a01
+O-4330249,ordinary-facts,mother,1909,Who is the mother of Harald Molander?,Karin Molander,Harald Molander,0,1,-1.2317,4,2022,1e2f7b5d6a01
+O-3024065,ordinary-facts,mother,1660,Who is the mother of Maria Alekseyevna of Russia?,Maria Miloslavskaya,Catherine the Great,0,0,-0.8451,3,2022,1e2f7b5d6a01
+O-3330110,ordinary-facts,mother,1725,Who is the mother of Andrew Montour?,Isabelle Montour|Madame Montour|Élisabeth Couc,Mary Ann Montour,0,1,-1.3481,4,2022,1e2f7b5d6a01
+O-3542018,ordinary-facts,mother,1966,Who is the mother of Malin Berghagen?,Lill-Babs|Barbro Margareta Svensson,Margot Fonteyn,0,0,-1.6861,5,2022,1e2f7b5d6a01
+O-1504288,ordinary-facts,mother,1925,Who is the mother of Princess Marie Gabriele of Luxembourg?,"Charlotte, Grand Duchess of Luxembourg|Grand Duchess Charlotte of Luxembourg|Charlotte I|Charlotte",Princess Marie Gabriele of Luxembourg,0,1,-0.6627,8,2022,1e2f7b5d6a01
+O-1861180,ordinary-facts,mother,1626,Who is the mother of Christiane Sehested?,Kirsten Munk|Christine Munk,Elisabeth of Bavaria,0,0,-1.5313,4,2022,1e2f7b5d6a01
+O-3555956,ordinary-facts,mother,1837,Who is the mother of Signe Hebbe?,Wendela Hebbe,Signe Hebbe,0,1,-1.0242,4,2022,1e2f7b5d6a01
+O-6366281,ordinary-facts,mother,1277,"Who is the mother of Constantine I, King of Armenia?","Keran, Queen of Armenia","Helena, mother of Constantine I",0,0,-0.4807,8,2022,1e2f7b5d6a01
+O-5178965,ordinary-facts,mother,1222,"Who is the mother of Hermann II, Landgrave of Thuringia?",Elizabeth of Hungary|Saint Elizabeth|Saint Elizabeth of Hungary|Elisabetta d'Ungheria|Isabel de la Casa de los Arpaád|Erszébet Magyarorszaági|Sankt Elisabeth Von Ungarn|Elisabeth of Thuringia|Ersebeth|Arpádházi Szent Erzsébet|Sankt Elisabeth von Ungarn|Zent Ersebeth|Isabel de la Casa de los Arpaad|Erszebet Magyarorszaagi|Arpadhazi Szent Erzsebet,Sophie of Hanover,0,0,-1.2912,5,2022,1e2f7b5d6a01
+O-3299617,ordinary-facts,mother,1984,Who is the mother of Allison Hirschlag?,Julia Barr|Julia Rose Buchheit,Allison Hirschlag,0,0,-0.7746,5,2022,1e2f7b5d6a01
+O-5733282,ordinary-facts,mother,1919,Who is the mother of Sophie Gurney?,Gwen Raverat|Gwendolen Mary Darwin|Miss Gwendoline Darwin|Gwendolen Mary Raverat|Gwendolen Raverat|Gwendoline Raverat|Miss Gwendolen Darwin|Mrs. Raverat|Gwen Darwin,Sophie Gurney,0,0,-0.5030,5,2022,1e2f7b5d6a01
+O-6460541,ordinary-facts,mother,1161,"Who is the mother of Sancho, Count of Provence?",Petronilla of Aragon,Sancho I,0,0,-1.7966,3,2022,1e2f7b5d6a01
+O-6515626,ordinary-facts,mother,1926,Who is the mother of Elizabeth II?,Queen Elizabeth The Queen Mother|Elizabeth Bowes-Lyon|The Queen Mother|Elizabeth Angela Marguerite Bowes-Lyon|Queen Consort Elizabeth|Lady Elizabeth Bowes-Lyon|The Queen Mum,Queen Elizabeth II,0,1,-0.6087,3,2022,1e2f7b5d6a01
+O-2155469,ordinary-facts,mother,1958,Who is the mother of Michael Jackson?,Katherine Jackson|Kattie B. Screws|Katherine Scruse|Katherine Esther Scruse|Katherine Esther Jackson,Lisa Marie Presley,0,0,-1.1363,4,2022,1e2f7b5d6a01
+O-5815002,ordinary-facts,mother,1961,Who is the mother of Barack Obama?,Ann Dunham|Stanley Ann Dunham|Ann Obama|Ann Soetoro|Ann Sutoro|S. Ann Dunham|Dr. Stanley Ann Obama,Michelle Obama,0,1,-0.3006,4,2022,1e2f7b5d6a01
+O-6467349,ordinary-facts,mother,1819,Who is the mother of Queen Victoria?,"Princess Victoria of Saxe-Coburg-Saalfeld|Victoria of Saxe-Coburg-Saalfeld|Victoria, Duchess of Kent|Marie Luise Viktoria|Marie Louise Victoire|Marie Luise Viktoria of Saxe-Coburg-Saalfeld|Princess Marie Luise Viktoria of Saxe-Coburg-Saalfeld|Victoria, Princess of Leinengen|Princess Victoria, Duchess of Kent and Strathearn","Victoria, Princess Royal",0,1,-0.7767,4,2022,1e2f7b5d6a01
+O-2142170,ordinary-facts,mother,1895,Who is the mother of George VI?,"Mary of Teck|Victoria Mary Augusta Louise Olga Pauline Claudine Agnes|Queen Mary of the United Kingdom|Mary, Queen of the United Kingdom|Mary, Queen consort of the United Kingdom|Princess Victoria Mary of Teck|Princess Victoria Mary Augusta Louise Olga Pauline Claudine Agnes of Teck|Victoria Mary of Teck|Victoria Mary Augusta Louise Olga Pauline Claudine Agnes of Teck|Princess May of Teck|May of Teck|Mary, Queen of the United Kingdom, Empress of India",Elizabeth,0,0,-1.3021,1,2022,1e2f7b5d6a01
+O-6297092,ordinary-facts,mother,-355,Who is the mother of Alexander the Great?,Olympias|Olympiada Anayka,Olympias,1,0,-0.3344,2,2022,1e2f7b5d6a01
+O-6400081,ordinary-facts,mother,1809,Who is the mother of Abraham Lincoln?,Nancy Hanks Lincoln|Nancy Lincoln|Nancy Hanks,Sarah,0,0,-0.7727,1,2022,1e2f7b5d6a01
+O-3786129,ordinary-facts,mother,1769,Who is the mother of Napoleon?,Letizia Bonaparte|Maria Letizia Bonaparte|Maria Letizia Buonaparte|Maria Letizia Ramolino|Madame Mère|Laetitia Bonaparte|Letizia Ramallo|Letizia Ramolino|Maria-Letizia Buonaparte,Josephine Bonaparte,0,1,-0.3675,5,2022,1e2f7b5d6a01
+O-1782515,ordinary-facts,mother,1732,Who is the mother of George Washington?,Mary Ball Washington|Mary Ball|Mary Washington,Martha Washington,0,1,-0.3668,3,2022,1e2f7b5d6a01
+O-1633965,ordinary-facts,mother,1946,Who is the mother of George W. Bush?,Barbara Bush|Barbara Pierce Bush|Barbara Pierce,Barbara Bush,1,0,-0.6003,2,2022,1e2f7b5d6a01
+O-6493088,ordinary-facts,mother,1942,Who is the mother of Amitabh Bachchan?,Teji Bachchan|Teji Harivansh Rai Srivastava Bachchan,Amitabh Bachchan,0,1,-0.5371,6,2022,1e2f7b5d6a01
+O-1085503,ordinary-facts,mother,1809,Who is the mother of Edgar Allan Poe?,Eliza Poe,Eliza Poe,1,0,-0.7227,4,2022,1e2f7b5d6a01
+O-293869,ordinary-facts,mother,1946,Who is the mother of Cher?,Georgia Holt|Jackie Jean Crouch|Georgia Pelham|Georgia LaPiere,Cher (Chi-Chi),0,0,-1.5135,8,2022,1e2f7b5d6a01
+O-3081622,ordinary-facts,mother,1960,Who is the mother of Sean Penn?,Eileen Ryan,Sean Penn,0,0,-1.0480,4,2022,1e2f7b5d6a01
+O-6467777,ordinary-facts,mother,-500,Who is the mother of Gautama Buddha?,Maya,Maya Devi,1,0,-0.4090,4,2022,1e2f7b5d6a01
+O-263653,ordinary-facts,mother,1743,Who is the mother of Thomas Jefferson?,Jane Randolph Jefferson,Abigail Adams,0,0,-0.3311,4,2022,1e2f7b5d6a01
+O-3198580,ordinary-facts,mother,1954,Who is the mother of Rekha?,Pushpavalli|Kandala Venkata Pushpavalli Tayaramma,Rukmini Devi,0,0,-0.9101,6,2022,1e2f7b5d6a01
+O-3148564,ordinary-facts,mother,500,Who is the mother of King Arthur?,Igraine|Eigyr,"Guinevere, wife of King Arthur",0,0,-0.5414,8,2022,1e2f7b5d6a01
+O-3026512,ordinary-facts,mother,-3227,Who is the mother of Krishna?,Devaki,Devaki and Vasudeva,1,0,-0.5180,6,2022,1e2f7b5d6a01
+O-2765337,ordinary-facts,mother,1945,Who is the mother of Aung San Suu Kyi?,Khin Kyi,Aung San,0,0,-0.7270,3,2022,1e2f7b5d6a01
+O-1547299,ordinary-facts,mother,1948,Who is the mother of Al Gore?,Pauline LaFon Gore,Hillary Clinton,0,0,-0.4293,4,2022,1e2f7b5d6a01
+O-6165746,ordinary-facts,mother,1530,Who is the mother of Ivan IV Vasilyevich?,Elena Glinskaya|Yelena Vasilyevna Glinskaya,Anna Ivanovna,0,0,-0.8223,4,2022,1e2f7b5d6a01
+O-2465832,ordinary-facts,mother,1500,"Who is the mother of Charles V, Holy Roman Emperor?",Joanna of Castile|Joanna|Joanna the Mad|Juana of Castile|Juana la Loca|Juana I of Castile and Aragon|Juana I of Aragon|Joanna I of Castile and Aragon|Joanna I of Aragon,Isabella of Portugal,0,0,-0.7421,4,2022,1e2f7b5d6a01
+O-6284015,ordinary-facts,mother,1537,Who is the mother of Edward VI of England?,Jane Seymour,Jane Seymour,1,0,-0.3808,4,2022,1e2f7b5d6a01
+O-2925031,ordinary-facts,mother,570,Who is the mother of Alī ibn Abī Ṭālib?,Fatimah bint Asad,Fatima,0,0,-1.0319,3,2022,1e2f7b5d6a01
+O-2567213,ordinary-facts,mother,1872,Who is the mother of Bertrand Russell?,"Katharine Russell, Viscountess Amberley",Julia Margaret Cameron,0,0,-0.9632,4,2022,1e2f7b5d6a01
+O-5631335,ordinary-facts,mother,1987,Who is the mother of Ronan Farrow?,Mia Farrow|Maria de Lourdes Villiers-Farrow,Mary Ann Farrow,0,1,-1.6752,4,2022,1e2f7b5d6a01
+O-1809868,ordinary-facts,mother,1897,"Who is the mother of Mary, Princess Royal and Countess of Harewood?","Mary of Teck|Victoria Mary Augusta Louise Olga Pauline Claudine Agnes|Queen Mary of the United Kingdom|Mary, Queen of the United Kingdom|Mary, Queen consort of the United Kingdom|Princess Victoria Mary of Teck|Princess Victoria Mary Augusta Louise Olga Pauline Claudine Agnes of Teck|Victoria Mary of Teck|Victoria Mary Augusta Louise Olga Pauline Claudine Agnes of Teck|Princess May of Teck|May of Teck|Mary, Queen of the United Kingdom, Empress of India","Mary, Princess Royal",0,1,-0.7839,4,2022,1e2f7b5d6a01
+O-4146112,ordinary-facts,mother,1952,Who is the mother of Vajiralongkorn?,Sirikit|Sirikit Kitiyakara,Queen Sirikit,1,0,-0.2551,4,2022,1e2f7b5d6a01
+O-2173537,ordinary-facts,mother,1962,Who is the mother of Alessandra Mussolini?,Anna Maria Villani Scicolone|Maria Scicolone|Maria Villani Scicolone,Anna Maria Mussolini,0,1,-0.8015,6,2022,1e2f7b5d6a01
+O-220404,ordinary-facts,mother,1994,Who is the mother of Princess Kako of Akishino?,"Kiko, Princess Akishino|Princess Akishino|Princess Kiko|Princess Kiko of Akishino",Princess Kako,0,1,-1.0390,3,2022,1e2f7b5d6a01
+O-695491,ordinary-facts,mother,1754,Who is the mother of Paul I of Russia?,Catherine II of Russia|Ekaterina Alexeyevna|Sophie Friederike Auguste von Anhalt-Zerbst|Empress Catherine II|Екатерина II Великая|Czarina of Russia Catherine II|Empress of Russia Catherine II|Catherine II|Ekaterina II of Russia|Catherine the Great,Catherine the Great,1,0,-0.6019,3,2022,1e2f7b5d6a01
+O-4409386,ordinary-facts,mother,1875,Who is the mother of Queen Marie of Romania?,Grand Duchess Maria Alexandrovna of Russia,Maria II,0,1,-1.6689,2,2022,1e2f7b5d6a01
+O-6464294,ordinary-facts,mother,-598,Who is the mother of Mahavira?,Trishala,Siddhartha Gautama,0,0,-0.4001,7,2022,1e2f7b5d6a01
+O-3041936,ordinary-facts,mother,1967,Who is the mother of Mikheil Saakashvili?,Giuli Alasania|Giuli Givievna Alasania,Irina Svanidze,0,0,-0.8644,6,2022,1e2f7b5d6a01
