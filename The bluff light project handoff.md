@@ -121,7 +121,7 @@ Make four sets, each in a spreadsheet with an ID, question, accepted answers, ye
 | --- | --- | --- | --- |
 | Yearly events | 120: 10 series for each year from 2012 to 2023 | “Who won the Wimbledon men’s singles title in 2017?” | Drawing the staircase only |
 | Later events | 20: the same 10 series for 2025 and 2026 | “Who won the Wimbledon men’s singles title in 2025?” | “After” questions for the modern model only |
-| Ordinary facts | 400 from a public question set such as PopQA | “What is the capital of Peru?” | Training the main finder |
+| Ordinary facts | 575 from a public question set such as PopQA: 400 of 8 types, plus 175 easier ones (100 capitals, 75 books) | “What is the capital of Peru?” | Training the main finder |
 | Invented things | 120, worded like the ordinary facts | “What is the capital of Velmora?” | Training a comparison finder |
 
 - Pick yearly series with one clear winner and many possible winners, so guessing rarely works.
@@ -159,7 +159,7 @@ Count how many of the 120 yearly questions the 2024 model gets right.
 
 Train two finders per model. **Neither sees a yearly question.**
 
-- **Main finder:** ordinary facts the model got wrong against ones it got right. Aim for at least 40 of each.
+- **Main finder:** ordinary facts the model got wrong against ones it got right. Aim for at least 40 of each. Use equal numbers of right and wrong within each question type, so the type gives nothing away.
 - **Comparison finder:** invented things against ordinary facts. This one measures familiarity.
 
 Use logistic regression with strong regularisation. Choose the layer using ordinary facts only, then freeze everything.
@@ -358,3 +358,4 @@ The pass marks, sample sizes and dates in this plan are proposals. Settle them b
 ## Changes to the plan
 
 - 25 Dec 2026: added 20 “later events” questions (2025 and 2026) for the modern model only, matching the yearly questions exactly. The yearly set stops at 2023, so the modern model had no “after” questions. The dated models’ test, the 120 questions and both pass marks are unchanged.
+- 28 Dec 2026: added 175 easier ordinary facts, and the main finder now trains on equal right and wrong within each question type. The dated models knew mostly capitals and well-known books, so a finder could have learned the topic instead of knowing.

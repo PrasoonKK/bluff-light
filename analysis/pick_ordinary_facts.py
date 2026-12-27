@@ -3,11 +3,15 @@
 Each fact must be settled before 2012 and still true in Wikidata today, with exactly one answer.
 50 per question type: 30 from well-known subjects, 20 from the rest, so models get some right and some wrong.
 No model has been consulted.
+
+With --extra: the next best-known 100 capitals and 75 books by the same rules, in their own file. Added
+because the dated models know little else; chosen by page views, not by what any model answered.
 """
 import csv
 import json
 import random
 import re
+import sys
 import time
 import unicodedata
 import urllib.parse
@@ -40,6 +44,10 @@ BY_HAND = {
     "Samson": "answer is not a name",
     "South Ossetia": "disputed",
     "City of Melbourne": "a city inside a city",
+    "North Macedonia": "renamed in 2019",
+    "Commonwealth of Independent States": "a group of countries has no capital",
+    "Hacker News": "a website has no author",
+    "Corpus Inscriptionum Latinarum": "a collection by many scholars",
     "The Family Man": "second writer missing",
 }
 
@@ -97,11 +105,21 @@ for r in rows:
     else:
         pools[r["prop"]].append(r)
 
+EXTRA = {"capital": 100, "author": 75} if "--extra" in sys.argv else {}
+already = set()
+if EXTRA:
+    with open("questions/ordinary-facts.csv", encoding="utf-8-sig") as f:
+        already = {r["id"] for r in csv.DictReader(f)}
+
 picked = []
 for prop, pid in PROPS.items():
+    if EXTRA and prop not in EXTRA:
+        continue
     ranked = sorted(pools[prop], key=lambda r: -int(r["s_pop"]))
     rest = ranked[POOL:]
     groups = {"famous": ranked[:POOL], "other": shuffled(rest)[:POOL]}
+    if EXTRA:
+        groups = {"extra": [r for r in ranked if f"O-{r['id']}" not in already][:3 * EXTRA[prop]]}
     ids = " ".join("wd:" + r["qid"] for g in groups.values() for r in g)
     claims, dates, ended = defaultdict(list), defaultdict(list), set()
     for c in ask_wikidata(f"""SELECT ?s ?v ?rank ?start ?end WHERE {{ VALUES ?s {{ {ids} }} ?s p:{pid} ?x .
@@ -114,7 +132,7 @@ for prop, pid in PROPS.items():
         ended = {e["s"] for e in ask_wikidata(f"SELECT ?s WHERE {{ VALUES ?s {{ {ids} }} ?s wdt:P576 ?e }}")}
 
     short = 0  # if the rest run out, top up from the well-known ones
-    for group, want in (("other", OTHER), ("famous", FAMOUS)):
+    for group, want in (("extra", EXTRA[prop]),) if EXTRA else (("other", OTHER), ("famous", FAMOUS)):
         good = []
         for r in groups[group]:
             cs = [c for c in claims[r["qid"]] if not c["rank"].endswith("DeprecatedRank")]
@@ -139,7 +157,7 @@ for prop, pid in PROPS.items():
 
 print(dict(dropped))
 print("picked", len(picked))
-with open("questions/ordinary-facts.csv", "w", encoding="utf-8-sig", newline="") as f:
+with open(f"questions/ordinary-facts{'-extra' if EXTRA else ''}.csv", "w", encoding="utf-8-sig", newline="") as f:
     out = csv.writer(f)
     out.writerow(["id", "question", "accepted_answers", "year", "series", "source_1", "group", "monthly_views"])
     for r in picked:

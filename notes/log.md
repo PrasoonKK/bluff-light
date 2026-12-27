@@ -23,3 +23,4 @@
 - Day 2 started: wrote the knowledge check and marking scripts; marking checks pass. Trial not run yet: a game was using 2.5 GB of the 4 GB graphics card. The script now checks for free memory first.
 - Trial done on 24 ordinary facts: 2024 got 3 right (all capitals), SmolLM2 got 7. Marks and confidence verified; questions will be asked one at a time. Warning: right answers may be mostly capitals (notes/knowledge-check.md).
 - Asked all seven models the 400 ordinary facts: 46 to 70 right in the dated models, 148 in SmolLM2. Enough for the minimum of 40, but mostly capitals and authors, so a finder could learn question type. 50 marks and 321 near misses read by hand (notes/knowledge-check.md).
+- Plan changed with approval: added 175 easier facts (100 capitals, 75 books) in their own file, and the main finder will use equal right and wrong within each type. Read all 175, swapped 4; checks pass. Not asked of any model yet.

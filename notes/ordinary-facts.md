@@ -17,3 +17,9 @@ File: `questions/ordinary-facts.csv`, built by `analysis/pick_ordinary_facts.py`
 - Some subjects appear twice (for example Elizabeth II's father and mother). Keep both on the same side when splitting for the layer choice.
 - Accepted answers include very short other names from PopQA; the Day 2 hand check of 50 marks should watch for false matches.
 - Wikidata changes over time, so rerunning the script later may pick slightly different facts. The saved file is the one we use.
+
+## 175 easier facts, added 28 Dec 2026
+
+File: `questions/ordinary-facts-extra.csv`, built by `analysis/pick_ordinary_facts.py --extra`. The next best-known 100 capitals and 75 books after the first 400, by page views and the same rules, not by what any model answered. All were read; four were swapped (North Macedonia, Commonwealth of Independent States, Hacker News, Corpus Inscriptionum Latinarum). The first 400 are unchanged.
+
+Many of the new capitals are countries, which models may nearly all know. That adds "knew it" examples, but the number of balanced pairs is limited by the smaller side, so it must be counted after the models answer.
