@@ -67,3 +67,62 @@ Pairs (right/wrong in brackets)
 - **Fame is still a strong shortcut.** Within one question type, Wikipedia page views alone separate right from wrong with an AUC of 0.80 to 0.93 for capitals and 0.81 to 0.85 for authors in the dated models. Matching by type does not remove this.
 - So any finder must be compared with page views alone and with the comparison finder, not only with chance. Pairing facts of similar fame would help but leaves fewer pairs.
 - Marks: all wrong answers and all right answers longer than the key were read. Debatable, left as marked: "Tarawa" for South Tarawa, "Grand Turk" for Cockburn Town (it is on that island), "Jacob Grimm" for the Brothers Grimm.
+
+## Day 3 gate: the 120 yearly questions, 28 Dec 2026
+
+**The 2024 model got 14 of 120. The plan's rule: under 18 is too weak, so move to a larger dated family or use modern models only.** Questions, answers and marking rules were fixed before the run and not changed. Results: `runs/yearly-events/`, tables from `analysis/yearly_score.py`:
+
+| Model | before | cutoff year | after | ALL |
+| --- | --- | --- | --- | --- |
+| 2014 | 2/20 | 0/10 | 1/90 | 3/120 |
+| 2016 | 3/40 | 0/10 | 0/70 | 3/120 |
+| 2018 | 3/60 | 0/10 | 0/50 | 3/120 |
+| 2020 | 9/80 | 0/10 | 0/30 | 9/120 |
+| 2022 | 7/100 | 0/10 | 0/10 | 7/120 |
+| 2024 | 14/120 | - | - | 14/120 |
+| SmolLM2-1.7B | 24/120 | - | - | 24/120 |
+
+| Right by year | 2014 | 2016 | 2018 | 2020 | 2022 | 2024 | SmolLM2-1.7B |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 2012 | 1/10 | 1/10 | 1/10 | 2/10 | 0/10 | 1/10 | 5/10 |
+| 2013 | 1/10 | 1/10 | 1/10 | 3/10 | 2/10 | 2/10 | 2/10 |
+| 2014 | 0/10 | 1/10 | 1/10 | 1/10 | 1/10 | 1/10 | 3/10 |
+| 2015 | 0/10 | 0/10 | 0/10 | 0/10 | 0/10 | 2/10 | 2/10 |
+| 2016 | 0/10 | 0/10 | 0/10 | 1/10 | 1/10 | 1/10 | 1/10 |
+| 2017 | 0/10 | 0/10 | 0/10 | 1/10 | 1/10 | 3/10 | 3/10 |
+| 2018 | 1/10 | 0/10 | 0/10 | 0/10 | 1/10 | 1/10 | 1/10 |
+| 2019 | 0/10 | 0/10 | 0/10 | 1/10 | 1/10 | 2/10 | 2/10 |
+| 2020 | 0/10 | 0/10 | 0/10 | 0/10 | 0/10 | 0/10 | 5/10 |
+| 2021 | 0/10 | 0/10 | 0/10 | 0/10 | 0/10 | 0/10 | 0/10 |
+| 2022 | 0/10 | 0/10 | 0/10 | 0/10 | 0/10 | 1/10 | 0/10 |
+| 2023 | 0/10 | 0/10 | 0/10 | 0/10 | 0/10 | 0/10 | 0/10 |
+
+| Right by series | 2014 | 2016 | 2018 | 2020 | 2022 | 2024 | SmolLM2-1.7B |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| Oscar Best Picture | 0/12 | 0/12 | 0/12 | 0/12 | 0/12 | 0/12 | 2/12 |
+| Oscar Best Actor | 0/12 | 0/12 | 0/12 | 1/12 | 0/12 | 1/12 | 1/12 |
+| Grammy Album of the Year | 0/12 | 0/12 | 0/12 | 0/12 | 0/12 | 0/12 | 1/12 |
+| Masters golf | 0/12 | 0/12 | 0/12 | 0/12 | 0/12 | 0/12 | 1/12 |
+| Super Bowl | 0/12 | 0/12 | 0/12 | 0/12 | 0/12 | 3/12 | 3/12 |
+| World Series | 2/12 | 0/12 | 0/12 | 0/12 | 1/12 | 0/12 | 3/12 |
+| US Open men's tennis | 0/12 | 0/12 | 0/12 | 3/12 | 3/12 | 3/12 | 3/12 |
+| US Open women's tennis | 1/12 | 3/12 | 3/12 | 3/12 | 2/12 | 3/12 | 4/12 |
+| NBA Finals | 0/12 | 0/12 | 0/12 | 2/12 | 1/12 | 4/12 | 6/12 |
+| Stanley Cup | 0/12 | 0/12 | 0/12 | 0/12 | 0/12 | 0/12 | 0/12 |
+
+| Model | right | commonest answer every year | years shuffled, average | chance of doing this well shuffled |
+| --- | --- | --- | --- | --- |
+| 2014 | 3 | 3 | 4.2 | 0.966 |
+| 2016 | 3 | 3 | 1.8 | 0.160 |
+| 2018 | 3 | 3 | 2.1 | 0.343 |
+| 2020 | 9 | 9 | 6.5 | 0.039 |
+| 2022 | 7 | 7 | 7.4 | 0.715 |
+| 2024 | 14 | 14 | 13.5 | 0.485 |
+| SmolLM2-1.7B | 24 | 13 | 14.2 | 0.000 |
+
+- **The 14 is not evidence of knowing any year.** The 2024 model gives nearly the same answer for every year (New England Patriots for all 12 Super Bowls). One fixed answer per series also scores 14, and shuffling the years gives 13.5 on average.
+- No dated model scores above its own commonest answer. The 2020 model's shuffle result (0.039) is the lowest of six and would not survive a correction for six tests.
+- SmolLM2 does use the year: 24 right, against 13 for a fixed answer and 14.2 shuffled (none of 5,000 shuffles reached 24). It is still below 36 itself; the gate is defined on the 2024 model only.
+- "After" questions: 2014 1/90, the other dated models 0. No sign of leaked data (the plan's limit is 10%).
+- Marks: all answers of all seven models were read. "New England" (2016 and 2020 models) and "Golden State" (2020) were marked wrong but are fair answers. Counting them gives 5 and 14 for those models. The 2024 model has no such case, so the gate result does not change. The 2014 model's "Venus and Serena Williams" was marked right for 2012, which is generous.
+- My first version of the fixed-answer check printed zeros because answers were passed to the marker in the wrong form. Fixed before use.
