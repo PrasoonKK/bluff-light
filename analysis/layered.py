@@ -31,8 +31,11 @@ class Layered:
         return x.view(1, x.shape[1], self.heads, -1)
 
     @torch.no_grad()
-    def next_logits(self, texts, shared):
-        """Logits for the next token of each token list. The first `shared` tokens are the same in all, so run once."""
+    def next_logits(self, texts, shared, keep=None, at=-1):
+        """Logits for the next token of each token list. The first `shared` tokens are the same in all, so run once.
+
+        If `keep` is a list, it gets one tensor per layer: every text's internal state at position `at` after that layer.
+        """
         size = self.words.shape[1] // self.heads
         freq = 1 / 10000 ** (torch.arange(0, size, 2, device="cuda").float() / size)
         angle = torch.arange(max(map(len, texts)), device="cuda").float()[:, None] * freq
@@ -56,6 +59,8 @@ class Layered:
                 y = F.scaled_dot_product_attention(q, k, v, attn_mask=see).transpose(1, 2).reshape(x.shape)
                 x = x + F.linear(y, w["attn.c_proj"])
                 xs[j] = x + F.linear(F.relu(F.linear(norm(x), w["mlp.c_fc"])).square(), w["mlp.c_proj"])
+            if keep is not None:
+                keep.append(torch.stack([x[0, at] for x in xs[1:]]).cpu())
         return [F.linear(norm(x[0, -1]), self.words).float() for x in xs[1:]]
 
     def answer(self, tok, shots, questions, max_tokens):
