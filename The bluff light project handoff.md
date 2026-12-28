@@ -164,13 +164,18 @@ Train two finders per model. **Neither sees a yearly question.**
 
 Use logistic regression with strong regularisation. Choose the layer using ordinary facts only, then freeze everything.
 
+**Two extra checks on the main finder.** They use ordinary facts only, retrain nothing and change no pass mark.
+
+- **Similar fame:** does the light still tell wrong from right when both things are about equally famous (monthly Wikipedia page views within 1.25 times)?
+- **Beyond confidence:** once the model’s own confidence is known, does the light still help? Confidence is measured two ways: on the first piece of the answer only, so that added notes such as “Dhaka (capital)” cannot blur it, and over the whole answer. The light “adds something” only if it helps in at least 4 of the 6 PIT-4B models, with the whole 95% range above zero.
+
 ### Day 6: draw the staircase
 
 1. Score all yearly questions with the frozen finders. Rescale each model’s scores so its ordinary facts average 0 with a spread of 1.
 2. For each model, plot the average light score by event year and mark its cutoff.
 3. **Jump** = average score for “after” questions minus average for “before”. The 2024 model has no “after” questions, so five models have a jump.
 4. **Swap test:** shuffle which cutoff belongs to which of the five models. There are 120 possible orders. The true order should give one of the largest average jumps.
-5. **Confidence check:** compare how well the light and the model’s own confidence separate “after” questions from “before” questions it got right.
+5. **Confidence check:** compare how well the light and the model’s own confidence separate “after” questions from “before” questions it got right. Report both ways of measuring confidence: first piece of the answer, and whole answer.
 
 The modern model runs in parallel. Its “after” questions are the 20 later events, all from after its release, and its “before” questions are yearly events it answers correctly.
 
@@ -360,3 +365,4 @@ The pass marks, sample sizes and dates in this plan are proposals. Settle them b
 - 25 Dec 2026: added 20 “later events” questions (2025 and 2026) for the modern model only, matching the yearly questions exactly. The yearly set stops at 2023, so the modern model had no “after” questions. The dated models’ test, the 120 questions and both pass marks are unchanged.
 - 28 Dec 2026: added 175 easier ordinary facts, and the main finder now trains on equal right and wrong within each question type. The dated models knew mostly capitals and well-known books, so a finder could have learned the topic instead of knowing.
 - 28 Dec 2026: PIT-4B replaces DatedGPT as the main dated family. The 2024 DatedGPT model got 14 of 120 yearly questions, under the first gate’s limit of 18; the 2024 PIT-4B model got 57. Questions, marking and pass marks are unchanged. New caution: PIT models read text in date order, so later ones also had more training (8,140 steps for 2014, 56,984 for 2024). The staircase must be shown to come from the cutoff and not from the amount of training.
+- 29 Dec 2026: added two extra checks on the main finder, similar fame and beyond confidence. The confidence rule was written before its result was seen. The Day 6 confidence check now reports first-piece confidence as well as whole-answer confidence, because notes added by PIT-4B blur the whole-answer figure. Training, questions and pass marks are unchanged.
