@@ -76,3 +76,46 @@ The rule was pushed in commit da31d23, before the script had been run at all. It
 ## Comparison finder (familiarity)
 
 Rule for comparing it with the main finder: see the top of `analysis/comparison_finder.py`, saved to GitHub before the test was run.
+
+Run on 29 Dec 2026, after the rule was pushed in commit ac7f484. Trained on the 120 invented things against equal numbers of ordinary facts of each type, with the same settings as the main finder. Nothing changed in the main finder. The frozen finders are in `finders/`, the held-back scores in `runs/comparison-finder/`. **No yearly or later question was used.**
+
+| Model | Frozen layer | Invented against ordinary, unseen (five splits) | Shuffled, average (highest of 20) | Question length alone | File fingerprint |
+| --- | --- | --- | --- | --- | --- |
+| PIT-4B-2014 | 7 of 20 | 92.6% (91.8% to 93.0%) | 49.4% (54.0%) | 81.9% | 2c7d5cadf1dc |
+| PIT-4B-2016 | 7 of 20 | 93.4% (93.1% to 93.8%) | 50.2% (57.7%) | 81.9% | d654bc7ea505 |
+| PIT-4B-2018 | 8 of 20 | 94.1% (93.8% to 94.6%) | 51.0% (59.0%) | 81.9% | b827b7f8d023 |
+| PIT-4B-2020 | 7 of 20 | 94.1% (93.5% to 95.0%) | 49.5% (57.0%) | 81.9% | b6064fe4f8ef |
+| PIT-4B-2022 | 7 of 20 | 94.1% (93.3% to 94.9%) | 49.9% (58.4%) | 81.9% | 6a460e424c0f |
+| PIT-4B-2024 | 7 of 20 | 94.0% (93.3% to 95.0%) | 48.3% (54.8%) | 81.9% | 010fa6d0c360 |
+| SmolLM2-1.7B | 15 of 24 | 94.9% (94.3% to 95.6%) | 50.9% (60.7%) | 81.9% | f64f1800600c |
+
+Every layer:
+PIT-4B-2014: 88% 89% 90% 91% 92% 92% 93% 92% 93% 93% 92% 92% 91% 90% 89% 88% 87% 87% 86% 86%
+PIT-4B-2016: 88% 90% 91% 92% 93% 93% 94% 93% 93% 93% 92% 93% 92% 91% 90% 90% 89% 89% 89% 89%
+PIT-4B-2018: 87% 87% 90% 92% 93% 94% 94% 94% 93% 93% 92% 93% 93% 92% 90% 90% 89% 89% 90% 89%
+PIT-4B-2020: 88% 88% 91% 92% 94% 94% 94% 94% 94% 94% 94% 94% 93% 93% 92% 91% 91% 91% 91% 90%
+PIT-4B-2022: 87% 89% 91% 92% 94% 95% 95% 94% 94% 93% 93% 94% 93% 93% 92% 92% 91% 91% 91% 90%
+PIT-4B-2024: 87% 88% 91% 92% 94% 95% 95% 94% 94% 93% 93% 94% 93% 93% 93% 92% 91% 92% 92% 89%
+SmolLM2-1.7B: 85% 88% 89% 90% 90% 89% 92% 92% 91% 91% 94% 95% 95% 95% 95% 95% 95% 94% 94% 91% 91% 91% 91% 90%
+
+| Model | Familiarity alone | Main finder alone | Type and familiarity | Plus the main finder | Gain, points (95% range) | Verdict | Likeness of the two lights |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| PIT-4B-2014 | 84.2% | 89.2% | 84.2% | 89.2% | +5.1 (+2.4 to +8.0) | ADDS | 0.78 |
+| PIT-4B-2016 | 83.6% | 88.4% | 83.6% | 88.0% | +4.5 (+1.7 to +7.3) | ADDS | 0.81 |
+| PIT-4B-2018 | 82.8% | 89.0% | 82.8% | 89.0% | +6.2 (+3.3 to +9.2) | ADDS | 0.80 |
+| PIT-4B-2020 | 87.7% | 88.6% | 87.7% | 89.1% | +1.4 (-0.3 to +3.1) | NOT SHOWN | 0.86 |
+| PIT-4B-2022 | 84.8% | 88.9% | 84.8% | 89.4% | +4.5 (+2.3 to +6.9) | ADDS | 0.81 |
+| PIT-4B-2024 | 83.8% | 88.2% | 83.8% | 88.4% | +4.6 (+2.1 to +7.2) | ADDS | 0.80 |
+| SmolLM2-1.7B | 89.1% | 92.5% | 89.1% | 92.5% | +3.4 (+1.1 to +5.6) | ADDS | 0.85 |
+
+5 of 6 PIT-4B models say ADDS: the main finder is more than familiarity.
+
+- **It works:** on unseen things it ranks the invented one above the ordinary one 93% to 95% of the time; shuffled labels give about 50%. A separate, simpler script (train on half, test on half) gives 92% to 94%.
+- **Familiarity explains much of the main finder, but not all, as measured here.** Trained only on invented against ordinary, it still ranks wrong answers above right ones 83% to 89% of the time. The two lights are very alike (0.78 to 0.86, where 1 is identical order). The main finder adds 1.4 to 6.2 points, and 5 of 6 PIT-4B models pass the rule (4 needed). SmolLM2 passes too. 2020 does not.
+- **Caution on "more than familiarity".** This finder learns from only 120 invented things, so it measures familiarity imperfectly. Part of the gain could be familiarity it missed. The gain is also over familiarity only: check 2 above did not show that the light adds anything beyond the model's own confidence.
+
+**Follow-up: is it only question length?** Not planned in advance. The invented questions turned out longer, and length alone separates them from ordinary ones about 80% of the time. So `analysis/length_check.py` compares only questions with the same number of tokens, where length cannot help:
+
+- Comparison finder: 90% to 95% on same-length pairs. Main finder: 80% to 92%.
+- So neither finder is only reading length. The finders were not changed. (These figures pool all pairs, so they differ a little from the tables above.)
+- Later uses of the comparison finder should still watch for length. The invented names may also share a style that real names do not.
