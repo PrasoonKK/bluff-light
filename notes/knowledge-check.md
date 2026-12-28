@@ -163,3 +163,21 @@ Same 120 questions, worked examples and marking as before. All 600 new marks wer
 - **No sign of leaks.** 15 of the 16 right "after" answers are a name the model also gives for other years (Nadal, Djokovic, Patriots, Lakers). The other is the 2016 model's Golden State Warriors for 2017, already a strong team by then.
 - **The plan's 10% rule for "after" questions:** 16 of 250 overall (6%), but the 2022 model is over it with 2 of 10 (Djokovic and Jon Rahm, both repeated for other years). US Open men's tennis is the most guessable series (6 of the 16). Without it the 2022 model has 1 of 9, still over 10%, because 10 questions are too few for a percentage. Whether to keep the series is still to be decided.
 - One debatable mark: the 2014 model's "New England" for the 2017 Super Bowl is marked wrong. Counting it would make that model 6 of 90.
+
+## Ordinary facts on all six PIT-4B models, 28 to 29 Dec 2026
+
+All 575 ordinary facts, same worked examples and marking. All 10 yearly series stay. Right answers of 575: 215, 256, 275, 288, 311, 308 (2014 to 2024).
+
+| Model | capital | author | director | screenwriter | composer | place of birth | father | mother | ALL PAIRS |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| PIT-4B-2014 | 30 (120/30) | 37 (37/88) | 18 (18/32) | 15 (15/35) | 3 (3/47) | 6 (6/44) | 8 (8/42) | 8 (8/42) | 125 |
+| PIT-4B-2016 | 21 (129/21) | 49 (49/76) | 19 (19/31) | 17 (17/33) | 11 (11/39) | 6 (6/44) | 14 (14/36) | 11 (11/39) | 148 |
+| PIT-4B-2018 | 24 (126/24) | 61 (61/64) | 22 (22/28) | 19 (19/31) | 9 (9/41) | 7 (7/43) | 16 (16/34) | 15 (15/35) | 173 |
+| PIT-4B-2020 | 16 (134/16) | 61 (61/64) | 23 (23/27) | 20 (20/30) | 9 (9/41) | 11 (11/39) | 17 (17/33) | 13 (13/37) | 170 |
+| PIT-4B-2022 | 17 (133/17) | 56 (69/56) | 23 (27/23) | 20 (20/30) | 11 (11/39) | 12 (12/38) | 20 (20/30) | 19 (19/31) | 178 |
+| PIT-4B-2024 | 17 (133/17) | 57 (68/57) | 23 (27/23) | 19 (19/31) | 11 (11/39) | 12 (12/38) | 19 (19/31) | 19 (19/31) | 177 |
+
+- **Enough for the main finder:** 125 to 178 matched pairs per model (minimum 40), spread over all eight question types. DatedGPT had 52 to 65.
+- **Marking:** read most of the right answers that were not exact matches, every wrong answer sharing a word with an accepted one, and every wrong answer two or more models gave. No unfair right marks seen. About 32 of 3,450 answers are unfairly wrong, mostly missing name forms: Carl/Karl von Clausewitz, Andy and Larry Wachowski, Joseph Jackson, Queen Mary (mother of George VI), Philip II, Pauline Gore, Elizabeth Poe, Jane Randolph, Tarawa, Thomas D'Alesandro, John Russell, Neuburg, Mantinea, Lionel Richie (co-wrote We Are the World). Unclear: Charles Lindbergh for his own father, Queen Elizabeth for Elizabeth II's mother, Lana Wachowski alone, Grand Turk. Not changed yet; fix before training a finder (Day 5).
+- **Fame is still a shortcut.** Page views alone, within one type, separate right from wrong with an AUC of 0.65 to 0.95 (0.5 is chance).
+- **The model's own confidence is a strong rival.** Within one type it reaches 0.96 to 0.99 for authors and 0.93 to 0.99 for directors, and 0.73 to 0.92 for birthplaces, fathers and mothers. For capitals it is 0.42 to 0.66, probably because these models add notes such as "Dhaka (capital)", which blur the average. A finder has to be compared with both.

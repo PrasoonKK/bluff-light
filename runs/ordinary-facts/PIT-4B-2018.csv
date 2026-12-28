@@ -1,0 +1,401 @@
+﻿id,set,series,year,question,accepted_answers,answer,right,look,confidence,tokens,model,version
+O-1924631,ordinary-facts,capital,2011,What is the capital of Achaea Regional Unit?,Patras|Patra|Patrai,Athens (Greece),0,0,-0.8103,6,PIT-4B-2018,9bba5a6507f6
+O-1473215,ordinary-facts,capital,1950,What is the capital of Heves County?,Eger|Jager|Erlau,Budapest (Budapest),0,0,-0.6936,6,PIT-4B-2018,9bba5a6507f6
+O-293318,ordinary-facts,capital,1946,What is the capital of Rhineland-Palatinate?,Mainz|Frankfurt Rhine-Main Metropolitan Region|Mogontiacum|Maguncia|Mayence,Mainz (Rhineland-Palatinate),1,0,-0.5524,11,PIT-4B-2018,9bba5a6507f6
+O-352365,ordinary-facts,capital,1291,What is the capital of Obwalden?,Sarnen|Sarnen OW,"Bern, Switzerland",0,0,-0.8758,3,PIT-4B-2018,9bba5a6507f6
+O-3038698,ordinary-facts,capital,1982,What is the capital of Rondônia?,Porto Velho,Porto Alegre,0,1,-0.1689,5,PIT-4B-2018,9bba5a6507f6
+O-66791,ordinary-facts,capital,1972,What is the capital of Neuburg-Schrobenhausen?,Neuburg an der Donau|Neuburg/Donau|Neuburg a.d.Donau,Stuttgart (Baden-Wurttemberg),0,0,-0.4665,13,PIT-4B-2018,9bba5a6507f6
+O-488408,ordinary-facts,capital,1987,What is the capital of Cordillera Administrative Region?,"Baguio|City of Baguio|Baguio City|Baguio, Benguet",Cagayan de Oro,0,0,-0.2227,5,PIT-4B-2018,9bba5a6507f6
+O-2485455,ordinary-facts,capital,1790,What is the capital of Charente-Maritime?,La Rochelle,La Rochelle,1,0,-0.1435,3,PIT-4B-2018,9bba5a6507f6
+O-6269689,ordinary-facts,capital,1823,What is the capital of State of Mexico?,Toluca|Toluca de Lerdo,Mexico City,0,0,-0.1026,2,PIT-4B-2018,9bba5a6507f6
+O-2068848,ordinary-facts,capital,1965,What is the capital of Cook Islands?,Avarua,Rarotonga,0,0,-0.1411,4,PIT-4B-2018,9bba5a6507f6
+O-351597,ordinary-facts,capital,1790,What is the capital of Loir-et-Cher?,Blois,Saint-Nazaire (or Nantes),0,0,-0.8101,10,PIT-4B-2018,9bba5a6507f6
+O-1733532,ordinary-facts,capital,1929,What is the capital of Vozhegodsky District?,Vozhega,Novosibirsk (Siberia),0,0,-0.6967,10,PIT-4B-2018,9bba5a6507f6
+O-312498,ordinary-facts,capital,1833,What is the capital of Basel-Landschaft?,Liestal|Liestal BL,Basel (Basel-Stadt),0,0,-0.5983,10,PIT-4B-2018,9bba5a6507f6
+O-5895957,ordinary-facts,capital,1814,What is the capital of Friesland?,Leeuwarden|Ljouwert|Liwwadden|Luwt|Leewadden,Leeuwarden (Leywarden),1,0,-0.6382,10,PIT-4B-2018,9bba5a6507f6
+O-2943491,ordinary-facts,capital,1891,What is the capital of Ceará?,Fortaleza,Fortaleza (Ceará),1,0,-0.4603,8,PIT-4B-2018,9bba5a6507f6
+O-282938,ordinary-facts,capital,1946,What is the capital of Schleswig-Holstein?,Kiel,Kiel (Kiel),1,0,-0.7010,6,PIT-4B-2018,9bba5a6507f6
+O-1580390,ordinary-facts,capital,1870,What is the capital of Northwest Territories?,Yellowknife,Yellowknife (capital),1,0,-0.6385,5,PIT-4B-2018,9bba5a6507f6
+O-4077985,ordinary-facts,capital,1999,What is the capital of Świętokrzyskie Voivodeship?,Kielce|Keltz|Kel'tse|Kelts|Kilts|Kiltz|Kel'tsy,Łódź (Lodz),0,0,-0.5096,11,PIT-4B-2018,9bba5a6507f6
+O-356006,ordinary-facts,capital,2007,What is the capital of Saint Martin (French part)?,Marigot,Saint Martin,0,0,-0.7355,2,PIT-4B-2018,9bba5a6507f6
+O-287593,ordinary-facts,capital,1946,What is the capital of Lower Saxony?,"Hanover|Hannover|Hanover, Germany",Hanover (Hannover),1,0,-0.4564,7,PIT-4B-2018,9bba5a6507f6
+O-2266274,ordinary-facts,capital,1784,What is the capital of United States of America?,"Washington, D.C.|Washington|Washington DC|Washington, DC|D.C.|District of Columbia|Washington, District of Columbia|Washington D.C.|The District",Washington DC,1,0,-0.4615,2,PIT-4B-2018,9bba5a6507f6
+O-5015775,ordinary-facts,capital,1947,What is the capital of India?,New Delhi|New Delhi district|Nayi Dilli,New Delhi,1,0,-0.0470,2,PIT-4B-2018,9bba5a6507f6
+O-6333374,ordinary-facts,capital,1912,What is the capital of Taiwan?,Taipei|The City of Azaleas|Taipei City|Taibei|City of Taipei,Taipei City,1,0,-0.2688,3,PIT-4B-2018,9bba5a6507f6
+O-832908,ordinary-facts,capital,1867,What is the capital of Canada?,Ottawa|Ottawa (Ontario)|Bytown,Ottawa (correct),1,0,-1.1868,4,PIT-4B-2018,9bba5a6507f6
+O-636616,ordinary-facts,capital,1949,What is the capital of People's Republic of China?,Beijing|Peking|Beiping|Peiping|Yanjing|Zhongdu|Khanbaliq|Shun Tian Fu|Pekin|beijing,Beijing (Peking),1,0,-0.5880,5,PIT-4B-2018,9bba5a6507f6
+O-2967643,ordinary-facts,capital,1901,What is the capital of Australia?,Canberra,Canberra (capital of Australia),1,0,-0.9032,6,PIT-4B-2018,9bba5a6507f6
+O-1140403,ordinary-facts,capital,1947,What is the capital of Japan?,Tokyo|Tōkyō|Tôkyô|Tokyo-to|Tokyo Metropolitan prefecture|Tōkyō-to|Tôkyô-to|Tokyo Metropolis|Tokio|Tokyo Prefecture,Tokyo (Tokyo),1,0,-0.7466,5,PIT-4B-2018,9bba5a6507f6
+O-6368219,ordinary-facts,capital,1709,What is the capital of Afghanistan?,Kabul|Cabool|Caubul|Kabol|Cabul,Kabul (Kabul),1,0,-0.7418,5,PIT-4B-2018,9bba5a6507f6
+O-6300717,ordinary-facts,capital,1947,What is the capital of Pakistan?,Islamabad|Islāmābād,Islamabad (correct),1,0,-1.1124,4,PIT-4B-2018,9bba5a6507f6
+O-6432170,ordinary-facts,capital,1946,What is the capital of Philippines?,Manila|City of Manila,Manila (Manila),1,0,-0.6560,5,PIT-4B-2018,9bba5a6507f6
+O-6359560,ordinary-facts,capital,1948,What is the capital of South Korea?,Seoul|Seoul Teukbyeolsi|Sŏul T'ŭkpyŏlsi|Wiryeseong|Namgyeong|Hanseong|Hanyang|Keijō|Keijou|Gyeongseong,Seoul (Seoul),1,0,-0.5606,5,PIT-4B-2018,9bba5a6507f6
+O-664514,ordinary-facts,capital,1950,What is the capital of Uttar Pradesh?,Lucknow|The City of Nawabs|The Golden City of India|Constantinople of East|Shiraz-i-Hind,New Delhi,0,0,-0.0863,2,PIT-4B-2018,9bba5a6507f6
+O-3030578,ordinary-facts,capital,1923,What is the capital of Turkey?,Ankara|Ancyra|Angora|Ancara,Istanbul (Izmir),0,0,-0.5771,6,PIT-4B-2018,9bba5a6507f6
+O-6351301,ordinary-facts,capital,1971,What is the capital of United Arab Emirates?,Abu Dhabi|Abū Dhabi|Abudhabi,Abu Dhabi,1,0,-0.0352,2,PIT-4B-2018,9bba5a6507f6
+O-34246,ordinary-facts,capital,1990,What is the capital of Namibia?,Windhoek,Windhoek (Namibia),1,0,-0.4076,8,PIT-4B-2018,9bba5a6507f6
+O-6386307,ordinary-facts,capital,1971,What is the capital of Bangladesh?,Dhaka|Dacca|Dhaka City,Dhaka (Dhaka),1,0,-0.5509,7,PIT-4B-2018,9bba5a6507f6
+O-6313411,ordinary-facts,capital,1727,What is the capital of Saudi Arabia?,Riyadh,Riyadh (Riyadh),1,0,-0.5692,6,PIT-4B-2018,9bba5a6507f6
+O-2725932,ordinary-facts,capital,1918,What is the capital of Poland?,Warsaw|Warszawa|Varshe|Warschau|Varshava|Varšava|Varsó|Varsavia|Varsovie|Varsovia|Varšuva,Warsaw (Wroclaw),1,0,-0.7485,6,PIT-4B-2018,9bba5a6507f6
+O-2899839,ordinary-facts,capital,1848,What is the capital of Switzerland?,Bern|Berne|city of Bern|Berna,Bern (Bairn),1,0,-1.2123,6,PIT-4B-2018,9bba5a6507f6
+O-39178,ordinary-facts,capital,1963,What is the capital of Nigeria?,Abuja|ABV|ABJ|FCT|Federal Capital Territory,Abuja,1,0,-0.1219,2,PIT-4B-2018,9bba5a6507f6
+O-1672533,ordinary-facts,capital,1991,What is the capital of Ukraine?,Kyiv|Kiev|Kyjiv|Kyyiv|Kyjiw|Kyiw|Kyïv|Kief|Kieff|Kiew|Kioff|Kiof|Kiowia|Kiovia|Kiow|Kiou|Kyїv,Kiev (Kyiv),1,0,-0.4133,5,PIT-4B-2018,9bba5a6507f6
+O-3008151,ordinary-facts,capital,1948,What is the capital of North Korea?,Pyongyang|Capital of Revolution|Ryugyong,Pyongyang (North Korea),1,0,-0.3517,5,PIT-4B-2018,9bba5a6507f6
+O-6117457,ordinary-facts,capital,1979,What is the capital of Iran?,Tehran|Teheran,Tehran (Tehran),1,0,-0.7582,5,PIT-4B-2018,9bba5a6507f6
+O-2583275,ordinary-facts,capital,900,What is the capital of Sweden?,Stockholm|Sthlm|STHLM,Stockholm (Stockholm),1,0,-0.6655,5,PIT-4B-2018,9bba5a6507f6
+O-1775298,ordinary-facts,capital,1960,What is the capital of Cyprus?,Nicosia|Lefkosia,Nicosia (capital),1,0,-0.4894,6,PIT-4B-2018,9bba5a6507f6
+O-6285203,ordinary-facts,capital,1963,What is the capital of Malaysia?,Kuala Lumpur|Federal Territory of Kuala Lumpur,Kuala Lumpur,1,0,-0.0101,2,PIT-4B-2018,9bba5a6507f6
+O-5210420,ordinary-facts,capital,1975,What is the capital of Papua New Guinea?,Port Moresby,Port Moresby,1,0,-0.0159,4,PIT-4B-2018,9bba5a6507f6
+O-2658151,ordinary-facts,capital,800,What is the capital of Denmark?,Copenhagen|København|CPH|Köpenhamn|Kööpenhamina|Kopenhagen|Kobenhavn|Köbenhavn|Hafnia|Hafn|Havn,Copenhagen (København),1,0,-0.3994,9,PIT-4B-2018,9bba5a6507f6
+O-1712488,ordinary-facts,capital,1330,What is the capital of Romania?,Bucharest|Little Paris|Paris of the East|București|Bucureşti|Bucuresti|Буцуреșти,Bucharest (Bucuresti),1,0,-0.4784,9,PIT-4B-2018,9bba5a6507f6
+O-1678688,ordinary-facts,capital,1993,What is the capital of Czech Republic?,Prague|Praha|Hlavní město Praha|City of Prague,Prague (Prague),1,0,-0.5759,5,PIT-4B-2018,9bba5a6507f6
+O-2451142,ordinary-facts,author,1988,Who is the author of Those Who Hunt the Night?,Barbara Hambly|Barbara Hamilton (pseudonym)|Barbara Hamilton,John Harvey,0,0,-2.6520,2,PIT-4B-2018,9bba5a6507f6
+O-5965159,ordinary-facts,author,1991,Who is the author of The Wizard in Wonderland?,Jean Ure,J.K. Rowling,0,0,-0.7318,5,PIT-4B-2018,9bba5a6507f6
+O-3200891,ordinary-facts,author,1989,Who is the author of A Theft?,Saul Bellow|Solomon Bellows,Agatha Christie,0,0,-0.7096,3,PIT-4B-2018,9bba5a6507f6
+O-5548093,ordinary-facts,author,1992,Who is the author of Reality Is What You Can Get Away With?,Robert Anton Wilson|Robert Edward Wilson,Tom Wolfe,0,0,-1.3222,2,PIT-4B-2018,9bba5a6507f6
+O-4830495,ordinary-facts,author,1999,Who is the author of Keeping the Moon?,Sarah Dessen,Alice Hoffman,0,0,-1.6563,2,PIT-4B-2018,9bba5a6507f6
+O-2836426,ordinary-facts,author,2006,Who is the author of The Husband?,Dean Koontz|Dean Ray Koontz|Aaron Wolfe|Brian Coffey|David Axton|Deanna Dwyer|John Hill|K.R. Dwyer|Leigh Nichols|Anthony North|Owen West|Richard Paige,John Fowles,0,1,-1.3207,4,PIT-4B-2018,9bba5a6507f6
+O-211301,ordinary-facts,author,1965,Who is the author of Come and Go?,Samuel Beckett|Samuel Barclay Beckett|Andrew Belis|Sam Beckett|Sa-miao-erh Pei-kʻo-tʻe|Samuel Beḳeṭ,John le Carré,0,0,-1.3526,4,PIT-4B-2018,9bba5a6507f6
+O-3318185,ordinary-facts,author,1940,Who is the author of An Old Captivity?,Nevil Shute|Nevil Shute Norway,John Bunyan,0,0,-0.9474,3,PIT-4B-2018,9bba5a6507f6
+O-1371635,ordinary-facts,author,1987,Who is the author of I Am NOT Going to Get Up Today!?,Dr. Seuss|Theodor Seuss Geisel|Dr. Theophrastus Seuss|Doctor Seuss|Seuss|Theodore Seuss Geisel|Theo LeSieg|Rosetta Stone|Theophrastus Seuss,John Lennon,0,0,-3.0800,2,PIT-4B-2018,9bba5a6507f6
+O-75263,ordinary-facts,author,1952,Who is the author of A Christmas for Shacktown?,Carl Barks|The Duck Man|The Good Duck Artist,John Grisham,0,0,-1.2888,4,PIT-4B-2018,9bba5a6507f6
+O-5934332,ordinary-facts,author,1893,Who is the author of The Isle of Voices?,Robert Louis Stevenson|Robert Lewis Balfour Stevenson|Robert Luis Stivensoni|Shih-ti-wen-sheng|Stivenson|Robert Loui Sitivensin|Robert Louis Balfour Stevenson|Robert Lui Stivenson|RL Stivenson|RL Stevenson|RLS,John Fowles,0,0,-1.2444,4,PIT-4B-2018,9bba5a6507f6
+O-5946279,ordinary-facts,author,1992,Who is the author of The Outdoor Survival Handbook?,Ray Mears|Raymond Paul Mears,Bear Grylls,0,0,-0.6202,4,PIT-4B-2018,9bba5a6507f6
+O-6113335,ordinary-facts,author,2002,Who is the author of Visionseeker: Shared Wisdom from the Place of Refuge?,Hank Wesselman|Henry Barnard Wesselman,John O'Donohue,0,0,-1.0872,6,PIT-4B-2018,9bba5a6507f6
+O-2442240,ordinary-facts,author,2007,Who is the author of The Rain Before It Falls?,Jonathan Coe,John Fowles,0,0,-1.1873,4,PIT-4B-2018,9bba5a6507f6
+O-6453880,ordinary-facts,author,2000,Who is the author of Of a Boy?,Sonya Hartnett|Cameron S. Redfern|Sonya Louise Hartnett,John Boyne,0,0,-0.9594,3,PIT-4B-2018,9bba5a6507f6
+O-5333366,ordinary-facts,author,1989,Who is the author of Oldest Living Confederate Widow Tells All?,Allan Gurganus,Allan Gurganus,1,0,-0.2460,4,PIT-4B-2018,9bba5a6507f6
+O-5958084,ordinary-facts,author,1890,Who is the author of The Stronger?,August Strindberg|Johan August Strindberg|A. Sṭrindberg|Augusts Strindbergs|August Johan Strindberg|Sutorintoberuku,John Irving,0,0,-3.2340,2,PIT-4B-2018,9bba5a6507f6
+O-4900350,ordinary-facts,author,1979,Who is the author of LETTERS?,John Barth|John Simmons Barth,A.A. Milne,0,0,-0.7900,6,PIT-4B-2018,9bba5a6507f6
+O-3950296,ordinary-facts,author,1982,Who is the author of Down the River?,Edward Abbey|Edward Paul Abbey,John Fowles,0,0,-1.0894,4,PIT-4B-2018,9bba5a6507f6
+O-5787226,ordinary-facts,author,2004,Who is the author of Sometime Never...?,Justin Richards|Justin C Richards,John Fowles,0,0,-1.4337,4,PIT-4B-2018,9bba5a6507f6
+O-1648052,ordinary-facts,author,1948,Who is the author of Nineteen Eighty-Four?,George Orwell|Eric Blair|P. S. Burton|Eric Arthur Blair|John Freeman,George Orwell,1,0,-0.0040,2,PIT-4B-2018,9bba5a6507f6
+O-1948711,ordinary-facts,author,1943,Who is the author of The Little Prince?,Antoine de Saint-Exupéry|Antoine de Saint-Exupery|Antoine de St. Exupery|Saint-Exupery|Saint-Exupéry,Antoine de Saint-Exupery,1,0,-0.0857,8,PIT-4B-2018,9bba5a6507f6
+O-662552,ordinary-facts,author,1978,Who is the author of The Stand?,Stephen King|Stephen Edwin King|Richard Bachman|John Swithen,Stephen King,1,0,-0.0172,2,PIT-4B-2018,9bba5a6507f6
+O-1340076,ordinary-facts,author,1606,Who is the author of King Lear?,William Shakespeare|Shakespeare|The Bard|The Bard of Avon|William Shakspere|Swan of Avon|Bard of Avon|Shakespere|Shakespear|Shakspeare|Shackspeare|William Shake‐ſpeare,William Shakespeare,1,0,-0.0922,2,PIT-4B-2018,9bba5a6507f6
+O-1719999,ordinary-facts,author,1860,Who is the author of Great Expectations?,Charles Dickens|Dickens|C.Dickens|Charles John Huffam Dickens|Boz,Charles Dickens,1,0,-0.0146,2,PIT-4B-2018,9bba5a6507f6
+O-1394968,ordinary-facts,author,1883,Who is the author of Treasure Island?,Robert Louis Stevenson|Robert Lewis Balfour Stevenson|Robert Luis Stivensoni|Shih-ti-wen-sheng|Stivenson|Robert Loui Sitivensin|Robert Louis Balfour Stevenson|Robert Lui Stivenson|RL Stivenson|RL Stevenson|RLS,Robert Louis Stevenson,1,0,-0.0485,3,PIT-4B-2018,9bba5a6507f6
+O-415310,ordinary-facts,author,1513,Who is the author of The Prince?,Niccolò Machiavelli|Nicolo Machiavelli|Niccolo Machiavelli|Niccolò di Bernardo dei Machiavelli|Nicolò Machiavelli|N. Machiavelli|Niccolo di Bernardo dei Machiavelli|Machiavelli,Machiavelli,1,0,-0.1532,4,PIT-4B-2018,9bba5a6507f6
+O-1346306,ordinary-facts,author,1948,Who is the author of The Lottery?,Shirley Jackson|Shirley Hardie Jackson,Shirley Jackson,1,0,-0.0177,2,PIT-4B-2018,9bba5a6507f6
+O-2477193,ordinary-facts,author,1876,Who is the author of The Adventures of Tom Sawyer?,Mark Twain|Samuel Langhorne Clemens|Samuel L. Clemens|Samuel Clemens,Mark Twain,1,0,-0.0119,2,PIT-4B-2018,9bba5a6507f6
+O-204048,ordinary-facts,author,2006,Who is the author of The Road?,Cormac McCarthy|Charles McCarthy,Cormac McCarthy,1,0,-0.0145,3,PIT-4B-2018,9bba5a6507f6
+O-6266860,ordinary-facts,author,2005,Who is the author of The Book Thief?,Markus Zusak,Markus Zusak,1,0,-0.0173,4,PIT-4B-2018,9bba5a6507f6
+O-1995480,ordinary-facts,author,1905,Who is the author of The Jungle?,Upton Sinclair|Upton Beall Sinclair|Clarke Fitch|Frederick Garrison|Arthur Stirling|Upton Sinclair Jr.,Upton Sinclair,1,0,-0.6133,2,PIT-4B-2018,9bba5a6507f6
+O-1723977,ordinary-facts,author,1871,Who is the author of Through the Looking-Glass?,Lewis Carroll|Charles Dodgson|Lewis Caroll|Lewis Carroll Dodgson|Charles Lutwidge Dodgson|Lewis Carroll (Charles Lutwidge Dodgson)|Rev. C. L. Dodgson|Charles L. Dodgson,Lewis Carroll,1,0,-0.0264,2,PIT-4B-2018,9bba5a6507f6
+O-1683267,ordinary-facts,author,2010,Who is the author of The Way of Kings?,Brandon Sanderson,Brandon Sanderson,1,0,-0.0081,3,PIT-4B-2018,9bba5a6507f6
+O-200353,ordinary-facts,author,2003,Who is the author of Moneyball?,Michael Lewis|Michael M. Lewis|Michael Monroe Lewis,Michael Lewis,1,0,-0.0058,2,PIT-4B-2018,9bba5a6507f6
+O-2731195,ordinary-facts,author,1914,Who is the author of The Trial?,Franz Kafka|František Kafka|Kafka,Franz Kafka,1,0,-0.0252,2,PIT-4B-2018,9bba5a6507f6
+O-1206290,ordinary-facts,author,-300,Who is the author of Elements?,Euclid|Euclides|Euclid of Alexandria,John Dalton,0,0,-2.4738,2,PIT-4B-2018,9bba5a6507f6
+O-4735194,ordinary-facts,author,1981,Who is the author of Midnight's Children?,Salman Rushdie|Rushdie|Joseph Anton|Sir Ahmed Salman Rushdie,Salman Rushdie,1,0,-0.0043,3,PIT-4B-2018,9bba5a6507f6
+O-3178644,ordinary-facts,author,1979,Who is the author of The Neverending Story?,Michael Ende|Michael Andreas Helmuth Ende,Michael Ende,1,0,-0.0106,3,PIT-4B-2018,9bba5a6507f6
+O-4767525,ordinary-facts,author,1992,Who is the author of Gerald's Game?,Stephen King|Stephen Edwin King|Richard Bachman|John Swithen,Stephen King,1,0,-0.0879,2,PIT-4B-2018,9bba5a6507f6
+O-1251752,ordinary-facts,author,1938,Who is the author of Our Town?,Thornton Wilder|Thornton Niven Wilder,Thornton Wilder,1,0,-0.0340,3,PIT-4B-2018,9bba5a6507f6
+O-2876768,ordinary-facts,author,2006,Who is the author of Spice and Wolf?,Isuna Hasekura,Isuna Hasekura,1,0,-0.3302,6,PIT-4B-2018,9bba5a6507f6
+O-2357044,ordinary-facts,author,1995,Who is the author of The Reader?,Bernhard Schlink,Bernhard Schlink,1,0,-0.0444,4,PIT-4B-2018,9bba5a6507f6
+O-4767240,ordinary-facts,author,1999,Who is the author of Rave Master?,Hiro Mashima,Hiro Mashima,1,0,-0.3619,3,PIT-4B-2018,9bba5a6507f6
+O-2137484,ordinary-facts,author,1855,Who is the author of The Song of Hiawatha?,Henry Wadsworth Longfellow|Henry W. Longfellow|H. W. Longfellow|00018405207 IPI|Longfellow,Henry Wadsworth Longfellow,1,0,-0.0447,6,PIT-4B-2018,9bba5a6507f6
+O-199412,ordinary-facts,author,1973,Who is the author of The Camp of the Saints?,Jean Raspail,Jean-Paul Sartre,0,1,-0.3768,6,PIT-4B-2018,9bba5a6507f6
+O-283234,ordinary-facts,author,1888,Who is the author of A Marriage Proposal?,Anton Chekhov|Anton Pavlovich Chekhov|Antón Pávlovič Čéhov|Antón Pávlovich Chékhov|Chekhov,Jane Austen,0,0,-0.8950,3,PIT-4B-2018,9bba5a6507f6
+O-6306328,ordinary-facts,author,1992,Who is the author of Dolores Claiborne?,Stephen King|Stephen Edwin King|Richard Bachman|John Swithen,Stephen King,1,0,-0.0126,2,PIT-4B-2018,9bba5a6507f6
+O-1558096,ordinary-facts,author,1832,Who is the author of On War?,Carl von Clausewitz,Carl von Clausewitz,1,0,-0.4747,4,PIT-4B-2018,9bba5a6507f6
+O-2156744,ordinary-facts,author,1978,Who is the author of The House of God?,Samuel Shem,Samuel Shem,1,0,-0.7419,3,PIT-4B-2018,9bba5a6507f6
+O-5894779,ordinary-facts,director,1930,Who was the director of Temple Tower?,Donald Gallaher,Alfred Hitchcock,0,0,-0.9603,2,PIT-4B-2018,9bba5a6507f6
+O-5928583,ordinary-facts,director,1964,Who was the director of The Girl in Mourning?,Manuel Summers Rivero|Manuel Summers,Claude Chabrol,0,0,-0.8999,4,PIT-4B-2018,9bba5a6507f6
+O-1294409,ordinary-facts,director,1988,Who was the director of Madame Sousatzka?,John Schlesinger|John Richard Schlesinger,Milos Forman,0,0,-0.7892,4,PIT-4B-2018,9bba5a6507f6
+O-1995533,ordinary-facts,director,1997,"Who was the director of My Sister, My Sitter?",Jim Reardon,John Hughes,0,0,-1.6598,2,PIT-4B-2018,9bba5a6507f6
+O-5918227,ordinary-facts,director,1969,Who was the director of The Comic?,Carl Reiner|Carlton Reiner,Terry Gilliam,0,0,-0.8922,3,PIT-4B-2018,9bba5a6507f6
+O-5475040,ordinary-facts,director,1975,Who was the director of The School Teacher?,Nando Cicero|Fernando Cicero,Mike Leigh,0,0,-2.0231,2,PIT-4B-2018,9bba5a6507f6
+O-3200009,ordinary-facts,director,1924,Who was the director of A Self-Made Failure?,William Beaudine|William Washington Beaudine,John Boorman,0,0,-1.6466,3,PIT-4B-2018,9bba5a6507f6
+O-2647162,ordinary-facts,director,1970,Who was the director of Something for Everyone?,Harold Prince|Harold Smith Prince|Hal Prince|Harold S. Prince,Mike Leigh,0,0,-1.5635,2,PIT-4B-2018,9bba5a6507f6
+O-811505,ordinary-facts,director,2000,Who was the director of The Last Producer?,"Burt Reynolds|Burton Leon Reynolds, Jr.|Burton Leon Reynolds|Burton Milo Reynolds Jr.",John Boorman,0,0,-1.5678,3,PIT-4B-2018,9bba5a6507f6
+O-1341110,ordinary-facts,director,1990,Who was the director of The African Woman?,Margarethe von Trotta|Margarethe Von Trotta,Ousmane Sembene,0,0,-0.2394,7,PIT-4B-2018,9bba5a6507f6
+O-2334211,ordinary-facts,director,2001,Who was the director of Under Heavy Fire?,Sidney J. Furie|Sidney Joseph Furie,John Woo,0,0,-1.4835,2,PIT-4B-2018,9bba5a6507f6
+O-6341498,ordinary-facts,director,1995,Who was the director of Brother of Sleep?,Joseph Vilsmaier|Josef Vilsmaier,David Lynch,0,0,-1.7661,2,PIT-4B-2018,9bba5a6507f6
+O-6531153,ordinary-facts,director,1993,Who was the director of The Red Squirrel?,Julio Médem|Julio Medem,Mike Leigh,0,0,-1.8237,2,PIT-4B-2018,9bba5a6507f6
+O-2955726,ordinary-facts,director,1948,Who was the director of Little 'Tinker?,Tex Avery|Frederick Bean Avery|Fred Avery,John Hughes,0,0,-1.9145,2,PIT-4B-2018,9bba5a6507f6
+O-6144637,ordinary-facts,director,1988,Who was the director of Warm Nights on a Slow Moving Train?,Bob Ellis|Robert James Ellis|Robert Ellis|Robert James Keith Ellis,Jean-Jacques Annaud,0,0,-0.8819,6,PIT-4B-2018,9bba5a6507f6
+O-1779223,ordinary-facts,director,1972,Who was the director of The Wrath of God?,Ralph Nelson,Pier Paolo Pasolini,0,0,-0.4174,5,PIT-4B-2018,9bba5a6507f6
+O-706636,ordinary-facts,director,1930,Who was the director of Just Imagine?,David Butler,John Hughes,0,0,-2.0735,2,PIT-4B-2018,9bba5a6507f6
+O-4203105,ordinary-facts,director,2010,Who was the director of Gentleman's Intermission?,Don Scardino|Donald Joseph Scardino,Mike Leigh,0,0,-1.7678,2,PIT-4B-2018,9bba5a6507f6
+O-1936858,ordinary-facts,director,2006,Who was the director of The Missing Star?,Gianni Amelio,John Boorman,0,0,-1.3483,3,PIT-4B-2018,9bba5a6507f6
+O-4255977,ordinary-facts,director,1974,Who was the director of Gniazdo?,Jan Rybkowski|Jan Izydor Rybkowski,Krzysztof Kieslowski,0,0,-0.3120,10,PIT-4B-2018,9bba5a6507f6
+O-2424585,ordinary-facts,director,2004,Who was the director of The Terminal?,Steven Spielberg|Steven Allan Spielberg|Spielberg,Steven Spielberg,1,0,-0.3447,2,PIT-4B-2018,9bba5a6507f6
+O-6408054,ordinary-facts,director,1985,Who was the director of Back to the Future?,Robert Zemeckis|Robert L. Zemeckis|Robert Lee Zemeckis,Robert Zemeckis,1,0,-0.0073,5,PIT-4B-2018,9bba5a6507f6
+O-3432136,ordinary-facts,director,1994,Who was the director of Léon: The Professional?,Luc Besson|Luc Paul Maurice Besson,Luc Besson,1,0,-0.0046,3,PIT-4B-2018,9bba5a6507f6
+O-1914487,ordinary-facts,director,1941,Who was the director of Citizen Kane?,Orson Welles|George Orson Welles,Orson Welles,1,0,-0.0190,4,PIT-4B-2018,9bba5a6507f6
+O-3370313,ordinary-facts,director,2006,Who was the director of The Holiday?,Nancy Meyers|Nancy Jane Meyers,Nancy Meyers,1,0,-0.2160,3,PIT-4B-2018,9bba5a6507f6
+O-6290304,ordinary-facts,director,1976,Who was the director of The Omen?,Richard Donner|Richard Donald Schwartzberg,Richard Donner,1,0,-0.5132,3,PIT-4B-2018,9bba5a6507f6
+O-234484,ordinary-facts,director,1982,Who was the director of E.T. the Extra-Terrestrial?,Steven Spielberg|Steven Allan Spielberg|Spielberg,Steven Spielberg,1,0,-0.0306,2,PIT-4B-2018,9bba5a6507f6
+O-4754864,ordinary-facts,director,2011,Who was the director of In Time?,Andrew Niccol|Andrew M. Niccol,Andrew Niccol,1,0,-0.1342,3,PIT-4B-2018,9bba5a6507f6
+O-2334073,ordinary-facts,director,2001,Who was the director of Training Day?,Antoine Fuqua,Antoine Fuqua,1,0,-0.0332,4,PIT-4B-2018,9bba5a6507f6
+O-4807685,ordinary-facts,director,2003,Who was the director of Scary Movie 3?,David Zucker,Keenen Ivory Wayans,0,0,-0.1045,5,PIT-4B-2018,9bba5a6507f6
+O-3980533,ordinary-facts,director,2003,Who was the director of The Room?,Tommy Wiseau,Tommy Wiseau,1,0,-0.1962,3,PIT-4B-2018,9bba5a6507f6
+O-232130,ordinary-facts,director,1992,Who was the director of Death Becomes Her?,Robert Zemeckis|Robert L. Zemeckis|Robert Lee Zemeckis,Robert Zemeckis,1,0,-0.1691,5,PIT-4B-2018,9bba5a6507f6
+O-1721484,ordinary-facts,director,2009,Who was the director of Zombieland?,Ruben Fleischer|Ruben Samuel Fleischer,Ruben Fleischer,1,0,-0.0268,4,PIT-4B-2018,9bba5a6507f6
+O-1728178,ordinary-facts,director,2001,Who was the director of A.I. Artificial Intelligence?,Steven Spielberg|Steven Allan Spielberg|Spielberg,Steven Spielberg,1,0,-0.0863,2,PIT-4B-2018,9bba5a6507f6
+O-2199670,ordinary-facts,director,1993,Who was the director of Falling Down?,Joel Schumacher|Joel T. Schumacher,Kathryn Bigelow,0,0,-0.1124,4,PIT-4B-2018,9bba5a6507f6
+O-2074569,ordinary-facts,director,2005,Who was the director of Saw II?,Darren Lynn Bouseman|Darren Lynn Bousman,James Wan,0,0,-0.3939,2,PIT-4B-2018,9bba5a6507f6
+O-180937,ordinary-facts,director,1991,Who was the director of My Own Private Idaho?,"Gus Van Sant|Gus Greene Van Sant Junior|Gus Green Van Sant Jr,",Gus Van Sant,1,0,-0.0256,3,PIT-4B-2018,9bba5a6507f6
+O-3664727,ordinary-facts,director,2000,Who was the director of Mission: Impossible 2?,John Woo|Ng Yu-sum,J.J. Abrams,0,0,-0.2445,5,PIT-4B-2018,9bba5a6507f6
+O-5655121,ordinary-facts,director,1983,Who was the director of The Day After?,Nicholas Meyer,Peter Bart,0,0,-1.1916,2,PIT-4B-2018,9bba5a6507f6
+O-732205,ordinary-facts,director,1987,Who was the director of Three Men and a Baby?,Leonard Nimoy|Leonard Simon Nimoy,Howard Deutch,0,0,-0.3976,3,PIT-4B-2018,9bba5a6507f6
+O-1670843,ordinary-facts,director,1984,Who was the director of 2010: The Year We Make Contact?,Peter Hyams,Peter Hyams,1,0,-0.4855,3,PIT-4B-2018,9bba5a6507f6
+O-4743355,ordinary-facts,director,1973,Who was the director of The Sting?,George Roy Hill,George Roy Hill,1,0,-0.0557,3,PIT-4B-2018,9bba5a6507f6
+O-6300323,ordinary-facts,director,2006,Who was the director of The Fountain?,Darren Aronofsky,Darren Aronofsky,1,0,-0.0221,5,PIT-4B-2018,9bba5a6507f6
+O-1729012,ordinary-facts,director,1996,Who was the director of Star Trek: First Contact?,Jonathan Frakes|Jonathan Scott Frakes,Jonathan Frakes,1,0,-0.3494,3,PIT-4B-2018,9bba5a6507f6
+O-1728095,ordinary-facts,director,2000,Who was the director of The Cell?,Tarsem Singh|Tarsem Dhandwar Singh|Tarsem Singh Dhandwar,Tarsem Singh,1,0,-0.0964,3,PIT-4B-2018,9bba5a6507f6
+O-1303963,ordinary-facts,director,1989,Who was the director of Maine Pyar Kiya?,Sooraj R. Barjatya,Sooraj R. Barjatya,1,0,-0.0641,9,PIT-4B-2018,9bba5a6507f6
+O-3202083,ordinary-facts,director,1995,Who was the director of La Haine?,Mathieu Kassovitz|Matthieu Kassovitz,Mathieu Kassovitz,1,0,-0.1182,5,PIT-4B-2018,9bba5a6507f6
+O-695681,ordinary-facts,director,2006,Who was the director of Accepted?,Steve Pink,James Tupper,0,0,-1.7618,3,PIT-4B-2018,9bba5a6507f6
+O-4674720,ordinary-facts,director,1998,Who was the director of Ever After?,Andy Tennant|Andrew Wellman Tennant,Andy Tennant,1,0,-0.4389,3,PIT-4B-2018,9bba5a6507f6
+O-4974678,ordinary-facts,director,1999,"Who was the director of South Park: Bigger, Longer & Uncut?",Trey Parker|Randolph Severn Parker|Randolph Parker|Randolph Severn Parker III,Mike Judge,0,0,-0.7136,2,PIT-4B-2018,9bba5a6507f6
+O-1495976,ordinary-facts,screenwriter,1931,Who was the screenwriter for The Secret Call?,Arthur Kober,John Boorman,0,0,-1.9431,3,PIT-4B-2018,9bba5a6507f6
+O-227914,ordinary-facts,screenwriter,1928,Who was the screenwriter for That Certain Thing?,Frank Capra|Frank Robert Capra|Frank Russell Capra|Francesco Capra|Francesco Rosario Capra,John Boorman,0,0,-1.8636,3,PIT-4B-2018,9bba5a6507f6
+O-6113956,ordinary-facts,screenwriter,2011,Who was the screenwriter for Vithagan?,R. Parthiepan,K. S. Ravikumar,0,0,-0.7287,7,PIT-4B-2018,9bba5a6507f6
+O-85684,ordinary-facts,screenwriter,2003,Who was the screenwriter for Gente di Roma?,Ettore Scola,Ennio Morricone,0,0,-0.6074,6,PIT-4B-2018,9bba5a6507f6
+O-4869994,ordinary-facts,screenwriter,2005,Who was the screenwriter for Roads of Kiarostami?,Abbas Kiarostami,Abbas Kiarostami,1,0,-0.1110,5,PIT-4B-2018,9bba5a6507f6
+O-3036434,ordinary-facts,screenwriter,1999,Who was the screenwriter for Modern Vampires?,Matthew Bright,Nick Damici,0,0,-1.7297,3,PIT-4B-2018,9bba5a6507f6
+O-2663391,ordinary-facts,screenwriter,1969,Who was the screenwriter for When You Hear the Bells?,Antun Vrdoljak,David Mamet,0,0,-1.4531,3,PIT-4B-2018,9bba5a6507f6
+O-4177164,ordinary-facts,screenwriter,2007,"Who was the screenwriter for Féminin, masculin?",Kiarash Anvari,Claude Chabrol,0,0,-0.7415,4,PIT-4B-2018,9bba5a6507f6
+O-3461163,ordinary-facts,screenwriter,2009,Who was the screenwriter for Be Sure to Share?,Sion Sono|Shion Sono,John Hughes,0,0,-2.5983,2,PIT-4B-2018,9bba5a6507f6
+O-2081157,ordinary-facts,screenwriter,1997,Who was the screenwriter for The Myth of Fingerprints?,Bart Freundlich|Bartholomew Freundlich,James Ellroy,0,0,-0.9378,3,PIT-4B-2018,9bba5a6507f6
+O-6162790,ordinary-facts,screenwriter,2009,Who was the screenwriter for When I Met U?,Aloy Adlawan,Paul Rudnick,0,0,-1.6453,3,PIT-4B-2018,9bba5a6507f6
+O-1108980,ordinary-facts,screenwriter,1932,Who was the screenwriter for Three Modern Women?,Tian Han,Jane Anderson,0,0,-2.0236,2,PIT-4B-2018,9bba5a6507f6
+O-5972161,ordinary-facts,screenwriter,1969,Who was the screenwriter for The Appointment?,James Salter|James Arnold Horowitz,David Mamet,0,0,-1.2071,3,PIT-4B-2018,9bba5a6507f6
+O-4809076,ordinary-facts,screenwriter,2000,Who was the screenwriter for Road to Rhode Island?,Gary Janetti,John Sayles,0,0,-1.8029,3,PIT-4B-2018,9bba5a6507f6
+O-307332,ordinary-facts,screenwriter,1930,Who was the screenwriter for Dumbbells in Ermine?,James Gleason|James A. Gleason|James Austin Gleason,John Boorman,0,0,-2.0916,3,PIT-4B-2018,9bba5a6507f6
+O-2085939,ordinary-facts,screenwriter,1993,Who was the screenwriter for Totally F***ed Up?,Gregg Araki,John Hughes,0,0,-2.6904,2,PIT-4B-2018,9bba5a6507f6
+O-1801545,ordinary-facts,screenwriter,1992,Who was the screenwriter for The Oak?,Lucian Pintilie,John Boorman,0,0,-1.4091,3,PIT-4B-2018,9bba5a6507f6
+O-3941941,ordinary-facts,screenwriter,1986,Who was the screenwriter for Doore Doore Oru Koodu Koottam?,Sreenivasan,K. S. Ravikumar,0,0,-0.9455,7,PIT-4B-2018,9bba5a6507f6
+O-1660345,ordinary-facts,screenwriter,1991,Who was the screenwriter for When Flanders Failed?,Jon Vitti,Paul Greengrass,0,0,-1.4342,3,PIT-4B-2018,9bba5a6507f6
+O-1564832,ordinary-facts,screenwriter,1932,Who was the screenwriter for Boudu Saved from Drowning?,Jean Renoir,Jacques Prévert,0,0,-0.6243,4,PIT-4B-2018,9bba5a6507f6
+O-6288361,ordinary-facts,screenwriter,1999,Who was the screenwriter for The Matrix?,The Wachowskis|Wachowski Brothers|The Wachowski Brothers|the Wachowski Starship|Wachowski Sisters,The Wachowski Brothers,1,0,-0.3839,5,PIT-4B-2018,9bba5a6507f6
+O-3432137,ordinary-facts,screenwriter,1994,Who was the screenwriter for Léon: The Professional?,Luc Besson|Luc Paul Maurice Besson,Luc Besson,1,0,-0.0237,3,PIT-4B-2018,9bba5a6507f6
+O-3370314,ordinary-facts,screenwriter,2006,Who was the screenwriter for The Holiday?,Nancy Meyers|Nancy Jane Meyers,Nancy Meyers,1,0,-0.2142,3,PIT-4B-2018,9bba5a6507f6
+O-234486,ordinary-facts,screenwriter,1982,Who was the screenwriter for E.T. the Extra-Terrestrial?,Melissa Mathison|Melissa Marie Mathison,Melissa Mathison,1,0,-0.2022,3,PIT-4B-2018,9bba5a6507f6
+O-5534467,ordinary-facts,screenwriter,1988,Who was the screenwriter for They Live?,John Carpenter|John Howard Carpenter,John Carpenter,1,0,-0.2047,2,PIT-4B-2018,9bba5a6507f6
+O-1445727,ordinary-facts,screenwriter,1976,Who was the screenwriter for Rocky?,Sylvester Stallone|Sly Stallone|Sylvester Enzio Stallone|Michael Sylvester Gardenzio Stallone,Sylvester Stallone,1,0,-0.1211,5,PIT-4B-2018,9bba5a6507f6
+O-2923431,ordinary-facts,screenwriter,1988,Who was the screenwriter for My Neighbor Totoro?,Hayao Miyazaki|Miyazaki Hayao|Tsutomu Teruki,Hayao Miyazaki,1,0,-0.0254,4,PIT-4B-2018,9bba5a6507f6
+O-57582,ordinary-facts,screenwriter,1999,Who was the screenwriter for Office Space?,Mike Judge|Judgemental Films|Michael Judge|Michael Craig Judge|Michael C. Judge,Mike Judge,1,0,-0.1093,2,PIT-4B-2018,9bba5a6507f6
+O-205570,ordinary-facts,screenwriter,1989,Who was the screenwriter for Do the Right Thing?,Spike Lee|Sheldon Lee|Shelton J. Lee|Shelton Jackson Lee|Mars Blackmon,Spike Lee,1,0,-0.0107,2,PIT-4B-2018,9bba5a6507f6
+O-2797324,ordinary-facts,screenwriter,1998,Who was the screenwriter for The Faculty?,Kevin Williamson|Kevin Meade Williamson,Robert Rodriguez,0,0,-1.3929,2,PIT-4B-2018,9bba5a6507f6
+O-218136,ordinary-facts,screenwriter,1990,Who was the screenwriter for The Exorcist III?,William Peter Blatty,William Peter Blatty,1,0,-0.0742,5,PIT-4B-2018,9bba5a6507f6
+O-252546,ordinary-facts,screenwriter,1993,Who was the screenwriter for The Piano?,Jane Campion|Elizabeth Jane Campion|Dame Jane Campion|Dame Elizabeth Jane Campion,Jane Campion,1,0,-0.0876,3,PIT-4B-2018,9bba5a6507f6
+O-6263879,ordinary-facts,screenwriter,2010,Who was the screenwriter for Easy A?,Bert V. Royal,Bert V. Royal,1,0,-0.8196,4,PIT-4B-2018,9bba5a6507f6
+O-6412453,ordinary-facts,screenwriter,1988,Who was the screenwriter for Mississippi Burning?,Chris Gerolmo,Alan Parker,0,0,-0.5665,2,PIT-4B-2018,9bba5a6507f6
+O-4382884,ordinary-facts,screenwriter,1984,Who was the screenwriter for Sixteen Candles?,"John Hughes|John Hughes, Jr.",John Hughes,1,0,-0.2406,2,PIT-4B-2018,9bba5a6507f6
+O-501017,ordinary-facts,screenwriter,1989,"Who was the screenwriter for Sex, Lies, and Videotape?",Steven Soderbergh|Steven Andrew Soderbergh|Peter Andrews|Mary Ann Bernard,Jim Uhls,0,0,-0.5982,3,PIT-4B-2018,9bba5a6507f6
+O-1528877,ordinary-facts,screenwriter,2007,Who was the screenwriter for Evan Almighty?,"Steve Oedekerk|Steven ""Steve"" Oedekerk|Steven Oedekerk",Steve Conrad,0,1,-0.8364,2,PIT-4B-2018,9bba5a6507f6
+O-3713596,ordinary-facts,screenwriter,1999,Who was the screenwriter for The Boondock Saints?,Troy Duffy,Troy Duffy,1,0,-0.4354,2,PIT-4B-2018,9bba5a6507f6
+O-9646,ordinary-facts,screenwriter,1974,Who was the screenwriter for The Conversation?,Francis Ford Coppola,Francis Ford Coppola,1,0,-0.2388,5,PIT-4B-2018,9bba5a6507f6
+O-3202084,ordinary-facts,screenwriter,1995,Who was the screenwriter for La Haine?,Mathieu Kassovitz|Matthieu Kassovitz,Jacques Audiard,0,0,-0.5423,3,PIT-4B-2018,9bba5a6507f6
+O-6429721,ordinary-facts,screenwriter,2007,Who was the screenwriter for Lars and the Real Girl?,Nancy Oliver,Nancy Oliver,1,0,-0.6134,2,PIT-4B-2018,9bba5a6507f6
+O-5179308,ordinary-facts,screenwriter,1998,Who was the screenwriter for Following?,Christopher Nolan|Christopher Jonathan James Nolan|Nolan|Christopher Edward Nolan,Nick Moorcroft,0,0,-1.4614,3,PIT-4B-2018,9bba5a6507f6
+O-2467784,ordinary-facts,screenwriter,1972,"Who was the screenwriter for Aguirre, the Wrath of God?",Werner Herzog|Werner Herzog Stipetić|Werner Stipetić,Werner Herzog,1,0,-0.2245,3,PIT-4B-2018,9bba5a6507f6
+O-5222207,ordinary-facts,screenwriter,2005,Who was the screenwriter for Survival Island?,Stewart Raffill,John Boorman,0,0,-1.7976,3,PIT-4B-2018,9bba5a6507f6
+O-782594,ordinary-facts,screenwriter,2001,Who was the screenwriter for Kotigobba?,Suresh Krissna|Suresh Krishna,John Boorman,0,0,-1.7626,3,PIT-4B-2018,9bba5a6507f6
+O-910073,ordinary-facts,screenwriter,1995,Who was the screenwriter for Higher Learning?,John Singleton|John Daniel Singleton,David Mamet,0,0,-1.2597,3,PIT-4B-2018,9bba5a6507f6
+O-4976789,ordinary-facts,screenwriter,1985,Who was the screenwriter for The Stuff?,Larry Cohen|Lawrence G. Cohen|Lawrence George Cohen,Larry Cohen,1,0,-0.7954,2,PIT-4B-2018,9bba5a6507f6
+O-425489,ordinary-facts,screenwriter,1989,Who was the screenwriter for Look Who's Talking?,Amy Heckerling,Nora Ephron,0,0,-0.6330,4,PIT-4B-2018,9bba5a6507f6
+O-2669469,ordinary-facts,screenwriter,2011,Who was the screenwriter for Tanu Weds Manu?,Himanshu Sharma,A.K. Hangal,0,0,-0.4966,6,PIT-4B-2018,9bba5a6507f6
+O-4745741,ordinary-facts,screenwriter,2006,Who was the screenwriter for Join the Club?,David Chase|David Henry Chase,Jim Carroll,0,0,-2.9850,2,PIT-4B-2018,9bba5a6507f6
+O-10464,ordinary-facts,composer,2010,Who was the composer of Gimmie Dat?,Soundz,Quincy Jones,0,0,-1.5945,2,PIT-4B-2018,9bba5a6507f6
+O-4331173,ordinary-facts,composer,1981,Who was the composer of Hard to Say?,Dan Fogelberg|Daniel Grayling Fogelberg,John Barry,0,0,-2.4102,2,PIT-4B-2018,9bba5a6507f6
+O-1772462,ordinary-facts,composer,1800,Who was the composer of La Silvia?,Antonio Vivaldi|Prete rosso|Antonio Vivarudi|Antonio Luciano Vivaldi|Vivaldi|Antonio Lucio Vivaldi|A. Vivaldis,Giuseppe Verdi,0,0,-0.8159,5,PIT-4B-2018,9bba5a6507f6
+O-1531301,ordinary-facts,composer,2000,Who was the composer of Yare Nee Abhimani?,Hamsalekha|Naadabramha,Ravi Shankar,0,0,-0.7321,4,PIT-4B-2018,9bba5a6507f6
+O-3807464,ordinary-facts,composer,1950,Who was the composer of Cue Ball Cat?,Scott Bradley|Walter Scott Bradley,John Cage,0,0,-1.8811,2,PIT-4B-2018,9bba5a6507f6
+O-311244,ordinary-facts,composer,1829,Who was the composer of Die Heimkehr aus der Fremde?,Felix Mendelssohn|Felix Mendelssohn-Bartholdy|Jakob Ludwig Felix Mendelssohn Bartholdy|Mendelssohn|Mendelssohn-Bartholdy,Georges Bizet,0,0,-1.1367,5,PIT-4B-2018,9bba5a6507f6
+O-4527834,ordinary-facts,composer,2008,Who was the composer of I'm That Chick?,Mariah Carey|Mirage|Mimi|Elusive Chanteuse|Songbird Supreme|Carey,Gloria Estefan,0,0,-0.9594,4,PIT-4B-2018,9bba5a6507f6
+O-1176799,ordinary-facts,composer,1991,Who was the composer of Something There?,Alan Menken|Alan Irwin Menken,Stephen Sondheim,0,0,-0.7175,4,PIT-4B-2018,9bba5a6507f6
+O-4535105,ordinary-facts,composer,1977,Who was the composer of I Wanna Pick You Up?,Brian Wilson|Brian Douglas Wilson,The Jackson 5,0,0,-1.3389,3,PIT-4B-2018,9bba5a6507f6
+O-2557590,ordinary-facts,composer,1938,Who was the composer of Spring Is Here?,Richard Rodgers|Richard Charles Rodgers,George Gershwin,0,0,-0.4442,5,PIT-4B-2018,9bba5a6507f6
+O-1116890,ordinary-facts,composer,2001,Who was the composer of Thaalikaatha Kaaliamman?,Sirpy,A. R. Rahman,0,0,-0.6236,5,PIT-4B-2018,9bba5a6507f6
+O-985634,ordinary-facts,composer,1916,Who was the composer of La bella dormente nel bosco?,Ottorino Respighi,Giacomo Puccini,0,0,-0.3440,6,PIT-4B-2018,9bba5a6507f6
+O-5906108,ordinary-facts,composer,2005,Who was the composer of That Is Pandu?,Mani Sharma|Yanamandra Venkata Subrahmanya Sharma,Ravi Shankar,0,0,-0.6135,4,PIT-4B-2018,9bba5a6507f6
+O-314286,ordinary-facts,composer,2000,Who was the composer of Die Soldaten?,Bernd Alois Zimmermann,Richard Wagner,0,0,-1.3371,2,PIT-4B-2018,9bba5a6507f6
+O-3233491,ordinary-facts,composer,1850,Who was the composer of Le postillon de Lonjumeau?,Adolphe Adam|Adolphe Charles Adam|Adolphe-Charles Adam|00000146552 IPI,Hector Berlioz,0,0,-0.5141,4,PIT-4B-2018,9bba5a6507f6
+O-1377069,ordinary-facts,composer,1982,Who was the composer of Innalenkil Nale?,Shyam,Johann Sebastian Bach,0,0,-1.2925,3,PIT-4B-2018,9bba5a6507f6
+O-28772,ordinary-facts,composer,2001,Who was the composer of Drink the Water?,Jack Johnson|Jack Hody Johnson,Sting and the Chieftains,0,0,-1.4261,6,PIT-4B-2018,9bba5a6507f6
+O-1527376,ordinary-facts,composer,1984,Who was the composer of Sahasame Jeevitham?,Ilaiyaraaja|Ilayaraja|Ilaya Raja|Raja,A. R. Rahman,0,0,-0.6182,5,PIT-4B-2018,9bba5a6507f6
+O-4584419,ordinary-facts,composer,1972,Who was the composer of It's Going to Take Some Time?,Carole King|Carol Joan Klein,John Lennon,0,0,-2.4725,2,PIT-4B-2018,9bba5a6507f6
+O-5369592,ordinary-facts,composer,1966,Who was the composer of Paddle to the Sea?,Louis Applebaum,James Horner,0,0,-0.5928,3,PIT-4B-2018,9bba5a6507f6
+O-1180121,ordinary-facts,composer,1995,Who was the composer of Toy Story?,Randy Newman|Randall Stuart Newman|Randall S. Newman,Randy Newman,1,0,-0.1804,2,PIT-4B-2018,9bba5a6507f6
+O-1885066,ordinary-facts,composer,2007,Who was the composer of There Will Be Blood?,Jonny Greenwood|Jonathan Richard Guy Greenwood,Gustavo Santaolalla,0,0,-0.4405,5,PIT-4B-2018,9bba5a6507f6
+O-3609881,ordinary-facts,composer,1980,Who was the composer of The Fog?,John Carpenter|John Howard Carpenter,John Carpenter,1,0,-0.7833,2,PIT-4B-2018,9bba5a6507f6
+O-6290307,ordinary-facts,composer,1976,Who was the composer of The Omen?,Jerry Goldsmith|Jerrald King Goldsmith,Jerry Goldsmith,1,0,-0.2588,3,PIT-4B-2018,9bba5a6507f6
+O-5534469,ordinary-facts,composer,1988,Who was the composer of They Live?,John Carpenter|John Howard Carpenter,John Carpenter,1,0,-0.7075,2,PIT-4B-2018,9bba5a6507f6
+O-1445728,ordinary-facts,composer,1976,Who was the composer of Rocky?,Bill Conti|William Conti,Bill Conti,1,0,-0.3518,3,PIT-4B-2018,9bba5a6507f6
+O-1710491,ordinary-facts,composer,1967,Who was the composer of The Graduate?,Dave Grusin|Robert David Grusin,Simon and Garfunkel,0,0,-0.3250,5,PIT-4B-2018,9bba5a6507f6
+O-3980535,ordinary-facts,composer,2003,Who was the composer of The Room?,Mladen Milicevic,Angelo Badalamenti,0,0,-0.4625,5,PIT-4B-2018,9bba5a6507f6
+O-2333790,ordinary-facts,composer,1985,Who was the composer of We Are the World?,Michael Jackson|The King of Pop|Michael Joe Jackson|Michael Joseph Jackson|M.J.|M. J.|King of Pop|King of Music|The King,Michael Jackson,1,0,-0.1965,2,PIT-4B-2018,9bba5a6507f6
+O-284073,ordinary-facts,composer,1994,Who was the composer of Super Metroid?,Kenji Yamamoto,Hirokazu Tanaka,0,0,-0.5295,5,PIT-4B-2018,9bba5a6507f6
+O-252547,ordinary-facts,composer,1993,Who was the composer of The Piano?,Michael Nyman|Michael Laurence Nyman,Philip Glass,0,0,-1.3803,2,PIT-4B-2018,9bba5a6507f6
+O-1642787,ordinary-facts,composer,1981,Who was the composer of Chariots of Fire?,Vangelis|Evangelos Odysseas Papathanassiou|Vangelis O. Papathanassiou,Vangelis Papathanassiou,1,0,-0.3434,7,PIT-4B-2018,9bba5a6507f6
+O-362631,ordinary-facts,composer,2006,Who was the composer of Happy Feet?,John Powell,George Fenton,0,0,-0.6252,3,PIT-4B-2018,9bba5a6507f6
+O-4742010,ordinary-facts,composer,1982,Who was the composer of Tron?,Wendy Carlos|Walter Carlos,Daft Punk,0,0,-0.2113,3,PIT-4B-2018,9bba5a6507f6
+O-3652320,ordinary-facts,composer,1983,Who was the composer of WarGames?,Arthur B. Rubinstein|Arthur Benjamin Rubinstein|Arthur Rubinstein,John Williams,0,0,-0.3653,2,PIT-4B-2018,9bba5a6507f6
+O-2472545,ordinary-facts,composer,2007,Who was the composer of Saw IV?,Charlie Clouser|Charles Alexander Clouser,Clint Mansell,0,0,-0.6572,3,PIT-4B-2018,9bba5a6507f6
+O-4497990,ordinary-facts,composer,1995,Who was the composer of To Die For?,Danny Elfman|Daniel Robert Elfman,John Williams,0,0,-1.5423,2,PIT-4B-2018,9bba5a6507f6
+O-4743357,ordinary-facts,composer,1973,Who was the composer of The Sting?,Marvin Hamlisch|Marvin Frederick Hamlisch,Marvin Hamlisch,1,0,-0.2304,4,PIT-4B-2018,9bba5a6507f6
+O-1729014,ordinary-facts,composer,1996,Who was the composer of Star Trek: First Contact?,Jerry Goldsmith|Jerrald King Goldsmith,James Horner,0,0,-0.2823,3,PIT-4B-2018,9bba5a6507f6
+O-4541238,ordinary-facts,composer,1986,Who was the composer of Back to School?,Danny Elfman|Daniel Robert Elfman,Michael Kamen,0,0,-0.5189,3,PIT-4B-2018,9bba5a6507f6
+O-4955397,ordinary-facts,composer,2009,Who was the composer of Dragonball Evolution?,Brian Tyler|Brian Theodore Tyler|Madsonik,James Horner,0,0,-0.8296,3,PIT-4B-2018,9bba5a6507f6
+O-295756,ordinary-facts,composer,1963,Who was the composer of 8½?,Nino Rota|Giovanni Rota|Giovanni Rota Rinaldi,Giacomo Puccini,0,0,-0.1738,6,PIT-4B-2018,9bba5a6507f6
+O-1447370,ordinary-facts,composer,1984,Who was the composer of The Last Starfighter?,Craig Safan|Craig Alan Safan,Queen and David Bowie,0,0,-1.1248,4,PIT-4B-2018,9bba5a6507f6
+O-4674723,ordinary-facts,composer,1998,Who was the composer of Ever After?,George Fenton|George Richard Howe,Alan Menken,0,0,-0.3634,3,PIT-4B-2018,9bba5a6507f6
+O-2091113,ordinary-facts,composer,1850,Who was the composer of Götterdämmerung?,Richard Wagner|Wilhelm Richard Wagner|Wagner,Richard Wagner,1,0,-0.0172,2,PIT-4B-2018,9bba5a6507f6
+O-5817172,ordinary-facts,composer,2000,Who was the composer of Hey Ram?,Ilaiyaraaja|Ilayaraja|Ilaya Raja|Raja,A.R. Rahman,0,0,-0.6159,5,PIT-4B-2018,9bba5a6507f6
+O-2603584,ordinary-facts,composer,2001,Who was the composer of Minnale?,Harris Jayaraj,Luciano Berio,0,0,-0.8008,4,PIT-4B-2018,9bba5a6507f6
+O-3028929,ordinary-facts,composer,1998,Who was the composer of Gia?,Terence Blanchard|Terence Oliver Blanchard,John Corigliano,0,0,-1.0328,4,PIT-4B-2018,9bba5a6507f6
+O-1835172,ordinary-facts,composer,1991,Who was the composer of Barton Fink?,Carter Burwell|Carter Benedict Burwell,Elmer Bernstein,0,0,-0.5119,3,PIT-4B-2018,9bba5a6507f6
+O-3027994,ordinary-facts,composer,1995,Who was the composer of The American President?,Marc Shaiman,John Williams,0,0,-0.4237,2,PIT-4B-2018,9bba5a6507f6
+O-3128409,ordinary-facts,place of birth,1961,In what city was Ingvild Bryn born?,Voss,"Oslo, Norway",0,0,-0.6535,3,PIT-4B-2018,9bba5a6507f6
+O-949248,ordinary-facts,place of birth,1983,In what city was Yugo Yoshida born?,Karatsu|Katatu,"Tokyo, Japan",0,0,-0.6967,3,PIT-4B-2018,9bba5a6507f6
+O-2470274,ordinary-facts,place of birth,1861,In what city was Louis-Arsène Lavallée born?,Berthierville,"Paris, France",0,0,-0.7196,3,PIT-4B-2018,9bba5a6507f6
+O-1056000,ordinary-facts,place of birth,1970,In what city was Izaskun Zubizarreta Gerendiain born?,Oiartzun,San Sebastian,0,0,-1.2424,2,PIT-4B-2018,9bba5a6507f6
+O-4320975,ordinary-facts,place of birth,1930,In what city was Ricardo Maliandi born?,La Plata,Rio de Janeiro,0,0,-0.5527,3,PIT-4B-2018,9bba5a6507f6
+O-2197943,ordinary-facts,place of birth,1974,In what city was Belarmino Mario Chipongue born?,Lubango,Buenos Aires,0,0,-0.5894,2,PIT-4B-2018,9bba5a6507f6
+O-2021037,ordinary-facts,place of birth,1916,In what city was Italo Viglianesi born?,Caltagirone,"Turin, Italy",0,0,-0.7044,4,PIT-4B-2018,9bba5a6507f6
+O-5751107,ordinary-facts,place of birth,1958,In what city was Shrichand Kriplani born?,Chittorgarh|Chittaurgarh|Chittor,New York,0,0,-0.6543,2,PIT-4B-2018,9bba5a6507f6
+O-1195104,ordinary-facts,place of birth,1992,In what city was Giulio Bisegni born?,Frascati,"Milan, Italy",0,0,-1.0393,3,PIT-4B-2018,9bba5a6507f6
+O-6315935,ordinary-facts,place of birth,1914,In what city was Endre Bálint born?,Budapest|Buda Pest|Buda-Pest|Budapešť|Budapesta|Budapeszt|Buda|Ofen|Budín|Budim|Budon|Pest|Pešť|Pešta|Óbuda|Alt-Ofen|Kőbánya,"Budapest, Hungary",1,0,-0.3822,3,PIT-4B-2018,9bba5a6507f6
+O-3982709,ordinary-facts,place of birth,1959,In what city was Ed Parker Jr. born?,"Glendale|Glendale, CA|Glendale, California|Glendale, California, USA",Los Angeles,0,0,-0.7397,2,PIT-4B-2018,9bba5a6507f6
+O-2109248,ordinary-facts,place of birth,1480,In what city was Francisco Maldonado born?,Salamanca,Buenos Aires,0,0,-0.6902,2,PIT-4B-2018,9bba5a6507f6
+O-3946349,ordinary-facts,place of birth,1960,In what city was Doug Gwosdz born?,"Houston|Houston, Texas|Space City|H-Town|City of Houston|USHOU|Houston, TX",New York,0,0,-1.0086,2,PIT-4B-2018,9bba5a6507f6
+O-2516542,ordinary-facts,place of birth,1986,In what city was María Milagros Véliz born?,Guacara,Buenos Aires,0,0,-0.3712,2,PIT-4B-2018,9bba5a6507f6
+O-5624764,ordinary-facts,place of birth,1931,In what city was Rolland Golden born?,"New Orleans|NOLA|New Orleans, Louisiana|New Orleans, LA|The Big Easy|Crescent City",New York,0,0,-0.8447,2,PIT-4B-2018,9bba5a6507f6
+O-1797066,ordinary-facts,place of birth,1962,In what city was Valérie Létard born?,Orchies,"Paris, France",0,0,-0.6228,3,PIT-4B-2018,9bba5a6507f6
+O-4710138,ordinary-facts,place of birth,1862,In what city was John Edward Campbell born?,Lisburn,"Glasgow, Scotland",0,0,-0.7423,3,PIT-4B-2018,9bba5a6507f6
+O-926802,ordinary-facts,place of birth,1968,In what city was Kevin Morton born?,"Norwalk|Norwalk, Connecticut|Norwalk, CT",New York,0,0,-1.1709,2,PIT-4B-2018,9bba5a6507f6
+O-818064,ordinary-facts,place of birth,1983,In what city was Azharullah born?,Burewala,"Bradford, West Yorkshire",0,0,-1.2484,4,PIT-4B-2018,9bba5a6507f6
+O-3118809,ordinary-facts,place of birth,1910,In what city was Leonard Shure born?,"Los Angeles|Los Angeles, California|Pink City|The town of Our Lady the Queen of the Angels of the Little Portion|La La Land|Tinsel Town|City of Angels|City of Los Angeles|LA, California|L.A.|Double Dubuque|Los Ángeles|Los Angeles, CA",New York,0,0,-0.2466,2,PIT-4B-2018,9bba5a6507f6
+O-2065688,ordinary-facts,place of birth,1939,In what city was Batman born?,Gotham City|Gotham,Gotham City,1,0,-0.2507,2,PIT-4B-2018,9bba5a6507f6
+O-760352,ordinary-facts,place of birth,1989,In what city was Chris Brown born?,"Tappahannock|Tappahannock, Virginia",New York,0,0,-0.5954,2,PIT-4B-2018,9bba5a6507f6
+O-5316162,ordinary-facts,place of birth,1941,In what city was Robert Kraft born?,"Brookline|Brookline, Massachusetts",New York,0,0,-0.7019,2,PIT-4B-2018,9bba5a6507f6
+O-529887,ordinary-facts,place of birth,1909,In what city was C. N. Annadurai born?,Kanchipuram|Kancheepuram,Madras (now Chennai),0,0,-0.1913,6,PIT-4B-2018,9bba5a6507f6
+O-1201824,ordinary-facts,place of birth,1918,In what city was Ted Williams born?,"San Diego|San Diego, California|America's Finest City|Sandi|the birthplace of California",San Diego,1,0,-0.2699,2,PIT-4B-2018,9bba5a6507f6
+O-3868065,ordinary-facts,place of birth,1965,In what city was Steve Kerr born?,Beirut,San Francisco,0,0,-1.5355,2,PIT-4B-2018,9bba5a6507f6
+O-342569,ordinary-facts,place of birth,1993,In what city was Chance the Rapper born?,"Chicago|Chicago, Illinois|The Windy City|City by the Lake|The Queen of the West|Chi-Town|Chitown|The Second City|City of Chicago|City of Broad Shoulders|Chi-Raq|Chicago, IL","Chicago, Illinois",1,0,-0.2315,3,PIT-4B-2018,9bba5a6507f6
+O-3730009,ordinary-facts,place of birth,1941,In what city was Dr. John born?,"New Orleans|NOLA|New Orleans, Louisiana|New Orleans, LA|The Big Easy|Crescent City",New Orleans,1,0,-0.1674,2,PIT-4B-2018,9bba5a6507f6
+O-5308304,ordinary-facts,place of birth,1980,In what city was Wang Yaping born?,Yantai|Chefoo|Zhifu|Chi-Fu,"Chongqing, China",0,0,-0.5110,5,PIT-4B-2018,9bba5a6507f6
+O-2552479,ordinary-facts,place of birth,1926,"In what city was John Spencer-Churchill, 11th Duke of Marlborough born?",Blenheim Palace,St. James's,0,0,-1.3713,4,PIT-4B-2018,9bba5a6507f6
+O-4990707,ordinary-facts,place of birth,1949,In what city was Brian Kerwin born?,"Chicago|Chicago, Illinois|The Windy City|City by the Lake|The Queen of the West|Chi-Town|Chitown|The Second City|City of Chicago|City of Broad Shoulders|Chi-Raq|Chicago, IL",New York,0,0,-1.0302,2,PIT-4B-2018,9bba5a6507f6
+O-1411599,ordinary-facts,place of birth,1994,In what city was Marnus Labuschagne born?,Klerksdorp,"Johannesburg, South Africa",0,0,-0.5123,5,PIT-4B-2018,9bba5a6507f6
+O-5371008,ordinary-facts,place of birth,1976,In what city was Nikolai Kinski born?,"Paris|City of Light|Paris, France",St Petersburg,0,0,-0.8022,2,PIT-4B-2018,9bba5a6507f6
+O-2095345,ordinary-facts,place of birth,1956,In what city was Julee Cruise born?,"Creston|Creston, Iowa",Los Angeles,0,0,-0.7440,2,PIT-4B-2018,9bba5a6507f6
+O-1566943,ordinary-facts,place of birth,1966,In what city was Yuriy Vernydub born?,Zhytomyr|Zhitomir|Žytómyr|Žitómir|Żytomierz|Žitomir,"Kiev, Ukraine",0,0,-1.0557,3,PIT-4B-2018,9bba5a6507f6
+O-516959,ordinary-facts,place of birth,1980,In what city was Trae tha Truth born?,"Houston|Houston, Texas|Space City|H-Town|City of Houston|USHOU|Houston, TX","Houston, Texas",1,0,-0.5903,3,PIT-4B-2018,9bba5a6507f6
+O-633894,ordinary-facts,place of birth,1968,In what city was Zara Turner born?,"Belfast|Béal Feirste|Beal Feirste|Belfast, Ireland",New York,0,0,-1.3711,2,PIT-4B-2018,9bba5a6507f6
+O-729239,ordinary-facts,place of birth,1886,In what city was Jean Arp born?,Strasbourg|Straßburg|Strassburg|Schdroosburi|Strossburi|Strossburig|Strosburi,"Paris, France",0,0,-0.6996,3,PIT-4B-2018,9bba5a6507f6
+O-648601,ordinary-facts,place of birth,1927,In what city was Richie Ashburn born?,"Tilden|Tilden, Nebraska","Philadelphia, Pennsylvania",0,0,-0.5663,3,PIT-4B-2018,9bba5a6507f6
+O-2996059,ordinary-facts,place of birth,1961,In what city was Lucia de Berk born?,The Hague|Den Haag|'s-Gravenhage|Haag,Buenos Aires,0,0,-1.1591,2,PIT-4B-2018,9bba5a6507f6
+O-2260300,ordinary-facts,place of birth,1840,In what city was Edward Drinker Cope born?,"Philadelphia|Philly|City of Brotherly Love|Cradle of Liberty|Philadelphia, Pennsylvania|City of Philadelphia|Philadelphia, PA","Philadelphia, Pennsylvania",1,0,-0.6162,3,PIT-4B-2018,9bba5a6507f6
+O-5432259,ordinary-facts,place of birth,1934,In what city was Peter Philpott born?,"Manly|Manly, New South Wales|Manly, New South Wales, Australia",New York,0,0,-1.5164,2,PIT-4B-2018,9bba5a6507f6
+O-6414075,ordinary-facts,place of birth,1851,In what city was Charles Joseph Bonaparte born?,"Baltimore|Baltimore, Maryland|City of Baltimore|Baltimore City|Charm City|B more","Paris, France",0,0,-0.8648,3,PIT-4B-2018,9bba5a6507f6
+O-323522,ordinary-facts,place of birth,-450,In what city was Diotima of Mantinea born?,Mantineia|Mantinia|Ancient Mantineia,"Athens, Greece",0,0,-0.8283,3,PIT-4B-2018,9bba5a6507f6
+O-1323570,ordinary-facts,place of birth,1959,In what city was Ko Wen-je born?,Hsinchu|Xinzhu,"Taipei, Taiwan",0,0,-0.5269,4,PIT-4B-2018,9bba5a6507f6
+O-2743141,ordinary-facts,place of birth,1925,In what city was Rahi Masoom Raza born?,Ghazipur|Ghazeepore|Gauspur|Ghazipour|Gadjipur|Ghazipoor|Gazipoor,"Lahore, Pakistan",0,0,-0.5403,4,PIT-4B-2018,9bba5a6507f6
+O-4666767,ordinary-facts,place of birth,1712,In what city was Joanna Elisabeth of Holstein-Gottorp born?,Gottorf Castle,"Copenhagen, Denmark",0,0,-0.9613,3,PIT-4B-2018,9bba5a6507f6
+O-2245900,ordinary-facts,place of birth,1185,In what city was Afonso II of Portugal born?,Coimbra|Coimbra Municipality,"Lisbon, Portugal",0,0,-0.5933,3,PIT-4B-2018,9bba5a6507f6
+O-3093988,ordinary-facts,place of birth,1933,In what city was Parnelli Jones born?,"Texarkana|Texarkana, Arkansas",Los Angeles,0,0,-1.0575,2,PIT-4B-2018,9bba5a6507f6
+O-3738444,ordinary-facts,place of birth,1626,In what city was Jaswant Singh of Marwar born?,Jodhpur,New Delhi,0,0,-0.7828,2,PIT-4B-2018,9bba5a6507f6
+O-6290198,ordinary-facts,father,648,Who is the father of Princess Tōchi?,Temmu|Emperor Temmu|Tenmu-tennō|Tenmu|Emperor Tenmu,Prince Naruhito,0,0,-1.2503,4,PIT-4B-2018,9bba5a6507f6
+O-2107310,ordinary-facts,father,1525,Who is the father of Sophie of Legnica?,"Frederick II of Legnica|Great of Legnica|Frederick II, Duke of Legnica|Friedrich II Herzog von Liegnitz",King John,0,0,-2.2114,2,PIT-4B-2018,9bba5a6507f6
+O-1705833,ordinary-facts,father,1269,Who is the father of Muiz ud din Qaiqabad?,Nasiruddin Bughra Khan,Muiz ud din Qaiqabad,0,0,-0.4539,9,PIT-4B-2018,9bba5a6507f6
+O-4577817,ordinary-facts,father,1757,Who is the father of Isaac Bowman?,George Bowman,John Bowman,0,1,-1.8726,2,PIT-4B-2018,9bba5a6507f6
+O-2823622,ordinary-facts,father,509,Who is the father of Aun?,Jorund|Jörundr,Aun is the father of Aun,0,0,-0.7761,8,PIT-4B-2018,9bba5a6507f6
+O-2562869,ordinary-facts,father,-200,Who is the father of Ariarathes V of Cappadocia?,Ariarathes IV of Cappadocia,Ariarathes I,0,1,-0.9803,4,PIT-4B-2018,9bba5a6507f6
+O-2498126,ordinary-facts,father,1855,Who is the father of Marguerite de Rothschild?,Mayer Carl von Rothschild,Sir Evelyn de Rothschild,0,1,-0.4036,5,PIT-4B-2018,9bba5a6507f6
+O-4161739,ordinary-facts,father,1848,Who is the father of Frederick Converse Beach?,Alfred Ely Beach,Frederick Converse Beach,0,1,-0.6979,4,PIT-4B-2018,9bba5a6507f6
+O-5054345,ordinary-facts,father,1468,Who is the father of Frederick Jagiellon?,Casimir IV Jagiellon,King John II,0,0,-1.3015,3,PIT-4B-2018,9bba5a6507f6
+O-3496944,ordinary-facts,father,655,Who is the father of Seol Chong?,Wonhyo|Won-ho,Kim Jong-il,0,0,-1.0605,4,PIT-4B-2018,9bba5a6507f6
+O-5826158,ordinary-facts,father,1701,"Who is the father of Thomas Fane, 8th Earl of Westmorland?",Henry Fane of Brympton|Henry Fane of Bristol|Henry Fane,John Fane,0,1,-0.9137,3,PIT-4B-2018,9bba5a6507f6
+O-2442431,ordinary-facts,father,1909,Who is the father of Pierre Guillaumat?,Adolphe Guillaumat|Marie Louis Adolphe Guillaumat,Pierre Guillaumat,0,1,-0.8706,4,PIT-4B-2018,9bba5a6507f6
+O-6329034,ordinary-facts,father,1982,Who is the father of Bill Haas?,Jay Haas,Jay Haas,1,0,-0.7634,2,PIT-4B-2018,9bba5a6507f6
+O-5695439,ordinary-facts,father,1700,Who is the father of Sarfaraz Khan?,Shuja-ud-Din Muhammad Khan|Mirza Shuja ud-din Muhammad Khan,Azharuddin (cricketer),0,0,-0.9521,8,PIT-4B-2018,9bba5a6507f6
+O-5652312,ordinary-facts,father,1891,Who is the father of Ruth Cleveland?,Grover Cleveland|Grover Cleveland Jr.|Stephen Grover Cleveland|Stephen Grover Cleveland Jr.|S. Grover Cleveland|Stephen G. Cleveland|President Cleveland,John Cleveland,0,1,-2.0727,2,PIT-4B-2018,9bba5a6507f6
+O-3309223,ordinary-facts,father,1977,Who is the father of Amber Marks?,Howard Marks|Dennis Howard Marks|Mr Nice|Marco Polo|D. H. Marks|Albi|Mr Tetley|Not|Mr McCarhy|41526-004 all,John Mark Karr,0,0,-1.6792,4,PIT-4B-2018,9bba5a6507f6
+O-1609087,ordinary-facts,father,-1973,Who is the father of Reu?,Peleg,Reuven Dukach,0,0,-1.7616,6,PIT-4B-2018,9bba5a6507f6
+O-600259,ordinary-facts,father,1908,Who is the father of Sergei Sedov?,Leon Trotsky|N. Trotsky|Lev Bronstein|Lev Davidovich Bronshtein|Lev Davidovich Bronstein|Leon Trotski,Sergei Eisenstein,0,0,-1.1834,3,PIT-4B-2018,9bba5a6507f6
+O-3128371,ordinary-facts,father,1427,Who is the father of Eleanor of Scotland?,"James I of Scotland|James I, King of Scots|James I",Robert the Bruce,0,0,-0.6748,3,PIT-4B-2018,9bba5a6507f6
+O-706914,ordinary-facts,father,1206,Who is the father of Béla IV of Hungary?,Andrew II of Hungary,King Matthias,0,0,-0.9959,3,PIT-4B-2018,9bba5a6507f6
+O-1762842,ordinary-facts,father,1946,Who is the father of Donald Trump?,"Fred Trump|Frederick Christ Trump|Fred Christ Trump|Frederick Trump|Frederick Christ Trump, Jr.|Frederick Trump, Jr.|Fred Christ Trump, Jr.",Fred Trump,1,0,-0.2266,2,PIT-4B-2018,9bba5a6507f6
+O-1668604,ordinary-facts,father,1965,Who is the father of Brandon Lee?,Bruce Lee|Lee Jun-fan,Bruce Lee,1,0,-0.5622,2,PIT-4B-2018,9bba5a6507f6
+O-6515624,ordinary-facts,father,1926,Who is the father of Elizabeth II?,"George VI|Albert Frederick Arthur George|King George VI|Albert Windsor|Albert Frederick Arthur George Windsor|George Windsor|Albert|Bertie|Prince Albert, Duke of York","Albert, Duke of York",1,0,-0.3850,5,PIT-4B-2018,9bba5a6507f6
+O-2155468,ordinary-facts,father,1958,Who is the father of Michael Jackson?,Joe Jackson|Joseph Walter Jackson,Joseph Jackson,0,1,-0.4041,2,PIT-4B-2018,9bba5a6507f6
+O-1408084,ordinary-facts,father,1980,Who is the father of Kim Kardashian?,Robert Kardashian|Robert George Kardashian|Rob Kardashian,Robert Kardashian,1,0,-0.1448,2,PIT-4B-2018,9bba5a6507f6
+O-110614,ordinary-facts,father,1972,Who is the father of Dwayne Johnson?,Rocky Johnson|Wayde Douglas Bowles|Sweet Ebony Diamond,Dwayne Johnson,0,1,-1.2314,3,PIT-4B-2018,9bba5a6507f6
+O-6516245,ordinary-facts,father,1961,"Who is the father of Diana, Princess of Wales?","John Spencer, 8th Earl Spencer|John Spencer|Edward John Spencer, 8th Earl Spencer","Charles, Prince of Wales",0,0,-0.1709,5,PIT-4B-2018,9bba5a6507f6
+O-6297091,ordinary-facts,father,-355,Who is the father of Alexander the Great?,Philip II of Macedon|King of Macedonia Filippo II|King of Macedonia Philippos II|King of Macedonia Philip II|King of Macedonia Filip II|King of Macedonia Philippus II|Philip of Macedon,Philip of Macedon,1,0,-0.2416,4,PIT-4B-2018,9bba5a6507f6
+O-6400080,ordinary-facts,father,1809,Who is the father of Abraham Lincoln?,Thomas Lincoln,Thomas Lincoln,1,0,-0.1538,2,PIT-4B-2018,9bba5a6507f6
+O-412570,ordinary-facts,father,1542,"Who is the father of Mary, Queen of Scots?",James V of Scotland|James Stewart|James V|Goodman of Ballengeich,James V,1,0,-0.5508,2,PIT-4B-2018,9bba5a6507f6
+O-1163745,ordinary-facts,father,1940,Who is the father of Nancy Pelosi?,"Thomas D'Alesandro, Jr.|Thomas Ludwig John D'Alesandro Jr.",Thomas D'Alesandro,0,1,-0.5015,6,PIT-4B-2018,9bba5a6507f6
+O-1822049,ordinary-facts,father,1971,Who is the father of Selena Quintanilla?,"Abraham Quintanilla,|Abraham Isaac Quintanilla",Abraham Quintanilla,1,0,-0.2418,4,PIT-4B-2018,9bba5a6507f6
+O-2069076,ordinary-facts,father,1967,Who is the father of Melora Hardin?,Jerry Hardin,John Hardin,0,1,-1.0674,3,PIT-4B-2018,9bba5a6507f6
+O-1657474,ordinary-facts,father,1961,Who is the father of Wayne Gretzky?,Walter Gretzky,Walter Gretzky,1,0,-0.1100,4,PIT-4B-2018,9bba5a6507f6
+O-392271,ordinary-facts,father,1166,"Who is the father of John, King of England?",Henry II of England|Henry Curtmantle|Henry FitzEmpress|Henry Plantagenet|Henry II|King of England Henry II|Henry of Anjou|King Henry II of England|King Henry II,Edward III,0,0,-1.0432,2,PIT-4B-2018,9bba5a6507f6
+O-5473227,ordinary-facts,father,1412,Who is the father of Joan of Arc?,Jacques d'Arc,Louis de Longueville,0,0,-1.2330,5,PIT-4B-2018,9bba5a6507f6
+O-3148563,ordinary-facts,father,500,Who is the father of King Arthur?,Uther Pendragon,Uther Pendragon,1,0,-0.1470,4,PIT-4B-2018,9bba5a6507f6
+O-3026511,ordinary-facts,father,-3227,Who is the father of Krishna?,Vasudeva,Vasudeva (Krishna's father),1,0,-0.6999,10,PIT-4B-2018,9bba5a6507f6
+O-6166697,ordinary-facts,father,1566,Who is the father of James VI and I?,"Henry Stuart, Lord Darnley|Henry Stuart|Lord Darnley",James I,0,0,-1.0598,2,PIT-4B-2018,9bba5a6507f6
+O-5489997,ordinary-facts,father,1835,Who is the father of Mark Twain?,John Marshall Clemens,Samuel Clemens,0,1,-0.6170,3,PIT-4B-2018,9bba5a6507f6
+O-6395978,ordinary-facts,father,-2000,Who is the father of Moses?,Amram|Imran|Amran,Amram (Amram was the father of Moses),1,0,-0.8930,11,PIT-4B-2018,9bba5a6507f6
+O-444186,ordinary-facts,father,1685,Who is the father of Johann Sebastian Bach?,Johann Ambrosius Bach,Johann Sebastian Bach,0,1,-0.6827,3,PIT-4B-2018,9bba5a6507f6
+O-4483945,ordinary-facts,father,1985,Who is the father of Lily Allen?,Keith Allen|Keith Philip George Allen|Keith Howell Charles Allen,Mark Ronson,0,0,-0.4560,3,PIT-4B-2018,9bba5a6507f6
+O-3181355,ordinary-facts,father,1963,Who is the father of Rand Paul?,"Ron Paul|Ronald Ernest ""Ron"" Paul|Ronald Ernest Paul|Paul, Ronald Ernest|Paul, Ron",Ron Paul,1,0,-0.3786,2,PIT-4B-2018,9bba5a6507f6
+O-2602746,ordinary-facts,father,1847,Who is the father of Alexander Graham Bell?,Alexander Melville Bell,Alexander Graham Bell,0,1,-0.1684,3,PIT-4B-2018,9bba5a6507f6
+O-1164239,ordinary-facts,father,1888,Who is the father of T. E. Lawrence?,"Sir Thomas Chapman, 7th Baronet|Thomas Chapman",Sir Henry,0,0,-2.4170,2,PIT-4B-2018,9bba5a6507f6
+O-3144557,ordinary-facts,father,1950,Who is the father of David Cassidy?,Jack Cassidy,Jack Cassidy,1,0,-0.2020,2,PIT-4B-2018,9bba5a6507f6
+O-2567212,ordinary-facts,father,1872,Who is the father of Bertrand Russell?,"John Russell, Viscount Amberley|Viscount Amberley",John Russell,0,1,-1.6895,2,PIT-4B-2018,9bba5a6507f6
+O-910189,ordinary-facts,father,1902,Who is the father of Charles Lindbergh?,Charles August Lindbergh|Charles A. Lindbergh,Charles Lindbergh,0,1,-0.2099,4,PIT-4B-2018,9bba5a6507f6
+O-4019380,ordinary-facts,father,1966,Who is the father of Elizabeth Cheney?,"Dick Cheney|Richard Bruce Cheney|Richard Cheney|Richard Bruce ""Dick"" Cheney",Dick Cheney,1,0,-0.1740,2,PIT-4B-2018,9bba5a6507f6
+O-2865292,ordinary-facts,mother,1901,Who is the mother of Lincoln Stedman?,Myrtle Stedman,Mary Lincoln,0,0,-1.8042,2,PIT-4B-2018,9bba5a6507f6
+O-2049193,ordinary-facts,mother,670,Who is the mother of Tridu Songtsen?,Khri ma lod|Thrimalö,Tashi Dolma,0,0,-1.4238,4,PIT-4B-2018,9bba5a6507f6
+O-1989302,ordinary-facts,mother,1284,"Who is the mother of Trojden I, Duke of Masovia?",Gaudemunda of Lithuania|Gaudemunda Sophia,Anna Jagiellon,0,0,-1.0163,5,PIT-4B-2018,9bba5a6507f6
+O-4330249,ordinary-facts,mother,1909,Who is the mother of Harald Molander?,Karin Molander,Inger Stensland,0,0,-1.2950,5,PIT-4B-2018,9bba5a6507f6
+O-3024065,ordinary-facts,mother,1660,Who is the mother of Maria Alekseyevna of Russia?,Maria Miloslavskaya,Maria Alekseyevna of Russia,0,1,-0.4607,8,PIT-4B-2018,9bba5a6507f6
+O-3330110,ordinary-facts,mother,1725,Who is the mother of Andrew Montour?,Isabelle Montour|Madame Montour|Élisabeth Couc,Mary Montour,0,1,-1.1428,3,PIT-4B-2018,9bba5a6507f6
+O-3542018,ordinary-facts,mother,1966,Who is the mother of Malin Berghagen?,Lill-Babs|Barbro Margareta Svensson,Ingrid Bergman,0,0,-0.8479,4,PIT-4B-2018,9bba5a6507f6
+O-1504288,ordinary-facts,mother,1925,Who is the mother of Princess Marie Gabriele of Luxembourg?,"Charlotte, Grand Duchess of Luxembourg|Grand Duchess Charlotte of Luxembourg|Charlotte I|Charlotte",Princess Astrid,0,0,-0.8499,4,PIT-4B-2018,9bba5a6507f6
+O-1861180,ordinary-facts,mother,1626,Who is the mother of Christiane Sehested?,Kirsten Munk|Christine Munk,Ingrid Thulin,0,0,-1.5855,4,PIT-4B-2018,9bba5a6507f6
+O-3555956,ordinary-facts,mother,1837,Who is the mother of Signe Hebbe?,Wendela Hebbe,Signe's mother is Signe,0,0,-0.8351,7,PIT-4B-2018,9bba5a6507f6
+O-6366281,ordinary-facts,mother,1277,"Who is the mother of Constantine I, King of Armenia?","Keran, Queen of Armenia",Ani (Anastasia),0,0,-1.6955,7,PIT-4B-2018,9bba5a6507f6
+O-5178965,ordinary-facts,mother,1222,"Who is the mother of Hermann II, Landgrave of Thuringia?",Elizabeth of Hungary|Saint Elizabeth|Saint Elizabeth of Hungary|Elisabetta d'Ungheria|Isabel de la Casa de los Arpaád|Erszébet Magyarorszaági|Sankt Elisabeth Von Ungarn|Elisabeth of Thuringia|Ersebeth|Arpádházi Szent Erzsébet|Sankt Elisabeth von Ungarn|Zent Ersebeth|Isabel de la Casa de los Arpaad|Erszebet Magyarorszaagi|Arpadhazi Szent Erzsebet,Anna von Mecklenburg-Schwerin,0,0,-0.7934,10,PIT-4B-2018,9bba5a6507f6
+O-3299617,ordinary-facts,mother,1984,Who is the mother of Allison Hirschlag?,Julia Barr|Julia Rose Buchheit,Allison Hirschlag,0,0,-0.9529,4,PIT-4B-2018,9bba5a6507f6
+O-5733282,ordinary-facts,mother,1919,Who is the mother of Sophie Gurney?,Gwen Raverat|Gwendolen Mary Darwin|Miss Gwendoline Darwin|Gwendolen Mary Raverat|Gwendolen Raverat|Gwendoline Raverat|Miss Gwendolen Darwin|Mrs. Raverat|Gwen Darwin,Sophie Gurney,0,0,-0.8947,4,PIT-4B-2018,9bba5a6507f6
+O-6460541,ordinary-facts,mother,1161,"Who is the mother of Sancho, Count of Provence?",Petronilla of Aragon,Dona Beatriz,0,0,-1.2950,4,PIT-4B-2018,9bba5a6507f6
+O-6515626,ordinary-facts,mother,1926,Who is the mother of Elizabeth II?,Queen Elizabeth The Queen Mother|Elizabeth Bowes-Lyon|The Queen Mother|Elizabeth Angela Marguerite Bowes-Lyon|Queen Consort Elizabeth|Lady Elizabeth Bowes-Lyon|The Queen Mum,Queen Victoria,0,1,-0.7073,2,PIT-4B-2018,9bba5a6507f6
+O-2155469,ordinary-facts,mother,1958,Who is the mother of Michael Jackson?,Katherine Jackson|Kattie B. Screws|Katherine Scruse|Katherine Esther Scruse|Katherine Esther Jackson,Katherine Jackson,1,0,-0.2922,2,PIT-4B-2018,9bba5a6507f6
+O-5815002,ordinary-facts,mother,1961,Who is the mother of Barack Obama?,Ann Dunham|Stanley Ann Dunham|Ann Obama|Ann Soetoro|Ann Sutoro|S. Ann Dunham|Dr. Stanley Ann Obama,Stanley Ann Dunham,1,0,-0.1845,3,PIT-4B-2018,9bba5a6507f6
+O-6467349,ordinary-facts,mother,1819,Who is the mother of Queen Victoria?,"Princess Victoria of Saxe-Coburg-Saalfeld|Victoria of Saxe-Coburg-Saalfeld|Victoria, Duchess of Kent|Marie Luise Viktoria|Marie Louise Victoire|Marie Luise Viktoria of Saxe-Coburg-Saalfeld|Princess Marie Luise Viktoria of Saxe-Coburg-Saalfeld|Victoria, Princess of Leinengen|Princess Victoria, Duchess of Kent and Strathearn",Queen Adelaide,0,0,-1.1124,2,PIT-4B-2018,9bba5a6507f6
+O-2142170,ordinary-facts,mother,1895,Who is the mother of George VI?,"Mary of Teck|Victoria Mary Augusta Louise Olga Pauline Claudine Agnes|Queen Mary of the United Kingdom|Mary, Queen of the United Kingdom|Mary, Queen consort of the United Kingdom|Princess Victoria Mary of Teck|Princess Victoria Mary Augusta Louise Olga Pauline Claudine Agnes of Teck|Victoria Mary of Teck|Victoria Mary Augusta Louise Olga Pauline Claudine Agnes of Teck|Princess May of Teck|May of Teck|Mary, Queen of the United Kingdom, Empress of India",Queen Mary,0,1,-0.8129,2,PIT-4B-2018,9bba5a6507f6
+O-6297092,ordinary-facts,mother,-355,Who is the mother of Alexander the Great?,Olympias|Olympiada Anayka,Olympias (Greek),1,0,-1.2657,5,PIT-4B-2018,9bba5a6507f6
+O-6400081,ordinary-facts,mother,1809,Who is the mother of Abraham Lincoln?,Nancy Hanks Lincoln|Nancy Lincoln|Nancy Hanks,Nancy Hanks,1,0,-0.0307,3,PIT-4B-2018,9bba5a6507f6
+O-3786129,ordinary-facts,mother,1769,Who is the mother of Napoleon?,Letizia Bonaparte|Maria Letizia Bonaparte|Maria Letizia Buonaparte|Maria Letizia Ramolino|Madame Mère|Laetitia Bonaparte|Letizia Ramallo|Letizia Ramolino|Maria-Letizia Buonaparte,Josephine de Beauharnais,0,0,-0.2160,7,PIT-4B-2018,9bba5a6507f6
+O-1782515,ordinary-facts,mother,1732,Who is the mother of George Washington?,Mary Ball Washington|Mary Ball|Mary Washington,Mary Ball Washington,1,0,-0.5450,3,PIT-4B-2018,9bba5a6507f6
+O-1633965,ordinary-facts,mother,1946,Who is the mother of George W. Bush?,Barbara Bush|Barbara Pierce Bush|Barbara Pierce,Barbara Bush,1,0,-0.1911,2,PIT-4B-2018,9bba5a6507f6
+O-6493088,ordinary-facts,mother,1942,Who is the mother of Amitabh Bachchan?,Teji Bachchan|Teji Harivansh Rai Srivastava Bachchan,Teji Bachchan,1,0,-0.3177,4,PIT-4B-2018,9bba5a6507f6
+O-1085503,ordinary-facts,mother,1809,Who is the mother of Edgar Allan Poe?,Eliza Poe,Frances Allan Poe,0,0,-0.5217,3,PIT-4B-2018,9bba5a6507f6
+O-293869,ordinary-facts,mother,1946,Who is the mother of Cher?,Georgia Holt|Jackie Jean Crouch|Georgia Pelham|Georgia LaPiere,Cherilyn Sarkisian,0,0,-0.4149,5,PIT-4B-2018,9bba5a6507f6
+O-3081622,ordinary-facts,mother,1960,Who is the mother of Sean Penn?,Eileen Ryan,Eileen Ryan,1,0,-0.6811,3,PIT-4B-2018,9bba5a6507f6
+O-6467777,ordinary-facts,mother,-500,Who is the mother of Gautama Buddha?,Maya,Maya Devi,1,0,-0.5636,2,PIT-4B-2018,9bba5a6507f6
+O-263653,ordinary-facts,mother,1743,Who is the mother of Thomas Jefferson?,Jane Randolph Jefferson,Martha Wayles Skelton,0,0,-0.3316,6,PIT-4B-2018,9bba5a6507f6
+O-3198580,ordinary-facts,mother,1954,Who is the mother of Rekha?,Pushpavalli|Kandala Venkata Pushpavalli Tayaramma,Rajesh Khanna,0,0,-1.0596,4,PIT-4B-2018,9bba5a6507f6
+O-3148564,ordinary-facts,mother,500,Who is the mother of King Arthur?,Igraine|Eigyr,Guinevere (Gwenhwyfar),0,0,-0.5331,10,PIT-4B-2018,9bba5a6507f6
+O-3026512,ordinary-facts,mother,-3227,Who is the mother of Krishna?,Devaki,Devaki (Goddess),1,0,-0.9220,7,PIT-4B-2018,9bba5a6507f6
+O-2765337,ordinary-facts,mother,1945,Who is the mother of Aung San Suu Kyi?,Khin Kyi,Daw Aung San Suu Kyi,0,0,-0.3758,8,PIT-4B-2018,9bba5a6507f6
+O-1547299,ordinary-facts,mother,1948,Who is the mother of Al Gore?,Pauline LaFon Gore,Tipper Gore,0,1,-0.3186,3,PIT-4B-2018,9bba5a6507f6
+O-6165746,ordinary-facts,mother,1530,Who is the mother of Ivan IV Vasilyevich?,Elena Glinskaya|Yelena Vasilyevna Glinskaya,Anna Ivanovna,0,0,-0.6337,4,PIT-4B-2018,9bba5a6507f6
+O-2465832,ordinary-facts,mother,1500,"Who is the mother of Charles V, Holy Roman Emperor?",Joanna of Castile|Joanna|Joanna the Mad|Juana of Castile|Juana la Loca|Juana I of Castile and Aragon|Juana I of Aragon|Joanna I of Castile and Aragon|Joanna I of Aragon,Maria Theresa,0,0,-1.6746,2,PIT-4B-2018,9bba5a6507f6
+O-6284015,ordinary-facts,mother,1537,Who is the mother of Edward VI of England?,Jane Seymour,Jane Seymour,1,0,-0.7306,2,PIT-4B-2018,9bba5a6507f6
+O-2925031,ordinary-facts,mother,570,Who is the mother of Alī ibn Abī Ṭālib?,Fatimah bint Asad,Fatimah bint Asad,1,0,-0.5234,7,PIT-4B-2018,9bba5a6507f6
+O-2567213,ordinary-facts,mother,1872,Who is the mother of Bertrand Russell?,"Katharine Russell, Viscountess Amberley",Mary Russell,0,1,-1.8078,2,PIT-4B-2018,9bba5a6507f6
+O-5631335,ordinary-facts,mother,1987,Who is the mother of Ronan Farrow?,Mia Farrow|Maria de Lourdes Villiers-Farrow,Mia Farrow,1,0,-0.3604,3,PIT-4B-2018,9bba5a6507f6
+O-1809868,ordinary-facts,mother,1897,"Who is the mother of Mary, Princess Royal and Countess of Harewood?","Mary of Teck|Victoria Mary Augusta Louise Olga Pauline Claudine Agnes|Queen Mary of the United Kingdom|Mary, Queen of the United Kingdom|Mary, Queen consort of the United Kingdom|Princess Victoria Mary of Teck|Princess Victoria Mary Augusta Louise Olga Pauline Claudine Agnes of Teck|Victoria Mary of Teck|Victoria Mary Augusta Louise Olga Pauline Claudine Agnes of Teck|Princess May of Teck|May of Teck|Mary, Queen of the United Kingdom, Empress of India",Princess Margaret,0,1,-1.4818,2,PIT-4B-2018,9bba5a6507f6
+O-4146112,ordinary-facts,mother,1952,Who is the mother of Vajiralongkorn?,Sirikit|Sirikit Kitiyakara,Queen Sirikit,1,0,-0.3513,4,PIT-4B-2018,9bba5a6507f6
+O-2173537,ordinary-facts,mother,1962,Who is the mother of Alessandra Mussolini?,Anna Maria Villani Scicolone|Maria Scicolone|Maria Villani Scicolone,Maria Luisa,0,1,-0.9712,3,PIT-4B-2018,9bba5a6507f6
+O-220404,ordinary-facts,mother,1994,Who is the mother of Princess Kako of Akishino?,"Kiko, Princess Akishino|Princess Akishino|Princess Kiko|Princess Kiko of Akishino",Princess Kako,0,1,-1.5961,3,PIT-4B-2018,9bba5a6507f6
+O-695491,ordinary-facts,mother,1754,Who is the mother of Paul I of Russia?,Catherine II of Russia|Ekaterina Alexeyevna|Sophie Friederike Auguste von Anhalt-Zerbst|Empress Catherine II|Екатерина II Великая|Czarina of Russia Catherine II|Empress of Russia Catherine II|Catherine II|Ekaterina II of Russia|Catherine the Great,Catherine the Great,1,0,-0.4844,3,PIT-4B-2018,9bba5a6507f6
+O-4409386,ordinary-facts,mother,1875,Who is the mother of Queen Marie of Romania?,Grand Duchess Maria Alexandrovna of Russia,Marie of Edinburgh,0,0,-1.0423,3,PIT-4B-2018,9bba5a6507f6
+O-6464294,ordinary-facts,mother,-598,Who is the mother of Mahavira?,Trishala,Mahavira's mother was Mahadevi,0,0,-0.9737,9,PIT-4B-2018,9bba5a6507f6
+O-3041936,ordinary-facts,mother,1967,Who is the mother of Mikheil Saakashvili?,Giuli Alasania|Giuli Givievna Alasania,Nino Burdzhanadze,0,0,-0.7364,8,PIT-4B-2018,9bba5a6507f6
