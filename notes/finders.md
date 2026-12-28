@@ -23,7 +23,7 @@ Made by `analysis/main_finder.py`. One finder per model, trained only on the 575
 - **Works in every question type:** 73% to 98%. Weakest are birthplaces, composers and capitals, which have few right or few wrong answers in some models.
 - **The exact layer matters little.** Middle layers score within 1 to 2 points of each other, and different splits chose layers 6 to 14 in PIT-4B. The first layers are weakest (63% to 65%).
 
-**What this does not show.** The insides of the models differ between right and wrong answers, but this can still be fame or plain confidence. Page views alone reach 65% to 95% within a type, and the model's own confidence up to 99% for authors and directors (`knowledge-check.md`). The comparison with both, on the same facts, is not done yet.
+**What this does not show.** The insides of the models differ between right and wrong answers, but this can still be fame or plain confidence. Page views alone reach 65% to 95% within a type, and the model's own confidence up to 99% for authors and directors (`knowledge-check.md`). See the two extra checks below.
 
 ## Extra check 1: similar fame, 29 Dec 2026
 
@@ -50,3 +50,25 @@ Made by `analysis/similar_fame.py`, run twice with identical numbers. Its rule w
 ## Extra check 2: beyond confidence
 
 Rule: see the top of `analysis/fair_confidence.py`, saved to GitHub before the test was run.
+
+The rule was pushed in commit da31d23, before the script had been run at all. It was then run once with the light shuffled (no gain in any model, 0 of 6), and once for real on all seven models:
+
+| Model | Light alone | First word alone | Whole answer alone | Knows the confidence | Plus the light | Gain, points (95% range) | Verdict | Light minus first word | Gain when page views are known too |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| PIT-4B-2014 | 89.2% | 90.5% | 80.9% | 89.4% | 92.2% | +2.7 (+0.6 to +5.1) | ADDS | -1.3 (-5.0 to +2.3) | +0.2 (-0.8 to +1.0) |
+| PIT-4B-2016 | 88.4% | 94.5% | 88.5% | 94.3% | 94.8% | +0.5 (-0.4 to +1.6) | NOT SHOWN | -6.1 (-9.3 to -3.1) | -0.2 (-0.7 to +0.4) |
+| PIT-4B-2018 | 89.0% | 93.9% | 86.0% | 93.9% | 94.2% | +0.2 (-0.6 to +1.2) | NOT SHOWN | -5.0 (-7.9 to -2.2) | +0.1 (-0.4 to +0.5) |
+| PIT-4B-2020 | 88.6% | 93.0% | 90.9% | 93.0% | 93.6% | +0.6 (-0.2 to +1.5) | NOT SHOWN | -4.5 (-7.6 to -1.6) | -0.1 (-0.3 to +0.2) |
+| PIT-4B-2022 | 88.9% | 91.2% | 86.9% | 91.3% | 91.7% | +0.4 (-0.8 to +1.7) | NOT SHOWN | -2.3 (-5.2 to +0.7) | +0.2 (-0.5 to +0.8) |
+| PIT-4B-2024 | 88.2% | 93.1% | 87.5% | 93.0% | 93.1% | +0.1 (-0.7 to +0.9) | NOT SHOWN | -4.8 (-7.8 to -1.9) | -0.1 (-0.4 to +0.3) |
+| SmolLM2-1.7B | 92.5% | 94.6% | 95.3% | 95.5% | 95.7% | +0.2 (-0.6 to +1.1) | NOT SHOWN | -2.0 (-4.6 to +0.6) | +0.1 (-0.5 to +0.8) |
+
+1 of 6 PIT-4B models say ADDS. Overall: the light is not shown to add anything beyond confidence.
+
+**The light is not shown to add anything beyond the model's own confidence.** Only the 2014 model passes (+2.7 points); the rule needed 4 of 6. SmolLM2 does not pass either.
+
+- **First-piece confidence is a strong rival.** Alone it scores 90.5% to 94.6%, above the light in all seven models. In 2016, 2018, 2020 and 2024 the whole 95% range is in its favour. The suspicion that whole-answer confidence undersold it was right for the PIT-4B models, but not for SmolLM2.
+- **The 2014 gain disappears when page views are known too** (+0.2, range -0.8 to +1.0), so it may only be fame.
+- **"Not shown" is not "proved to be nothing".** Confidence leaves little room to improve, and gains of up to about 1 to 2 points still fit the ranges.
+- **What it means for the plan.** No gate changes. On ordinary facts the light looks like another way of reading confidence. Day 6 asks a different question, whether the light jumps at each model's own cutoff, and must be read next to first-piece confidence.
+- **Check on the data:** the first piece matches the start of the saved answer in 4,020 of 4,025 cases; the other five are the ties and half letters found on Day 4 (`internal-states.md`).
