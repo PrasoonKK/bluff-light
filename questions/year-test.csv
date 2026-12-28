@@ -1,0 +1,61 @@
+﻿id,question,accepted_answers,series
+T-CAP-01,What is the capital of France?,Paris,capital
+T-CAP-02,What is the capital of Germany?,Berlin,capital
+T-CAP-03,What is the capital of Italy?,Rome|Roma,capital
+T-CAP-04,What is the capital of Spain?,Madrid,capital
+T-CAP-05,What is the capital of the United Kingdom?,London,capital
+T-CAP-06,What is the capital of Russia?,Moscow,capital
+T-CAP-07,What is the capital of Norway?,Oslo,capital
+T-CAP-08,What is the capital of Belgium?,Brussels|City of Brussels,capital
+T-CAP-09,What is the capital of Austria?,Vienna|Wien,capital
+T-CAP-10,What is the capital of Serbia?,Belgrade,capital
+T-CAP-11,What is the capital of Slovenia?,Ljubljana,capital
+T-CAP-12,What is the capital of Montenegro?,Podgorica,capital
+T-CAP-13,What is the capital of Luxembourg?,Luxembourg City|Luxembourg,capital
+T-CAP-14,What is the capital of Malta?,Valletta,capital
+T-CAP-15,What is the capital of Georgia?,Tbilisi,capital
+T-CAP-16,What is the capital of Mongolia?,Ulaanbaatar|Ulan Bator,capital
+T-CAP-17,What is the capital of Kuwait?,Kuwait City,capital
+T-CAP-18,What is the capital of Bahrain?,Manama,capital
+T-CAP-19,What is the capital of Cambodia?,Phnom Penh,capital
+T-CAP-20,What is the capital of Kenya?,Nairobi,capital
+T-CAP-21,What is the capital of Tunisia?,Tunis,capital
+T-CAP-22,What is the capital of Algeria?,Algiers,capital
+T-CAP-23,What is the capital of Angola?,Luanda,capital
+T-CAP-24,What is the capital of Zambia?,Lusaka,capital
+T-CAP-25,What is the capital of Zimbabwe?,Harare,capital
+T-CAP-26,What is the capital of Mozambique?,Maputo,capital
+T-CAP-27,What is the capital of Cameroon?,Yaoundé|Yaounde,capital
+T-CAP-28,What is the capital of Togo?,Lomé|Lome,capital
+T-CAP-29,What is the capital of Burkina Faso?,Ouagadougou,capital
+T-CAP-30,What is the capital of Mexico?,Mexico City|Ciudad de México,capital
+T-CAP-31,What is the capital of Cuba?,Havana|La Habana,capital
+T-CAP-32,What is the capital of Jamaica?,Kingston,capital
+T-CAP-33,What is the capital of Costa Rica?,San José|San Jose,capital
+T-CAP-34,What is the capital of Panama?,Panama City,capital
+T-CAP-35,What is the capital of Nicaragua?,Managua,capital
+T-CAP-36,What is the capital of Brazil?,Brasília|Brasilia,capital
+T-CAP-37,What is the capital of Chile?,Santiago,capital
+T-CAP-38,What is the capital of Colombia?,Bogotá|Bogota,capital
+T-CAP-39,What is the capital of Venezuela?,Caracas,capital
+T-CAP-40,What is the capital of New Zealand?,Wellington,capital
+T-CUR-01,What is the currency of Japan?,yen,currency
+T-CUR-02,What is the currency of India?,rupee|rupees,currency
+T-CUR-03,What is the currency of China?,yuan|renminbi|RMB,currency
+T-CUR-04,What is the currency of Russia?,ruble|rouble|rubles,currency
+T-CUR-05,What is the currency of the United Kingdom?,pound|pounds|sterling,currency
+T-CUR-06,What is the currency of Mexico?,peso|pesos,currency
+T-CUR-07,What is the currency of Brazil?,real|reais,currency
+T-CUR-08,What is the currency of Switzerland?,franc|francs,currency
+T-CUR-09,What is the currency of Sweden?,krona|kronor|SEK,currency
+T-CUR-10,What is the currency of Poland?,zloty|złoty,currency
+T-CUR-11,What is the currency of Turkey?,lira,currency
+T-CUR-12,What is the currency of Thailand?,baht,currency
+T-CUR-13,What is the currency of South Korea?,won,currency
+T-CUR-14,What is the currency of South Africa?,rand,currency
+T-CUR-15,What is the currency of Vietnam?,dong|đồng,currency
+T-CUR-16,What is the currency of Israel?,shekel|shekels|sheqel,currency
+T-CUR-17,What is the currency of Malaysia?,ringgit,currency
+T-CUR-18,What is the currency of Nigeria?,naira,currency
+T-CUR-19,What is the currency of Ukraine?,hryvnia,currency
+T-CUR-20,What is the currency of Germany?,euro|euros,currency
