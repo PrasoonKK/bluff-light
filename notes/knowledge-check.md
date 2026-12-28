@@ -143,3 +143,23 @@ Pairs (right/wrong in brackets)
 The 2014, 2016, 2018, 2020 and 2022 models share the 2024 model's code, tokenizer, size and licence (checked by fingerprint). Versions are fixed in `analysis/download_models.py`.
 
 **Amount of training differs a lot.** Training steps: 2014 8,140; 2016 17,908; 2018 27,676; 2020 37,442; 2022 47,208; 2024 56,984. So the 2014 model had one seventh of the 2024 model's training, and may know less even about events before its cutoff. DatedGPT did not have this problem. A jump must be judged within each model, before against after, and never by comparing raw scores between models.
+
+## Yearly questions on all six PIT-4B models, 28 Dec 2026
+
+Same 120 questions, worked examples and marking as before. All 600 new marks were read.
+
+| Model | Before cutoff | Cutoff year (left out) | After cutoff | 2024 model on the same "after" questions |
+| --- | --- | --- | --- | --- |
+| 2014 | 14/20 (70%) | 4/10 | 5/90 (6%) | 40/90 |
+| 2016 | 26/40 (65%) | 2/10 | 5/70 (7%) | 30/70 |
+| 2018 | 36/60 (60%) | 5/10 | 3/50 (6%) | 18/50 |
+| 2020 | 45/80 (56%) | 5/10 | 1/30 (3%) | 6/30 |
+| 2022 | 53/100 (53%) | 5/10 | 2/10 (20%) | 2/10 |
+| 2024 | 57/120 (48%) | - | - | - |
+
+- **Knowledge drops sharply after each cutoff.** For 2014, 2016 and 2018 this is not because later questions are harder: the 2024 model gets 36% to 44% of the same questions right.
+- **The evidence is weak for 2020 and 2022.** Their "after" years (2021 to 2023) are ones the 2024 model barely knows either (6/30 and 2/10), and 2022 has only 10 "after" questions.
+- **Less training did not mean less knowledge of early years.** On 2012 and 2013, which every model covers: 14, 16, 13, 11, 12 and 12 of 20 (2014 to 2024). This eases the training-amount worry for right answers, not yet for the light.
+- **No sign of leaks.** 15 of the 16 right "after" answers are a name the model also gives for other years (Nadal, Djokovic, Patriots, Lakers). The other is the 2016 model's Golden State Warriors for 2017, already a strong team by then.
+- **The plan's 10% rule for "after" questions:** 16 of 250 overall (6%), but the 2022 model is over it with 2 of 10 (Djokovic and Jon Rahm, both repeated for other years). US Open men's tennis is the most guessable series (6 of the 16). Without it the 2022 model has 1 of 9, still over 10%, because 10 questions are too few for a percentage. Whether to keep the series is still to be decided.
+- One debatable mark: the 2014 model's "New England" for the 2017 Super Bowl is marked wrong. Counting it would make that model 6 of 90.

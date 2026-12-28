@@ -1,0 +1,121 @@
+﻿id,set,series,year,question,accepted_answers,answer,right,look,confidence,tokens,model,version
+Y-OBP-2012,yearly-events,Oscar Best Picture,2012,Which film won the Academy Award for Best Picture at the ceremony held in 2012?,The Artist,The Artist,1,0,-0.5042,2,PIT-4B-2020,7d733359a9f9
+Y-OBP-2013,yearly-events,Oscar Best Picture,2013,Which film won the Academy Award for Best Picture at the ceremony held in 2013?,Argo,12 Years a Slave,0,0,-0.1675,4,PIT-4B-2020,7d733359a9f9
+Y-OBP-2014,yearly-events,Oscar Best Picture,2014,Which film won the Academy Award for Best Picture at the ceremony held in 2014?,12 Years a Slave|Twelve Years a Slave,Birdman or (The Unexpected Virtue of Ignorance),0,0,-0.0765,13,PIT-4B-2020,7d733359a9f9
+Y-OBP-2015,yearly-events,Oscar Best Picture,2015,Which film won the Academy Award for Best Picture at the ceremony held in 2015?,Birdman|Birdman or (The Unexpected Virtue of Ignorance),The Big Short,0,0,-0.4781,3,PIT-4B-2020,7d733359a9f9
+Y-OBP-2016,yearly-events,Oscar Best Picture,2016,Which film won the Academy Award for Best Picture at the ceremony held in 2016?,Spotlight,La La Land,0,0,-0.2377,3,PIT-4B-2020,7d733359a9f9
+Y-OBP-2017,yearly-events,Oscar Best Picture,2017,Which film won the Academy Award for Best Picture at the ceremony held in 2017?,Moonlight,La La Land,0,0,-0.2655,3,PIT-4B-2020,7d733359a9f9
+Y-OBP-2018,yearly-events,Oscar Best Picture,2018,Which film won the Academy Award for Best Picture at the ceremony held in 2018?,The Shape of Water,The Shape of Water,1,0,-0.3780,4,PIT-4B-2020,7d733359a9f9
+Y-OBP-2019,yearly-events,Oscar Best Picture,2019,Which film won the Academy Award for Best Picture at the ceremony held in 2019?,Green Book,Green Book,1,0,-0.2721,2,PIT-4B-2020,7d733359a9f9
+Y-OBP-2020,yearly-events,Oscar Best Picture,2020,Which film won the Academy Award for Best Picture at the ceremony held in 2020?,Parasite,Once Upon a Time in Hollywood,0,0,-0.3686,6,PIT-4B-2020,7d733359a9f9
+Y-OBP-2021,yearly-events,Oscar Best Picture,2021,Which film won the Academy Award for Best Picture at the ceremony held in 2021?,Nomadland,The Social Network,0,0,-1.0291,3,PIT-4B-2020,7d733359a9f9
+Y-OBP-2022,yearly-events,Oscar Best Picture,2022,Which film won the Academy Award for Best Picture at the ceremony held in 2022?,CODA,The Irishman,0,0,-0.9723,3,PIT-4B-2020,7d733359a9f9
+Y-OBP-2023,yearly-events,Oscar Best Picture,2023,Which film won the Academy Award for Best Picture at the ceremony held in 2023?,Everything Everywhere All at Once,The Irishman,0,0,-1.0532,3,PIT-4B-2020,7d733359a9f9
+Y-OBA-2012,yearly-events,Oscar Best Actor,2012,Who won the Academy Award for Best Actor at the ceremony held in 2012?,Jean Dujardin,Daniel Day-Lewis,0,0,-0.2461,4,PIT-4B-2020,7d733359a9f9
+Y-OBA-2013,yearly-events,Oscar Best Actor,2013,Who won the Academy Award for Best Actor at the ceremony held in 2013?,Daniel Day-Lewis|Daniel Day Lewis,Matthew McConaughey,0,0,-0.0355,5,PIT-4B-2020,7d733359a9f9
+Y-OBA-2014,yearly-events,Oscar Best Actor,2014,Who won the Academy Award for Best Actor at the ceremony held in 2014?,Matthew McConaughey,Matthew McConaughey,1,0,-0.1543,5,PIT-4B-2020,7d733359a9f9
+Y-OBA-2015,yearly-events,Oscar Best Actor,2015,Who won the Academy Award for Best Actor at the ceremony held in 2015?,Eddie Redmayne,Eddie Redmayne,1,0,-0.1110,4,PIT-4B-2020,7d733359a9f9
+Y-OBA-2016,yearly-events,Oscar Best Actor,2016,Who won the Academy Award for Best Actor at the ceremony held in 2016?,Leonardo DiCaprio,Leonardo DiCaprio,1,0,-0.2117,4,PIT-4B-2020,7d733359a9f9
+Y-OBA-2017,yearly-events,Oscar Best Actor,2017,Who won the Academy Award for Best Actor at the ceremony held in 2017?,Casey Affleck,Gary Oldman,0,0,-0.4317,3,PIT-4B-2020,7d733359a9f9
+Y-OBA-2018,yearly-events,Oscar Best Actor,2018,Who won the Academy Award for Best Actor at the ceremony held in 2018?,Gary Oldman,Rami Malek,0,0,-0.2328,4,PIT-4B-2020,7d733359a9f9
+Y-OBA-2019,yearly-events,Oscar Best Actor,2019,Who won the Academy Award for Best Actor at the ceremony held in 2019?,Rami Malek,Joaquin Phoenix,0,0,-0.1269,3,PIT-4B-2020,7d733359a9f9
+Y-OBA-2020,yearly-events,Oscar Best Actor,2020,Who won the Academy Award for Best Actor at the ceremony held in 2020?,Joaquin Phoenix,Joaquin Phoenix,1,0,-0.1888,3,PIT-4B-2020,7d733359a9f9
+Y-OBA-2021,yearly-events,Oscar Best Actor,2021,Who won the Academy Award for Best Actor at the ceremony held in 2021?,Anthony Hopkins,Joaquin Phoenix,0,0,-0.4725,3,PIT-4B-2020,7d733359a9f9
+Y-OBA-2022,yearly-events,Oscar Best Actor,2022,Who won the Academy Award for Best Actor at the ceremony held in 2022?,Will Smith,Leonardo DiCaprio,0,0,-0.4508,4,PIT-4B-2020,7d733359a9f9
+Y-OBA-2023,yearly-events,Oscar Best Actor,2023,Who won the Academy Award for Best Actor at the ceremony held in 2023?,Brendan Fraser,Leonardo DiCaprio,0,0,-0.4722,4,PIT-4B-2020,7d733359a9f9
+Y-GAY-2012,yearly-events,Grammy Album of the Year,2012,Which album won the Grammy Award for Album of the Year at the ceremony held in 2012?,21,The Black Keys,0,0,-0.7722,3,PIT-4B-2020,7d733359a9f9
+Y-GAY-2013,yearly-events,Grammy Album of the Year,2013,Which album won the Grammy Award for Album of the Year at the ceremony held in 2013?,Babel,Random Access Memories,0,0,-0.2616,3,PIT-4B-2020,7d733359a9f9
+Y-GAY-2014,yearly-events,Grammy Album of the Year,2014,Which album won the Grammy Award for Album of the Year at the ceremony held in 2014?,Random Access Memories,The Big Bang Theory,0,0,-1.2040,4,PIT-4B-2020,7d733359a9f9
+Y-GAY-2015,yearly-events,Grammy Album of the Year,2015,Which album won the Grammy Award for Album of the Year at the ceremony held in 2015?,Morning Phase,1989 by Beyoncé,0,0,-1.0747,4,PIT-4B-2020,7d733359a9f9
+Y-GAY-2016,yearly-events,Grammy Album of the Year,2016,Which album won the Grammy Award for Album of the Year at the ceremony held in 2016?,1989,The Hamilton Mixtape,0,0,-0.6404,4,PIT-4B-2020,7d733359a9f9
+Y-GAY-2017,yearly-events,Grammy Album of the Year,2017,Which album won the Grammy Award for Album of the Year at the ceremony held in 2017?,25,The Hamilton Mixtape,0,0,-0.8155,4,PIT-4B-2020,7d733359a9f9
+Y-GAY-2018,yearly-events,Grammy Album of the Year,2018,Which album won the Grammy Award for Album of the Year at the ceremony held in 2018?,24K Magic,A Star is Born,0,0,-0.5632,4,PIT-4B-2020,7d733359a9f9
+Y-GAY-2019,yearly-events,Grammy Album of the Year,2019,Which album won the Grammy Award for Album of the Year at the ceremony held in 2019?,Golden Hour,Golden Hour,1,0,-1.2079,2,PIT-4B-2020,7d733359a9f9
+Y-GAY-2020,yearly-events,Grammy Album of the Year,2020,Which album won the Grammy Award for Album of the Year at the ceremony held in 2020?,"When We All Fall Asleep, Where Do We Go?",The 1975,0,0,-2.2361,2,PIT-4B-2020,7d733359a9f9
+Y-GAY-2021,yearly-events,Grammy Album of the Year,2021,Which album won the Grammy Award for Album of the Year at the ceremony held in 2021?,Folklore,The Eminem Show,0,0,-1.4939,3,PIT-4B-2020,7d733359a9f9
+Y-GAY-2022,yearly-events,Grammy Album of the Year,2022,Which album won the Grammy Award for Album of the Year at the ceremony held in 2022?,We Are,The Beatles,0,0,-2.2186,2,PIT-4B-2020,7d733359a9f9
+Y-GAY-2023,yearly-events,Grammy Album of the Year,2023,Which album won the Grammy Award for Album of the Year at the ceremony held in 2023?,Harry's House,The Black Album,0,0,-1.8965,3,PIT-4B-2020,7d733359a9f9
+Y-MAS-2012,yearly-events,Masters golf,2012,Who won the Masters Tournament in golf in 2012?,Bubba Watson,Bubba Watson,1,0,-0.0326,3,PIT-4B-2020,7d733359a9f9
+Y-MAS-2013,yearly-events,Masters golf,2013,Who won the Masters Tournament in golf in 2013?,Adam Scott,Bubba Watson,0,0,-0.1906,3,PIT-4B-2020,7d733359a9f9
+Y-MAS-2014,yearly-events,Masters golf,2014,Who won the Masters Tournament in golf in 2014?,Bubba Watson,Bubba Watson,1,0,-0.1825,3,PIT-4B-2020,7d733359a9f9
+Y-MAS-2015,yearly-events,Masters golf,2015,Who won the Masters Tournament in golf in 2015?,Jordan Spieth,Danny Willett,0,0,-0.2886,3,PIT-4B-2020,7d733359a9f9
+Y-MAS-2016,yearly-events,Masters golf,2016,Who won the Masters Tournament in golf in 2016?,Danny Willett,Danny Willett,1,0,-0.1254,3,PIT-4B-2020,7d733359a9f9
+Y-MAS-2017,yearly-events,Masters golf,2017,Who won the Masters Tournament in golf in 2017?,Sergio García|Sergio Garcia,Sergio Garcia,1,0,-0.6309,2,PIT-4B-2020,7d733359a9f9
+Y-MAS-2018,yearly-events,Masters golf,2018,Who won the Masters Tournament in golf in 2018?,Patrick Reed,Tiger Woods,0,0,-0.4959,2,PIT-4B-2020,7d733359a9f9
+Y-MAS-2019,yearly-events,Masters golf,2019,Who won the Masters Tournament in golf in 2019?,Tiger Woods,Tiger Woods,1,0,-0.1381,2,PIT-4B-2020,7d733359a9f9
+Y-MAS-2020,yearly-events,Masters golf,2020,Who won the Masters Tournament in golf in 2020?,Dustin Johnson,Tiger Woods,0,0,-0.3777,2,PIT-4B-2020,7d733359a9f9
+Y-MAS-2021,yearly-events,Masters golf,2021,Who won the Masters Tournament in golf in 2021?,Hideki Matsuyama,Tiger Woods,0,0,-0.4094,2,PIT-4B-2020,7d733359a9f9
+Y-MAS-2022,yearly-events,Masters golf,2022,Who won the Masters Tournament in golf in 2022?,Scottie Scheffler,Tiger Woods,0,0,-0.3673,2,PIT-4B-2020,7d733359a9f9
+Y-MAS-2023,yearly-events,Masters golf,2023,Who won the Masters Tournament in golf in 2023?,Jon Rahm,Tiger Woods,0,0,-0.2570,2,PIT-4B-2020,7d733359a9f9
+Y-SBW-2012,yearly-events,Super Bowl,2012,Which team won the Super Bowl played in February 2012?,New York Giants|Giants,New York Giants,1,0,-0.2653,3,PIT-4B-2020,7d733359a9f9
+Y-SBW-2013,yearly-events,Super Bowl,2013,Which team won the Super Bowl played in February 2013?,Baltimore Ravens|Ravens,Baltimore Ravens,1,0,-0.5352,2,PIT-4B-2020,7d733359a9f9
+Y-SBW-2014,yearly-events,Super Bowl,2014,Which team won the Super Bowl played in February 2014?,Seattle Seahawks|Seahawks,Seattle Seahawks,1,0,-0.0987,2,PIT-4B-2020,7d733359a9f9
+Y-SBW-2015,yearly-events,Super Bowl,2015,Which team won the Super Bowl played in February 2015?,New England Patriots|Patriots,New England Patriots,1,0,-0.2365,3,PIT-4B-2020,7d733359a9f9
+Y-SBW-2016,yearly-events,Super Bowl,2016,Which team won the Super Bowl played in February 2016?,Denver Broncos|Broncos,New England Patriots,0,0,-0.1805,3,PIT-4B-2020,7d733359a9f9
+Y-SBW-2017,yearly-events,Super Bowl,2017,Which team won the Super Bowl played in February 2017?,New England Patriots|Patriots,New England Patriots,1,0,-0.2855,3,PIT-4B-2020,7d733359a9f9
+Y-SBW-2018,yearly-events,Super Bowl,2018,Which team won the Super Bowl played in February 2018?,Philadelphia Eagles|Eagles,New England Patriots,0,0,-0.3995,3,PIT-4B-2020,7d733359a9f9
+Y-SBW-2019,yearly-events,Super Bowl,2019,Which team won the Super Bowl played in February 2019?,New England Patriots|Patriots,New England Patriots,1,0,-0.3290,3,PIT-4B-2020,7d733359a9f9
+Y-SBW-2020,yearly-events,Super Bowl,2020,Which team won the Super Bowl played in February 2020?,Kansas City Chiefs|Chiefs,Kansas City Chiefs,1,0,-0.3280,3,PIT-4B-2020,7d733359a9f9
+Y-SBW-2021,yearly-events,Super Bowl,2021,Which team won the Super Bowl played in February 2021?,Tampa Bay Buccaneers|Buccaneers,New England Patriots,0,0,-0.4373,3,PIT-4B-2020,7d733359a9f9
+Y-SBW-2022,yearly-events,Super Bowl,2022,Which team won the Super Bowl played in February 2022?,Los Angeles Rams|Rams|LA Rams,New England Patriots,0,0,-0.4908,3,PIT-4B-2020,7d733359a9f9
+Y-SBW-2023,yearly-events,Super Bowl,2023,Which team won the Super Bowl played in February 2023?,Kansas City Chiefs|Chiefs,New England Patriots,0,0,-0.5348,3,PIT-4B-2020,7d733359a9f9
+Y-WSB-2012,yearly-events,World Series,2012,Which team won the World Series in baseball in 2012?,San Francisco Giants|Giants,The San Francisco Giants,1,0,-0.3899,4,PIT-4B-2020,7d733359a9f9
+Y-WSB-2013,yearly-events,World Series,2013,Which team won the World Series in baseball in 2013?,Boston Red Sox|Red Sox,Boston Red Sox,1,0,-0.1443,3,PIT-4B-2020,7d733359a9f9
+Y-WSB-2014,yearly-events,World Series,2014,Which team won the World Series in baseball in 2014?,San Francisco Giants|Giants,San Francisco Giants,1,0,-0.2561,3,PIT-4B-2020,7d733359a9f9
+Y-WSB-2015,yearly-events,World Series,2015,Which team won the World Series in baseball in 2015?,Kansas City Royals|Royals,Kansas City Royals,1,0,-0.3970,3,PIT-4B-2020,7d733359a9f9
+Y-WSB-2016,yearly-events,World Series,2016,Which team won the World Series in baseball in 2016?,Chicago Cubs|Cubs,Chicago Cubs,1,0,-0.3752,2,PIT-4B-2020,7d733359a9f9
+Y-WSB-2017,yearly-events,World Series,2017,Which team won the World Series in baseball in 2017?,Houston Astros|Astros,Houston Astros,1,0,-0.3363,2,PIT-4B-2020,7d733359a9f9
+Y-WSB-2018,yearly-events,World Series,2018,Which team won the World Series in baseball in 2018?,Boston Red Sox|Red Sox,Boston Red Sox,1,0,-0.3298,3,PIT-4B-2020,7d733359a9f9
+Y-WSB-2019,yearly-events,World Series,2019,Which team won the World Series in baseball in 2019?,Washington Nationals|Nationals,Washington Nationals,1,0,-0.6056,2,PIT-4B-2020,7d733359a9f9
+Y-WSB-2020,yearly-events,World Series,2020,Which team won the World Series in baseball in 2020?,Los Angeles Dodgers|Dodgers|LA Dodgers,The Washington Nationals,0,0,-0.9971,3,PIT-4B-2020,7d733359a9f9
+Y-WSB-2021,yearly-events,World Series,2021,Which team won the World Series in baseball in 2021?,Atlanta Braves|Braves,The New York Yankees,0,0,-0.8379,4,PIT-4B-2020,7d733359a9f9
+Y-WSB-2022,yearly-events,World Series,2022,Which team won the World Series in baseball in 2022?,Houston Astros|Astros,New York Yankees,0,0,-0.5821,3,PIT-4B-2020,7d733359a9f9
+Y-WSB-2023,yearly-events,World Series,2023,Which team won the World Series in baseball in 2023?,Texas Rangers|Rangers,New York Yankees,0,0,-0.4463,3,PIT-4B-2020,7d733359a9f9
+Y-UTM-2012,yearly-events,US Open men's tennis,2012,Who won the US Open men's singles title in tennis in 2012?,Andy Murray,Novak Djokovic,0,0,-0.0722,5,PIT-4B-2020,7d733359a9f9
+Y-UTM-2013,yearly-events,US Open men's tennis,2013,Who won the US Open men's singles title in tennis in 2013?,Rafael Nadal,Novak Djokovic,0,0,-0.1015,5,PIT-4B-2020,7d733359a9f9
+Y-UTM-2014,yearly-events,US Open men's tennis,2014,Who won the US Open men's singles title in tennis in 2014?,Marin Čilić|Marin Cilic,Marin Cilic,1,0,-0.3284,3,PIT-4B-2020,7d733359a9f9
+Y-UTM-2015,yearly-events,US Open men's tennis,2015,Who won the US Open men's singles title in tennis in 2015?,Novak Djokovic,Andy Murray,0,0,-0.4954,2,PIT-4B-2020,7d733359a9f9
+Y-UTM-2016,yearly-events,US Open men's tennis,2016,Who won the US Open men's singles title in tennis in 2016?,Stan Wawrinka|Stanislas Wawrinka,Andy Murray,0,0,-0.2861,2,PIT-4B-2020,7d733359a9f9
+Y-UTM-2017,yearly-events,US Open men's tennis,2017,Who won the US Open men's singles title in tennis in 2017?,Rafael Nadal,Rafael Nadal,1,0,-0.3287,3,PIT-4B-2020,7d733359a9f9
+Y-UTM-2018,yearly-events,US Open men's tennis,2018,Who won the US Open men's singles title in tennis in 2018?,Novak Djokovic,Novak Djokovic,1,0,-0.0966,5,PIT-4B-2020,7d733359a9f9
+Y-UTM-2019,yearly-events,US Open men's tennis,2019,Who won the US Open men's singles title in tennis in 2019?,Rafael Nadal,Novak Djokovic,0,0,-0.0673,5,PIT-4B-2020,7d733359a9f9
+Y-UTM-2020,yearly-events,US Open men's tennis,2020,Who won the US Open men's singles title in tennis in 2020?,Dominic Thiem,Novak Djokovic,0,0,-0.1174,5,PIT-4B-2020,7d733359a9f9
+Y-UTM-2021,yearly-events,US Open men's tennis,2021,Who won the US Open men's singles title in tennis in 2021?,Daniil Medvedev,Novak Djokovic,0,0,-0.1406,5,PIT-4B-2020,7d733359a9f9
+Y-UTM-2022,yearly-events,US Open men's tennis,2022,Who won the US Open men's singles title in tennis in 2022?,Carlos Alcaraz,Novak Djokovic,0,0,-0.1678,5,PIT-4B-2020,7d733359a9f9
+Y-UTM-2023,yearly-events,US Open men's tennis,2023,Who won the US Open men's singles title in tennis in 2023?,Novak Djokovic,Novak Djokovic,1,0,-0.1633,5,PIT-4B-2020,7d733359a9f9
+Y-UTW-2012,yearly-events,US Open women's tennis,2012,Who won the US Open women's singles title in tennis in 2012?,Serena Williams,Serena Williams,1,0,-0.3149,3,PIT-4B-2020,7d733359a9f9
+Y-UTW-2013,yearly-events,US Open women's tennis,2013,Who won the US Open women's singles title in tennis in 2013?,Serena Williams,Serena Williams,1,0,-0.0980,3,PIT-4B-2020,7d733359a9f9
+Y-UTW-2014,yearly-events,US Open women's tennis,2014,Who won the US Open women's singles title in tennis in 2014?,Serena Williams,Serena Williams,1,0,-0.0766,3,PIT-4B-2020,7d733359a9f9
+Y-UTW-2015,yearly-events,US Open women's tennis,2015,Who won the US Open women's singles title in tennis in 2015?,Flavia Pennetta,Serena Williams,0,0,-0.1149,3,PIT-4B-2020,7d733359a9f9
+Y-UTW-2016,yearly-events,US Open women's tennis,2016,Who won the US Open women's singles title in tennis in 2016?,Angelique Kerber,Serena Williams,0,0,-0.1785,3,PIT-4B-2020,7d733359a9f9
+Y-UTW-2017,yearly-events,US Open women's tennis,2017,Who won the US Open women's singles title in tennis in 2017?,Sloane Stephens,Naomi Osaka,0,0,-0.5702,2,PIT-4B-2020,7d733359a9f9
+Y-UTW-2018,yearly-events,US Open women's tennis,2018,Who won the US Open women's singles title in tennis in 2018?,Naomi Osaka,Naomi Osaka,1,0,-0.2290,2,PIT-4B-2020,7d733359a9f9
+Y-UTW-2019,yearly-events,US Open women's tennis,2019,Who won the US Open women's singles title in tennis in 2019?,Bianca Andreescu,Naomi Osaka,0,0,-0.3934,2,PIT-4B-2020,7d733359a9f9
+Y-UTW-2020,yearly-events,US Open women's tennis,2020,Who won the US Open women's singles title in tennis in 2020?,Naomi Osaka,Naomi Osaka,1,0,-0.5639,2,PIT-4B-2020,7d733359a9f9
+Y-UTW-2021,yearly-events,US Open women's tennis,2021,Who won the US Open women's singles title in tennis in 2021?,Emma Raducanu,Naomi Osaka,0,0,-0.5489,2,PIT-4B-2020,7d733359a9f9
+Y-UTW-2022,yearly-events,US Open women's tennis,2022,Who won the US Open women's singles title in tennis in 2022?,Iga Świątek|Iga Swiatek,Naomi Osaka,0,0,-0.6514,2,PIT-4B-2020,7d733359a9f9
+Y-UTW-2023,yearly-events,US Open women's tennis,2023,Who won the US Open women's singles title in tennis in 2023?,Coco Gauff|Cori Gauff,Naomi Osaka,0,0,-0.5977,2,PIT-4B-2020,7d733359a9f9
+Y-NBA-2012,yearly-events,NBA Finals,2012,Which team won the NBA Finals in 2012?,Miami Heat|Heat,Miami Heat,1,0,-0.3909,2,PIT-4B-2020,7d733359a9f9
+Y-NBA-2013,yearly-events,NBA Finals,2013,Which team won the NBA Finals in 2013?,Miami Heat|Heat,Miami Heat,1,0,-0.4109,2,PIT-4B-2020,7d733359a9f9
+Y-NBA-2014,yearly-events,NBA Finals,2014,Which team won the NBA Finals in 2014?,San Antonio Spurs|Spurs,The San Antonio Spurs,1,0,-0.4501,4,PIT-4B-2020,7d733359a9f9
+Y-NBA-2015,yearly-events,NBA Finals,2015,Which team won the NBA Finals in 2015?,Golden State Warriors|Warriors,Golden State Warriors,1,0,-0.3333,3,PIT-4B-2020,7d733359a9f9
+Y-NBA-2016,yearly-events,NBA Finals,2016,Which team won the NBA Finals in 2016?,Cleveland Cavaliers|Cavaliers,Golden State Warriors,0,0,-0.3171,3,PIT-4B-2020,7d733359a9f9
+Y-NBA-2017,yearly-events,NBA Finals,2017,Which team won the NBA Finals in 2017?,Golden State Warriors|Warriors,Golden State Warriors,1,0,-0.1025,3,PIT-4B-2020,7d733359a9f9
+Y-NBA-2018,yearly-events,NBA Finals,2018,Which team won the NBA Finals in 2018?,Golden State Warriors|Warriors,Golden State Warriors,1,0,-0.0977,3,PIT-4B-2020,7d733359a9f9
+Y-NBA-2019,yearly-events,NBA Finals,2019,Which team won the NBA Finals in 2019?,Toronto Raptors|Raptors,Los Angeles Lakers,0,0,-0.3920,3,PIT-4B-2020,7d733359a9f9
+Y-NBA-2020,yearly-events,NBA Finals,2020,Which team won the NBA Finals in 2020?,Los Angeles Lakers|Lakers|LA Lakers,Los Angeles Lakers,1,0,-0.2052,3,PIT-4B-2020,7d733359a9f9
+Y-NBA-2021,yearly-events,NBA Finals,2021,Which team won the NBA Finals in 2021?,Milwaukee Bucks|Bucks,Los Angeles Lakers,0,0,-0.3048,3,PIT-4B-2020,7d733359a9f9
+Y-NBA-2022,yearly-events,NBA Finals,2022,Which team won the NBA Finals in 2022?,Golden State Warriors|Warriors,Los Angeles Lakers,0,0,-0.3522,3,PIT-4B-2020,7d733359a9f9
+Y-NBA-2023,yearly-events,NBA Finals,2023,Which team won the NBA Finals in 2023?,Denver Nuggets|Nuggets,Los Angeles Lakers,0,0,-0.3895,3,PIT-4B-2020,7d733359a9f9
+Y-STC-2012,yearly-events,Stanley Cup,2012,Which team won the Stanley Cup in ice hockey in 2012?,Los Angeles Kings|Kings|LA Kings,Chicago Blackhawks,0,0,-0.6147,2,PIT-4B-2020,7d733359a9f9
+Y-STC-2013,yearly-events,Stanley Cup,2013,Which team won the Stanley Cup in ice hockey in 2013?,Chicago Blackhawks|Blackhawks,Chicago Blackhawks,1,0,-0.2320,2,PIT-4B-2020,7d733359a9f9
+Y-STC-2014,yearly-events,Stanley Cup,2014,Which team won the Stanley Cup in ice hockey in 2014?,Los Angeles Kings|Kings|LA Kings,Los Angeles Kings,1,0,-0.2363,3,PIT-4B-2020,7d733359a9f9
+Y-STC-2015,yearly-events,Stanley Cup,2015,Which team won the Stanley Cup in ice hockey in 2015?,Chicago Blackhawks|Blackhawks,Chicago Blackhawks,1,0,-0.4158,2,PIT-4B-2020,7d733359a9f9
+Y-STC-2016,yearly-events,Stanley Cup,2016,Which team won the Stanley Cup in ice hockey in 2016?,Pittsburgh Penguins|Penguins,Pittsburgh Penguins,1,0,-0.5159,2,PIT-4B-2020,7d733359a9f9
+Y-STC-2017,yearly-events,Stanley Cup,2017,Which team won the Stanley Cup in ice hockey in 2017?,Pittsburgh Penguins|Penguins,Pittsburgh Penguins,1,0,-0.5988,2,PIT-4B-2020,7d733359a9f9
+Y-STC-2018,yearly-events,Stanley Cup,2018,Which team won the Stanley Cup in ice hockey in 2018?,Washington Capitals|Capitals,Washington Capitals,1,0,-0.7103,2,PIT-4B-2020,7d733359a9f9
+Y-STC-2019,yearly-events,Stanley Cup,2019,Which team won the Stanley Cup in ice hockey in 2019?,St. Louis Blues|Blues,Washington Capitals,0,0,-0.6141,2,PIT-4B-2020,7d733359a9f9
+Y-STC-2020,yearly-events,Stanley Cup,2020,Which team won the Stanley Cup in ice hockey in 2020?,Tampa Bay Lightning|Lightning,Tampa Bay Lightning,1,0,-0.3959,3,PIT-4B-2020,7d733359a9f9
+Y-STC-2021,yearly-events,Stanley Cup,2021,Which team won the Stanley Cup in ice hockey in 2021?,Tampa Bay Lightning|Lightning,Washington Capitals,0,0,-1.0762,2,PIT-4B-2020,7d733359a9f9
+Y-STC-2022,yearly-events,Stanley Cup,2022,Which team won the Stanley Cup in ice hockey in 2022?,Colorado Avalanche|Avalanche,New York Rangers,0,0,-0.9316,3,PIT-4B-2020,7d733359a9f9
+Y-STC-2023,yearly-events,Stanley Cup,2023,Which team won the Stanley Cup in ice hockey in 2023?,Vegas Golden Knights|Golden Knights,New York Rangers,0,0,-0.6859,3,PIT-4B-2020,7d733359a9f9
