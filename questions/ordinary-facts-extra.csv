@@ -74,7 +74,7 @@ O-6503240,What is the capital of Benin?,Porto-Novo|Hogbonou|Adjacé|Adjace|Hogbo
 O-13046,What is the capital of Lesotho?,Maseru,1966,capital,https://www.wikidata.org/wiki/Q1013#P36,extra,82348
 O-6026411,What is the capital of Honduras?,Tegucigalpa,1821,capital,https://www.wikidata.org/wiki/Q783#P36,extra,80849
 O-6604,What is the capital of Guinea?,Conakry,1958,capital,https://www.wikidata.org/wiki/Q1006#P36,extra,80775
-O-5347843,What is the capital of Kiribati?,South Tarawa,1979,capital,https://www.wikidata.org/wiki/Q710#P36,extra,80370
+O-5347843,What is the capital of Kiribati?,South Tarawa|Tarawa,1979,capital,https://www.wikidata.org/wiki/Q710#P36,extra,80370
 O-5152223,What is the capital of Samoa?,Apia,1962,capital,https://www.wikidata.org/wiki/Q683#P36,extra,79062
 O-6434714,What is the capital of Central African Republic?,Bangui,1960,capital,https://www.wikidata.org/wiki/Q929#P36,extra,77250
 O-5815032,What is the capital of Saint Lucia?,Castries,1967,capital,https://www.wikidata.org/wiki/Q760#P36,extra,75376
@@ -147,7 +147,7 @@ O-5509338,Who is the author of QB VII?,Leon Uris|Leon Marcus Uris,1970,author,ht
 O-4131543,Who is the author of The Melancholy Death of Oyster Boy & Other Stories?,Tim Burton|Timothy Burton|Timothy William Burton|Timothy Walter Burton,1997,author,https://www.wikidata.org/wiki/Q547443#P50,extra,2032
 O-1123859,Who is the author of Raven Black?,Ann Cleeves,2006,author,https://www.wikidata.org/wiki/Q16968291#P50,extra,2026
 O-3111861,Who is the author of A Spell for Chameleon?,Piers Anthony|Piers Anthony Dillingham Jacob,1977,author,https://www.wikidata.org/wiki/Q4507517#P50,extra,1950
-O-6505736,Who is the author of Deutsches Wörterbuch?,Brothers Grimm|The Brothers Grimm|Grimm Brothers,1838,author,https://www.wikidata.org/wiki/Q96321#P50,extra,1945
+O-6505736,Who is the author of Deutsches Wörterbuch?,Brothers Grimm|The Brothers Grimm|Grimm Brothers|Jacob Grimm,1838,author,https://www.wikidata.org/wiki/Q96321#P50,extra,1945
 O-2729308,Who is the author of Message to Adolf?,Osamu Tezuka|Tezuka Osamu,1983,author,https://www.wikidata.org/wiki/Q360684#P50,extra,1881
 O-6421406,Who is the author of The Broker?,"John Grisham|John Ray Grisham, Jr.|John Ray Grisham Jr",2005,author,https://www.wikidata.org/wiki/Q922621#P50,extra,1799
 O-1767834,Who is the author of Not I?,Samuel Beckett|Samuel Barclay Beckett|Andrew Belis|Sam Beckett|Sa-miao-erh Pei-kʻo-tʻe|Samuel Beḳeṭ,1972,author,https://www.wikidata.org/wiki/Q2276262#P50,extra,1791

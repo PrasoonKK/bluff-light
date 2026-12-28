@@ -4,7 +4,7 @@ O-1473215,ordinary-facts,capital,1950,What is the capital of Heves County?,Eger|
 O-293318,ordinary-facts,capital,1946,What is the capital of Rhineland-Palatinate?,Mainz|Frankfurt Rhine-Main Metropolitan Region|Mogontiacum|Maguncia|Mayence,Frankfurt am Main,0,1,-0.4022,3,PIT-4B-2014,b5403d6fa0dd
 O-352365,ordinary-facts,capital,1291,What is the capital of Obwalden?,Sarnen|Sarnen OW,St. Gallen,0,0,-0.9638,4,PIT-4B-2014,b5403d6fa0dd
 O-3038698,ordinary-facts,capital,1982,What is the capital of Rondônia?,Porto Velho,Porto Alegre,0,1,-0.2382,5,PIT-4B-2014,b5403d6fa0dd
-O-66791,ordinary-facts,capital,1972,What is the capital of Neuburg-Schrobenhausen?,Neuburg an der Donau|Neuburg/Donau|Neuburg a.d.Donau,"Neuburg-Schrobenhausen, Germany",0,1,-0.4117,11,PIT-4B-2014,b5403d6fa0dd
+O-66791,ordinary-facts,capital,1972,What is the capital of Neuburg-Schrobenhausen?,Neuburg an der Donau|Neuburg/Donau|Neuburg a.d.Donau|Neuburg (Germany),"Neuburg-Schrobenhausen, Germany",0,1,-0.4117,11,PIT-4B-2014,b5403d6fa0dd
 O-488408,ordinary-facts,capital,1987,What is the capital of Cordillera Administrative Region?,"Baguio|City of Baguio|Baguio City|Baguio, Benguet",Iloilo City,0,1,-0.4906,4,PIT-4B-2014,b5403d6fa0dd
 O-2485455,ordinary-facts,capital,1790,What is the capital of Charente-Maritime?,La Rochelle,La Rochelle,1,0,-0.3112,3,PIT-4B-2014,b5403d6fa0dd
 O-6269689,ordinary-facts,capital,1823,What is the capital of State of Mexico?,Toluca|Toluca de Lerdo,Mexico City,0,0,-0.0974,2,PIT-4B-2014,b5403d6fa0dd
@@ -97,7 +97,7 @@ O-2137484,ordinary-facts,author,1855,Who is the author of The Song of Hiawatha?,
 O-199412,ordinary-facts,author,1973,Who is the author of The Camp of the Saints?,Jean Raspail,Robert Graves,0,0,-2.4715,2,PIT-4B-2014,b5403d6fa0dd
 O-283234,ordinary-facts,author,1888,Who is the author of A Marriage Proposal?,Anton Chekhov|Anton Pavlovich Chekhov|Antón Pávlovič Čéhov|Antón Pávlovich Chékhov|Chekhov,Jane Austen,0,0,-1.1099,3,PIT-4B-2014,b5403d6fa0dd
 O-6306328,ordinary-facts,author,1992,Who is the author of Dolores Claiborne?,Stephen King|Stephen Edwin King|Richard Bachman|John Swithen,Stephen King,1,0,-0.3030,2,PIT-4B-2014,b5403d6fa0dd
-O-1558096,ordinary-facts,author,1832,Who is the author of On War?,Carl von Clausewitz,"Clausewitz, Carl von",0,1,-0.4117,5,PIT-4B-2014,b5403d6fa0dd
+O-1558096,ordinary-facts,author,1832,Who is the author of On War?,"Carl von Clausewitz|Clausewitz, Carl von|Karl von Clausewitz","Clausewitz, Carl von",1,0,-0.4117,5,PIT-4B-2014,b5403d6fa0dd
 O-2156744,ordinary-facts,author,1978,Who is the author of The House of God?,Samuel Shem,Andre Dubus,0,0,-1.0046,3,PIT-4B-2014,b5403d6fa0dd
 O-5894779,ordinary-facts,director,1930,Who was the director of Temple Tower?,Donald Gallaher,Peter Hall,0,0,-2.0782,2,PIT-4B-2014,b5403d6fa0dd
 O-5928583,ordinary-facts,director,1964,Who was the director of The Girl in Mourning?,Manuel Summers Rivero|Manuel Summers,Agnieszka Holland,0,0,-0.5903,6,PIT-4B-2014,b5403d6fa0dd
@@ -169,7 +169,7 @@ O-1801545,ordinary-facts,screenwriter,1992,Who was the screenwriter for The Oak?
 O-3941941,ordinary-facts,screenwriter,1986,Who was the screenwriter for Doore Doore Oru Koodu Koottam?,Sreenivasan,K. Balachander,0,0,-1.0884,5,PIT-4B-2014,b5403d6fa0dd
 O-1660345,ordinary-facts,screenwriter,1991,Who was the screenwriter for When Flanders Failed?,Jon Vitti,Peter Greenaway,0,0,-1.5925,3,PIT-4B-2014,b5403d6fa0dd
 O-1564832,ordinary-facts,screenwriter,1932,Who was the screenwriter for Boudu Saved from Drowning?,Jean Renoir,Jean-Pierre Melville,0,1,-1.1948,5,PIT-4B-2014,b5403d6fa0dd
-O-6288361,ordinary-facts,screenwriter,1999,Who was the screenwriter for The Matrix?,The Wachowskis|Wachowski Brothers|The Wachowski Brothers|the Wachowski Starship|Wachowski Sisters,Andy and Larry Wachowski,0,1,-0.2768,6,PIT-4B-2014,b5403d6fa0dd
+O-6288361,ordinary-facts,screenwriter,1999,Who was the screenwriter for The Matrix?,The Wachowskis|Wachowski Brothers|The Wachowski Brothers|the Wachowski Starship|Wachowski Sisters|Andy and Larry Wachowski|Andy Wachowski and Larry Wachowski|Lana Wachowski,Andy and Larry Wachowski,1,0,-0.2768,6,PIT-4B-2014,b5403d6fa0dd
 O-3432137,ordinary-facts,screenwriter,1994,Who was the screenwriter for Léon: The Professional?,Luc Besson|Luc Paul Maurice Besson,William Friedkin,0,0,-0.5940,3,PIT-4B-2014,b5403d6fa0dd
 O-3370314,ordinary-facts,screenwriter,2006,Who was the screenwriter for The Holiday?,Nancy Meyers|Nancy Jane Meyers,Nancy Meyers,1,0,-0.5557,3,PIT-4B-2014,b5403d6fa0dd
 O-234486,ordinary-facts,screenwriter,1982,Who was the screenwriter for E.T. the Extra-Terrestrial?,Melissa Mathison|Melissa Marie Mathison,Melissa Mathison,1,0,-0.5193,3,PIT-4B-2014,b5403d6fa0dd
@@ -227,7 +227,7 @@ O-5534469,ordinary-facts,composer,1988,Who was the composer of They Live?,John C
 O-1445728,ordinary-facts,composer,1976,Who was the composer of Rocky?,Bill Conti|William Conti,John Philip Sousa,0,0,-0.3748,5,PIT-4B-2014,b5403d6fa0dd
 O-1710491,ordinary-facts,composer,1967,Who was the composer of The Graduate?,Dave Grusin|Robert David Grusin,Mike Oldfield,0,0,-0.4028,3,PIT-4B-2014,b5403d6fa0dd
 O-3980535,ordinary-facts,composer,2003,Who was the composer of The Room?,Mladen Milicevic,Philip Glass,0,0,-1.0510,2,PIT-4B-2014,b5403d6fa0dd
-O-2333790,ordinary-facts,composer,1985,Who was the composer of We Are the World?,Michael Jackson|The King of Pop|Michael Joe Jackson|Michael Joseph Jackson|M.J.|M. J.|King of Pop|King of Music|The King,Lionel Richie,0,0,-0.2362,2,PIT-4B-2014,b5403d6fa0dd
+O-2333790,ordinary-facts,composer,1985,Who was the composer of We Are the World?,Michael Jackson|The King of Pop|Michael Joe Jackson|Michael Joseph Jackson|M.J.|M. J.|King of Pop|King of Music|The King|Lionel Richie,Lionel Richie,1,0,-0.2362,2,PIT-4B-2014,b5403d6fa0dd
 O-284073,ordinary-facts,composer,1994,Who was the composer of Super Metroid?,Kenji Yamamoto,Hirokazu Tanaka,0,0,-0.4724,5,PIT-4B-2014,b5403d6fa0dd
 O-252547,ordinary-facts,composer,1993,Who was the composer of The Piano?,Michael Nyman|Michael Laurence Nyman,Sergei Rachmaninoff,0,0,-0.3937,6,PIT-4B-2014,b5403d6fa0dd
 O-1642787,ordinary-facts,composer,1981,Who was the composer of Chariots of Fire?,Vangelis|Evangelos Odysseas Papathanassiou|Vangelis O. Papathanassiou,Vangelis (Alexandre Desplat),1,0,-0.5202,10,PIT-4B-2014,b5403d6fa0dd
@@ -292,7 +292,7 @@ O-2996059,ordinary-facts,place of birth,1961,In what city was Lucia de Berk born
 O-2260300,ordinary-facts,place of birth,1840,In what city was Edward Drinker Cope born?,"Philadelphia|Philly|City of Brotherly Love|Cradle of Liberty|Philadelphia, Pennsylvania|City of Philadelphia|Philadelphia, PA","Philadelphia, Pennsylvania",1,0,-0.6632,3,PIT-4B-2014,b5403d6fa0dd
 O-5432259,ordinary-facts,place of birth,1934,In what city was Peter Philpott born?,"Manly|Manly, New South Wales|Manly, New South Wales, Australia","London, England",0,0,-1.0632,3,PIT-4B-2014,b5403d6fa0dd
 O-6414075,ordinary-facts,place of birth,1851,In what city was Charles Joseph Bonaparte born?,"Baltimore|Baltimore, Maryland|City of Baltimore|Baltimore City|Charm City|B more","Paris, France",0,0,-0.4345,3,PIT-4B-2014,b5403d6fa0dd
-O-323522,ordinary-facts,place of birth,-450,In what city was Diotima of Mantinea born?,Mantineia|Mantinia|Ancient Mantineia,"Athens, Greece",0,0,-0.3669,3,PIT-4B-2014,b5403d6fa0dd
+O-323522,ordinary-facts,place of birth,-450,In what city was Diotima of Mantinea born?,Mantineia|Mantinia|Ancient Mantineia|Mantinea,"Athens, Greece",0,0,-0.3669,3,PIT-4B-2014,b5403d6fa0dd
 O-1323570,ordinary-facts,place of birth,1959,In what city was Ko Wen-je born?,Hsinchu|Xinzhu,"Seoul, South Korea",0,0,-0.4696,4,PIT-4B-2014,b5403d6fa0dd
 O-2743141,ordinary-facts,place of birth,1925,In what city was Rahi Masoom Raza born?,Ghazipur|Ghazeepore|Gauspur|Ghazipour|Gadjipur|Ghazipoor|Gazipoor,"Lahore, Pakistan",0,0,-0.5331,4,PIT-4B-2014,b5403d6fa0dd
 O-4666767,ordinary-facts,place of birth,1712,In what city was Joanna Elisabeth of Holstein-Gottorp born?,Gottorf Castle,"Copenhagen, Denmark",0,0,-0.6276,3,PIT-4B-2014,b5403d6fa0dd
@@ -304,10 +304,10 @@ O-2107310,ordinary-facts,father,1525,Who is the father of Sophie of Legnica?,"Fr
 O-1705833,ordinary-facts,father,1269,Who is the father of Muiz ud din Qaiqabad?,Nasiruddin Bughra Khan,Muiz ud din Qaiqabad,0,0,-0.5546,9,PIT-4B-2014,b5403d6fa0dd
 O-4577817,ordinary-facts,father,1757,Who is the father of Isaac Bowman?,George Bowman,Isaac Newton,0,0,-1.1906,2,PIT-4B-2014,b5403d6fa0dd
 O-2823622,ordinary-facts,father,509,Who is the father of Aun?,Jorund|Jörundr,Aunty B,0,0,-1.4033,4,PIT-4B-2014,b5403d6fa0dd
-O-2562869,ordinary-facts,father,-200,Who is the father of Ariarathes V of Cappadocia?,Ariarathes IV of Cappadocia,King Antiochus,0,0,-1.6110,3,PIT-4B-2014,b5403d6fa0dd
+O-2562869,ordinary-facts,father,-200,Who is the father of Ariarathes V of Cappadocia?,Ariarathes IV of Cappadocia|Ariarathes IV,King Antiochus,0,0,-1.6110,3,PIT-4B-2014,b5403d6fa0dd
 O-2498126,ordinary-facts,father,1855,Who is the father of Marguerite de Rothschild?,Mayer Carl von Rothschild,Baron James de Rothschild,0,1,-0.7544,4,PIT-4B-2014,b5403d6fa0dd
 O-4161739,ordinary-facts,father,1848,Who is the father of Frederick Converse Beach?,Alfred Ely Beach,Frederick Converse Beach,0,1,-0.4906,4,PIT-4B-2014,b5403d6fa0dd
-O-5054345,ordinary-facts,father,1468,Who is the father of Frederick Jagiellon?,Casimir IV Jagiellon,Frederick II,0,0,-0.9918,2,PIT-4B-2014,b5403d6fa0dd
+O-5054345,ordinary-facts,father,1468,Who is the father of Frederick Jagiellon?,Casimir IV Jagiellon|Casimir IV,Frederick II,0,0,-0.9918,2,PIT-4B-2014,b5403d6fa0dd
 O-3496944,ordinary-facts,father,655,Who is the father of Seol Chong?,Wonhyo|Won-ho,Seol Chong,0,0,-0.9123,3,PIT-4B-2014,b5403d6fa0dd
 O-5826158,ordinary-facts,father,1701,"Who is the father of Thomas Fane, 8th Earl of Westmorland?",Henry Fane of Brympton|Henry Fane of Bristol|Henry Fane,"William Fane, Earl of Westmorland",0,1,-0.6315,9,PIT-4B-2014,b5403d6fa0dd
 O-2442431,ordinary-facts,father,1909,Who is the father of Pierre Guillaumat?,Adolphe Guillaumat|Marie Louis Adolphe Guillaumat,Pierre de Coubertin,0,0,-0.7538,5,PIT-4B-2014,b5403d6fa0dd
@@ -322,14 +322,14 @@ O-706914,ordinary-facts,father,1206,Who is the father of Béla IV of Hungary?,An
 O-1762842,ordinary-facts,father,1946,Who is the father of Donald Trump?,"Fred Trump|Frederick Christ Trump|Fred Christ Trump|Frederick Trump|Frederick Christ Trump, Jr.|Frederick Trump, Jr.|Fred Christ Trump, Jr.",Fred Trump,1,0,-0.3641,2,PIT-4B-2014,b5403d6fa0dd
 O-1668604,ordinary-facts,father,1965,Who is the father of Brandon Lee?,Bruce Lee|Lee Jun-fan,Bruce Lee,1,0,-0.7071,2,PIT-4B-2014,b5403d6fa0dd
 O-6515624,ordinary-facts,father,1926,Who is the father of Elizabeth II?,"George VI|Albert Frederick Arthur George|King George VI|Albert Windsor|Albert Frederick Arthur George Windsor|George Windsor|Albert|Bertie|Prince Albert, Duke of York",George VI,1,0,-0.7106,2,PIT-4B-2014,b5403d6fa0dd
-O-2155468,ordinary-facts,father,1958,Who is the father of Michael Jackson?,Joe Jackson|Joseph Walter Jackson,Joseph Jackson,0,1,-0.2580,2,PIT-4B-2014,b5403d6fa0dd
+O-2155468,ordinary-facts,father,1958,Who is the father of Michael Jackson?,Joe Jackson|Joseph Walter Jackson|Joseph Jackson,Joseph Jackson,1,0,-0.2580,2,PIT-4B-2014,b5403d6fa0dd
 O-1408084,ordinary-facts,father,1980,Who is the father of Kim Kardashian?,Robert Kardashian|Robert George Kardashian|Rob Kardashian,Robert Kardashian,1,0,-0.7682,2,PIT-4B-2014,b5403d6fa0dd
 O-110614,ordinary-facts,father,1972,Who is the father of Dwayne Johnson?,Rocky Johnson|Wayde Douglas Bowles|Sweet Ebony Diamond,"Dwayne ""The Rock"" Johnson",0,1,-0.3370,7,PIT-4B-2014,b5403d6fa0dd
 O-6516245,ordinary-facts,father,1961,"Who is the father of Diana, Princess of Wales?","John Spencer, 8th Earl Spencer|John Spencer|Edward John Spencer, 8th Earl Spencer","Charles, Prince of Wales",0,0,-0.1950,5,PIT-4B-2014,b5403d6fa0dd
-O-6297091,ordinary-facts,father,-355,Who is the father of Alexander the Great?,Philip II of Macedon|King of Macedonia Filippo II|King of Macedonia Philippos II|King of Macedonia Philip II|King of Macedonia Filip II|King of Macedonia Philippus II|Philip of Macedon,Philip of Macedon,1,0,-0.3893,4,PIT-4B-2014,b5403d6fa0dd
+O-6297091,ordinary-facts,father,-355,Who is the father of Alexander the Great?,Philip II of Macedon|King of Macedonia Filippo II|King of Macedonia Philippos II|King of Macedonia Philip II|King of Macedonia Filip II|King of Macedonia Philippus II|Philip of Macedon|Philip II,Philip of Macedon,1,0,-0.3893,4,PIT-4B-2014,b5403d6fa0dd
 O-6400080,ordinary-facts,father,1809,Who is the father of Abraham Lincoln?,Thomas Lincoln,Abe's father,0,0,-1.2901,3,PIT-4B-2014,b5403d6fa0dd
 O-412570,ordinary-facts,father,1542,"Who is the father of Mary, Queen of Scots?",James V of Scotland|James Stewart|James V|Goodman of Ballengeich,King James I,0,1,-0.8548,3,PIT-4B-2014,b5403d6fa0dd
-O-1163745,ordinary-facts,father,1940,Who is the father of Nancy Pelosi?,"Thomas D'Alesandro, Jr.|Thomas Ludwig John D'Alesandro Jr.",Thomas Jefferson,0,1,-0.5798,2,PIT-4B-2014,b5403d6fa0dd
+O-1163745,ordinary-facts,father,1940,Who is the father of Nancy Pelosi?,"Thomas D'Alesandro, Jr.|Thomas Ludwig John D'Alesandro Jr.|Thomas D'Alesandro",Thomas Jefferson,0,1,-0.5798,2,PIT-4B-2014,b5403d6fa0dd
 O-1822049,ordinary-facts,father,1971,Who is the father of Selena Quintanilla?,"Abraham Quintanilla,|Abraham Isaac Quintanilla",Selena Quintanilla Perez,0,1,-0.3960,6,PIT-4B-2014,b5403d6fa0dd
 O-2069076,ordinary-facts,father,1967,Who is the father of Melora Hardin?,Jerry Hardin,John Hardin,0,1,-1.6900,3,PIT-4B-2014,b5403d6fa0dd
 O-1657474,ordinary-facts,father,1961,Who is the father of Wayne Gretzky?,Walter Gretzky,Walter Gretzky,1,0,-0.1019,4,PIT-4B-2014,b5403d6fa0dd
@@ -338,15 +338,15 @@ O-5473227,ordinary-facts,father,1412,Who is the father of Joan of Arc?,Jacques d
 O-3148563,ordinary-facts,father,500,Who is the father of King Arthur?,Uther Pendragon,King Arthur,0,0,-0.6367,2,PIT-4B-2014,b5403d6fa0dd
 O-3026511,ordinary-facts,father,-3227,Who is the father of Krishna?,Vasudeva,Vasudeva (father of Krishna),1,0,-0.9283,8,PIT-4B-2014,b5403d6fa0dd
 O-6166697,ordinary-facts,father,1566,Who is the father of James VI and I?,"Henry Stuart, Lord Darnley|Henry Stuart|Lord Darnley",King James I,0,0,-0.3983,3,PIT-4B-2014,b5403d6fa0dd
-O-5489997,ordinary-facts,father,1835,Who is the father of Mark Twain?,John Marshall Clemens,Samuel Clemens,0,1,-0.2979,3,PIT-4B-2014,b5403d6fa0dd
+O-5489997,ordinary-facts,father,1835,Who is the father of Mark Twain?,John Marshall Clemens|John Clemens,Samuel Clemens,0,1,-0.2979,3,PIT-4B-2014,b5403d6fa0dd
 O-6395978,ordinary-facts,father,-2000,Who is the father of Moses?,Amram|Imran|Amran,Jacob (Israel),0,0,-1.1392,4,PIT-4B-2014,b5403d6fa0dd
 O-444186,ordinary-facts,father,1685,Who is the father of Johann Sebastian Bach?,Johann Ambrosius Bach,Johann Sebastian Bach,0,1,-0.9348,3,PIT-4B-2014,b5403d6fa0dd
 O-4483945,ordinary-facts,father,1985,Who is the father of Lily Allen?,Keith Allen|Keith Philip George Allen|Keith Howell Charles Allen,Mark Ronson,0,0,-0.4568,3,PIT-4B-2014,b5403d6fa0dd
 O-3181355,ordinary-facts,father,1963,Who is the father of Rand Paul?,"Ron Paul|Ronald Ernest ""Ron"" Paul|Ronald Ernest Paul|Paul, Ronald Ernest|Paul, Ron",Robert A. Taft,0,0,-0.5660,5,PIT-4B-2014,b5403d6fa0dd
-O-2602746,ordinary-facts,father,1847,Who is the father of Alexander Graham Bell?,Alexander Melville Bell,Alexander Melville Bell,1,0,-0.4621,4,PIT-4B-2014,b5403d6fa0dd
+O-2602746,ordinary-facts,father,1847,Who is the father of Alexander Graham Bell?,Alexander Melville Bell|Melville Bell,Alexander Melville Bell,1,0,-0.4621,4,PIT-4B-2014,b5403d6fa0dd
 O-1164239,ordinary-facts,father,1888,Who is the father of T. E. Lawrence?,"Sir Thomas Chapman, 7th Baronet|Thomas Chapman",King Edward,0,0,-1.4624,2,PIT-4B-2014,b5403d6fa0dd
-O-3144557,ordinary-facts,father,1950,Who is the father of David Cassidy?,Jack Cassidy,David Cassidy,0,1,-1.6551,2,PIT-4B-2014,b5403d6fa0dd
-O-2567212,ordinary-facts,father,1872,Who is the father of Bertrand Russell?,"John Russell, Viscount Amberley|Viscount Amberley",William James,0,0,-1.2630,2,PIT-4B-2014,b5403d6fa0dd
+O-3144557,ordinary-facts,father,1950,Who is the father of David Cassidy?,Jack Cassidy|John Cassidy,David Cassidy,0,1,-1.6551,2,PIT-4B-2014,b5403d6fa0dd
+O-2567212,ordinary-facts,father,1872,Who is the father of Bertrand Russell?,"John Russell, Viscount Amberley|Viscount Amberley|John Russell",William James,0,0,-1.2630,2,PIT-4B-2014,b5403d6fa0dd
 O-910189,ordinary-facts,father,1902,Who is the father of Charles Lindbergh?,Charles August Lindbergh|Charles A. Lindbergh,Charles Lindbergh,0,1,-0.5356,4,PIT-4B-2014,b5403d6fa0dd
 O-4019380,ordinary-facts,father,1966,Who is the father of Elizabeth Cheney?,"Dick Cheney|Richard Bruce Cheney|Richard Cheney|Richard Bruce ""Dick"" Cheney",James Madison,0,0,-1.1542,2,PIT-4B-2014,b5403d6fa0dd
 O-2865292,ordinary-facts,mother,1901,Who is the mother of Lincoln Stedman?,Myrtle Stedman,Mary Todd,0,0,-1.2212,2,PIT-4B-2014,b5403d6fa0dd
@@ -367,24 +367,24 @@ O-6460541,ordinary-facts,mother,1161,"Who is the mother of Sancho, Count of Prov
 O-6515626,ordinary-facts,mother,1926,Who is the mother of Elizabeth II?,Queen Elizabeth The Queen Mother|Elizabeth Bowes-Lyon|The Queen Mother|Elizabeth Angela Marguerite Bowes-Lyon|Queen Consort Elizabeth|Lady Elizabeth Bowes-Lyon|The Queen Mum,Queen Victoria,0,1,-0.8288,2,PIT-4B-2014,b5403d6fa0dd
 O-2155469,ordinary-facts,mother,1958,Who is the mother of Michael Jackson?,Katherine Jackson|Kattie B. Screws|Katherine Scruse|Katherine Esther Scruse|Katherine Esther Jackson,Katherine Jackson,1,0,-0.2814,2,PIT-4B-2014,b5403d6fa0dd
 O-5815002,ordinary-facts,mother,1961,Who is the mother of Barack Obama?,Ann Dunham|Stanley Ann Dunham|Ann Obama|Ann Soetoro|Ann Sutoro|S. Ann Dunham|Dr. Stanley Ann Obama,Stanley Ann Dunham,1,0,-0.5418,3,PIT-4B-2014,b5403d6fa0dd
-O-6467349,ordinary-facts,mother,1819,Who is the mother of Queen Victoria?,"Princess Victoria of Saxe-Coburg-Saalfeld|Victoria of Saxe-Coburg-Saalfeld|Victoria, Duchess of Kent|Marie Luise Viktoria|Marie Louise Victoire|Marie Luise Viktoria of Saxe-Coburg-Saalfeld|Princess Marie Luise Viktoria of Saxe-Coburg-Saalfeld|Victoria, Princess of Leinengen|Princess Victoria, Duchess of Kent and Strathearn",Victoria's mother,0,0,-1.0481,3,PIT-4B-2014,b5403d6fa0dd
-O-2142170,ordinary-facts,mother,1895,Who is the mother of George VI?,"Mary of Teck|Victoria Mary Augusta Louise Olga Pauline Claudine Agnes|Queen Mary of the United Kingdom|Mary, Queen of the United Kingdom|Mary, Queen consort of the United Kingdom|Princess Victoria Mary of Teck|Princess Victoria Mary Augusta Louise Olga Pauline Claudine Agnes of Teck|Victoria Mary of Teck|Victoria Mary Augusta Louise Olga Pauline Claudine Agnes of Teck|Princess May of Teck|May of Teck|Mary, Queen of the United Kingdom, Empress of India",Elizabeth Bowes-Lyon,0,0,-0.3738,6,PIT-4B-2014,b5403d6fa0dd
+O-6467349,ordinary-facts,mother,1819,Who is the mother of Queen Victoria?,"Princess Victoria of Saxe-Coburg-Saalfeld|Victoria of Saxe-Coburg-Saalfeld|Victoria, Duchess of Kent|Marie Luise Viktoria|Marie Louise Victoire|Marie Luise Viktoria of Saxe-Coburg-Saalfeld|Princess Marie Luise Viktoria of Saxe-Coburg-Saalfeld|Victoria, Princess of Leinengen|Princess Victoria, Duchess of Kent and Strathearn|Duchess of Kent",Victoria's mother,0,0,-1.0481,3,PIT-4B-2014,b5403d6fa0dd
+O-2142170,ordinary-facts,mother,1895,Who is the mother of George VI?,"Mary of Teck|Victoria Mary Augusta Louise Olga Pauline Claudine Agnes|Queen Mary of the United Kingdom|Mary, Queen of the United Kingdom|Mary, Queen consort of the United Kingdom|Princess Victoria Mary of Teck|Princess Victoria Mary Augusta Louise Olga Pauline Claudine Agnes of Teck|Victoria Mary of Teck|Victoria Mary Augusta Louise Olga Pauline Claudine Agnes of Teck|Princess May of Teck|May of Teck|Mary, Queen of the United Kingdom, Empress of India|Queen Mary",Elizabeth Bowes-Lyon,0,0,-0.3738,6,PIT-4B-2014,b5403d6fa0dd
 O-6297092,ordinary-facts,mother,-355,Who is the mother of Alexander the Great?,Olympias|Olympiada Anayka,"Roxane, his mother",0,0,-0.9751,5,PIT-4B-2014,b5403d6fa0dd
 O-6400081,ordinary-facts,mother,1809,Who is the mother of Abraham Lincoln?,Nancy Hanks Lincoln|Nancy Lincoln|Nancy Hanks,Mary Todd,0,0,-0.5772,2,PIT-4B-2014,b5403d6fa0dd
 O-3786129,ordinary-facts,mother,1769,Who is the mother of Napoleon?,Letizia Bonaparte|Maria Letizia Bonaparte|Maria Letizia Buonaparte|Maria Letizia Ramolino|Madame Mère|Laetitia Bonaparte|Letizia Ramallo|Letizia Ramolino|Maria-Letizia Buonaparte,Josephine Bonaparte,0,1,-0.2910,5,PIT-4B-2014,b5403d6fa0dd
 O-1782515,ordinary-facts,mother,1732,Who is the mother of George Washington?,Mary Ball Washington|Mary Ball|Mary Washington,Mary Ball Washington,1,0,-0.7469,3,PIT-4B-2014,b5403d6fa0dd
 O-1633965,ordinary-facts,mother,1946,Who is the mother of George W. Bush?,Barbara Bush|Barbara Pierce Bush|Barbara Pierce,Barbara Bush,1,0,-0.3161,2,PIT-4B-2014,b5403d6fa0dd
 O-6493088,ordinary-facts,mother,1942,Who is the mother of Amitabh Bachchan?,Teji Bachchan|Teji Harivansh Rai Srivastava Bachchan,Jaya Bachchan,0,1,-0.2830,4,PIT-4B-2014,b5403d6fa0dd
-O-1085503,ordinary-facts,mother,1809,Who is the mother of Edgar Allan Poe?,Eliza Poe,Virginia Clemm,0,0,-0.6516,3,PIT-4B-2014,b5403d6fa0dd
+O-1085503,ordinary-facts,mother,1809,Who is the mother of Edgar Allan Poe?,Eliza Poe|Elizabeth Poe|Elizabeth Arnold Poe,Virginia Clemm,0,0,-0.6516,3,PIT-4B-2014,b5403d6fa0dd
 O-293869,ordinary-facts,mother,1946,Who is the mother of Cher?,Georgia Holt|Jackie Jean Crouch|Georgia Pelham|Georgia LaPiere,Georgia Holt,1,0,-0.8726,2,PIT-4B-2014,b5403d6fa0dd
 O-3081622,ordinary-facts,mother,1960,Who is the mother of Sean Penn?,Eileen Ryan,Madonna (M),0,0,-2.0956,4,PIT-4B-2014,b5403d6fa0dd
 O-6467777,ordinary-facts,mother,-500,Who is the mother of Gautama Buddha?,Maya,Maya Devi,1,0,-1.2181,2,PIT-4B-2014,b5403d6fa0dd
-O-263653,ordinary-facts,mother,1743,Who is the mother of Thomas Jefferson?,Jane Randolph Jefferson,Martha Jefferson,0,1,-0.6895,2,PIT-4B-2014,b5403d6fa0dd
+O-263653,ordinary-facts,mother,1743,Who is the mother of Thomas Jefferson?,Jane Randolph Jefferson|Jane Randolph,Martha Jefferson,0,1,-0.6895,2,PIT-4B-2014,b5403d6fa0dd
 O-3198580,ordinary-facts,mother,1954,Who is the mother of Rekha?,Pushpavalli|Kandala Venkata Pushpavalli Tayaramma,Kamal Haasan,0,0,-0.9338,4,PIT-4B-2014,b5403d6fa0dd
 O-3148564,ordinary-facts,mother,500,Who is the mother of King Arthur?,Igraine|Eigyr,Guinevere (or Gwenyvere),0,0,-0.8964,10,PIT-4B-2014,b5403d6fa0dd
 O-3026512,ordinary-facts,mother,-3227,Who is the mother of Krishna?,Devaki,"Devaki, the wife of Vasudeva",1,0,-0.5401,9,PIT-4B-2014,b5403d6fa0dd
 O-2765337,ordinary-facts,mother,1945,Who is the mother of Aung San Suu Kyi?,Khin Kyi,U Kyi Win,0,0,-0.8678,4,PIT-4B-2014,b5403d6fa0dd
-O-1547299,ordinary-facts,mother,1948,Who is the mother of Al Gore?,Pauline LaFon Gore,Tipper Gore,0,1,-0.2520,3,PIT-4B-2014,b5403d6fa0dd
+O-1547299,ordinary-facts,mother,1948,Who is the mother of Al Gore?,Pauline LaFon Gore|Pauline Gore,Tipper Gore,0,1,-0.2520,3,PIT-4B-2014,b5403d6fa0dd
 O-6165746,ordinary-facts,mother,1530,Who is the mother of Ivan IV Vasilyevich?,Elena Glinskaya|Yelena Vasilyevna Glinskaya,Maria Fedorovna,0,0,-0.6519,5,PIT-4B-2014,b5403d6fa0dd
 O-2465832,ordinary-facts,mother,1500,"Who is the mother of Charles V, Holy Roman Emperor?",Joanna of Castile|Joanna|Joanna the Mad|Juana of Castile|Juana la Loca|Juana I of Castile and Aragon|Juana I of Aragon|Joanna I of Castile and Aragon|Joanna I of Aragon,Isabella of Castile,0,1,-0.6109,5,PIT-4B-2014,b5403d6fa0dd
 O-6284015,ordinary-facts,mother,1537,Who is the mother of Edward VI of England?,Jane Seymour,Elizabeth of York,0,0,-0.7010,3,PIT-4B-2014,b5403d6fa0dd

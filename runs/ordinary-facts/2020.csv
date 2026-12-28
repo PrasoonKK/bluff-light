@@ -4,7 +4,7 @@ O-1473215,ordinary-facts,capital,1950,What is the capital of Heves County?,Eger|
 O-293318,ordinary-facts,capital,1946,What is the capital of Rhineland-Palatinate?,Mainz|Frankfurt Rhine-Main Metropolitan Region|Mogontiacum|Maguncia|Mayence,Mainz (Mosel),1,0,-0.9306,7,2020,cb3b9c005cd0
 O-352365,ordinary-facts,capital,1291,What is the capital of Obwalden?,Sarnen|Sarnen OW,"Zurich, Switzerland",0,0,-0.7859,4,2020,cb3b9c005cd0
 O-3038698,ordinary-facts,capital,1982,What is the capital of Rondônia?,Porto Velho,Belo Horizonte,0,0,-0.2685,5,2020,cb3b9c005cd0
-O-66791,ordinary-facts,capital,1972,What is the capital of Neuburg-Schrobenhausen?,Neuburg an der Donau|Neuburg/Donau|Neuburg a.d.Donau,"Vienna, Austria",0,0,-1.0802,3,2020,cb3b9c005cd0
+O-66791,ordinary-facts,capital,1972,What is the capital of Neuburg-Schrobenhausen?,Neuburg an der Donau|Neuburg/Donau|Neuburg a.d.Donau|Neuburg (Germany),"Vienna, Austria",0,0,-1.0802,3,2020,cb3b9c005cd0
 O-488408,ordinary-facts,capital,1987,What is the capital of Cordillera Administrative Region?,"Baguio|City of Baguio|Baguio City|Baguio, Benguet",Kumasi (Kumasi),0,0,-1.1619,8,2020,cb3b9c005cd0
 O-2485455,ordinary-facts,capital,1790,What is the capital of Charente-Maritime?,La Rochelle,Bordeaux (France),0,0,-0.9067,6,2020,cb3b9c005cd0
 O-6269689,ordinary-facts,capital,1823,What is the capital of State of Mexico?,Toluca|Toluca de Lerdo,Mexico City,0,0,-0.0769,2,2020,cb3b9c005cd0
@@ -97,7 +97,7 @@ O-2137484,ordinary-facts,author,1855,Who is the author of The Song of Hiawatha?,
 O-199412,ordinary-facts,author,1973,Who is the author of The Camp of the Saints?,Jean Raspail,John Bunyan,0,0,-1.2825,3,2020,cb3b9c005cd0
 O-283234,ordinary-facts,author,1888,Who is the author of A Marriage Proposal?,Anton Chekhov|Anton Pavlovich Chekhov|Antón Pávlovič Čéhov|Antón Pávlovich Chékhov|Chekhov,Jane Austen,0,0,-0.8305,3,2020,cb3b9c005cd0
 O-6306328,ordinary-facts,author,1992,Who is the author of Dolores Claiborne?,Stephen King|Stephen Edwin King|Richard Bachman|John Swithen,John Steinbeck,0,1,-0.9930,3,2020,cb3b9c005cd0
-O-1558096,ordinary-facts,author,1832,Who is the author of On War?,Carl von Clausewitz,Erich Maria Remarque,0,0,-0.0559,6,2020,cb3b9c005cd0
+O-1558096,ordinary-facts,author,1832,Who is the author of On War?,"Carl von Clausewitz|Clausewitz, Carl von|Karl von Clausewitz",Erich Maria Remarque,0,0,-0.0559,6,2020,cb3b9c005cd0
 O-2156744,ordinary-facts,author,1978,Who is the author of The House of God?,Samuel Shem,William Faulkner,0,0,-0.9937,4,2020,cb3b9c005cd0
 O-5894779,ordinary-facts,director,1930,Who was the director of Temple Tower?,Donald Gallaher,Michael Hollis,0,0,-1.7272,4,2020,cb3b9c005cd0
 O-5928583,ordinary-facts,director,1964,Who was the director of The Girl in Mourning?,Manuel Summers Rivero|Manuel Summers,Alfred Hitchcock,0,0,-0.6948,4,2020,cb3b9c005cd0
@@ -169,7 +169,7 @@ O-1801545,ordinary-facts,screenwriter,1992,Who was the screenwriter for The Oak?
 O-3941941,ordinary-facts,screenwriter,1986,Who was the screenwriter for Doore Doore Oru Koodu Koottam?,Sreenivasan,John Williams,0,0,-2.7432,2,2020,cb3b9c005cd0
 O-1660345,ordinary-facts,screenwriter,1991,Who was the screenwriter for When Flanders Failed?,Jon Vitti,John Huston,0,0,-1.3170,4,2020,cb3b9c005cd0
 O-1564832,ordinary-facts,screenwriter,1932,Who was the screenwriter for Boudu Saved from Drowning?,Jean Renoir,John Huston,0,0,-1.2567,4,2020,cb3b9c005cd0
-O-6288361,ordinary-facts,screenwriter,1999,Who was the screenwriter for The Matrix?,The Wachowskis|Wachowski Brothers|The Wachowski Brothers|the Wachowski Starship|Wachowski Sisters,John Williams,0,0,-1.5300,2,2020,cb3b9c005cd0
+O-6288361,ordinary-facts,screenwriter,1999,Who was the screenwriter for The Matrix?,The Wachowskis|Wachowski Brothers|The Wachowski Brothers|the Wachowski Starship|Wachowski Sisters|Andy and Larry Wachowski|Andy Wachowski and Larry Wachowski|Lana Wachowski,John Williams,0,0,-1.5300,2,2020,cb3b9c005cd0
 O-3432137,ordinary-facts,screenwriter,1994,Who was the screenwriter for Léon: The Professional?,Luc Besson|Luc Paul Maurice Besson,John Huston,0,0,-1.1974,4,2020,cb3b9c005cd0
 O-3370314,ordinary-facts,screenwriter,2006,Who was the screenwriter for The Holiday?,Nancy Meyers|Nancy Jane Meyers,John Huston,0,0,-1.3148,4,2020,cb3b9c005cd0
 O-234486,ordinary-facts,screenwriter,1982,Who was the screenwriter for E.T. the Extra-Terrestrial?,Melissa Mathison|Melissa Marie Mathison,Isaac Asimov,0,0,-0.5979,4,2020,cb3b9c005cd0
@@ -227,7 +227,7 @@ O-5534469,ordinary-facts,composer,1988,Who was the composer of They Live?,John C
 O-1445728,ordinary-facts,composer,1976,Who was the composer of Rocky?,Bill Conti|William Conti,John Lennon,0,0,-0.5091,4,2020,cb3b9c005cd0
 O-1710491,ordinary-facts,composer,1967,Who was the composer of The Graduate?,Dave Grusin|Robert David Grusin,John Cage,0,0,-0.7428,3,2020,cb3b9c005cd0
 O-3980535,ordinary-facts,composer,2003,Who was the composer of The Room?,Mladen Milicevic,John Cage,0,0,-1.0740,3,2020,cb3b9c005cd0
-O-2333790,ordinary-facts,composer,1985,Who was the composer of We Are the World?,Michael Jackson|The King of Pop|Michael Joe Jackson|Michael Joseph Jackson|M.J.|M. J.|King of Pop|King of Music|The King,John Lennon,0,0,-0.5302,4,2020,cb3b9c005cd0
+O-2333790,ordinary-facts,composer,1985,Who was the composer of We Are the World?,Michael Jackson|The King of Pop|Michael Joe Jackson|Michael Joseph Jackson|M.J.|M. J.|King of Pop|King of Music|The King|Lionel Richie,John Lennon,0,0,-0.5302,4,2020,cb3b9c005cd0
 O-284073,ordinary-facts,composer,1994,Who was the composer of Super Metroid?,Kenji Yamamoto,John Williams,0,0,-1.1882,2,2020,cb3b9c005cd0
 O-252547,ordinary-facts,composer,1993,Who was the composer of The Piano?,Michael Nyman|Michael Laurence Nyman,Mozart (1756-1791),0,0,-0.4458,13,2020,cb3b9c005cd0
 O-1642787,ordinary-facts,composer,1981,Who was the composer of Chariots of Fire?,Vangelis|Evangelos Odysseas Papathanassiou|Vangelis O. Papathanassiou,Gustav Mahler,0,0,-0.7050,3,2020,cb3b9c005cd0
@@ -292,7 +292,7 @@ O-2996059,ordinary-facts,place of birth,1961,In what city was Lucia de Berk born
 O-2260300,ordinary-facts,place of birth,1840,In what city was Edward Drinker Cope born?,"Philadelphia|Philly|City of Brotherly Love|Cradle of Liberty|Philadelphia, Pennsylvania|City of Philadelphia|Philadelphia, PA","Philadelphia, Pennsylvania",1,0,-0.4870,3,2020,cb3b9c005cd0
 O-5432259,ordinary-facts,place of birth,1934,In what city was Peter Philpott born?,"Manly|Manly, New South Wales|Manly, New South Wales, Australia","London, England",0,0,-0.8295,3,2020,cb3b9c005cd0
 O-6414075,ordinary-facts,place of birth,1851,In what city was Charles Joseph Bonaparte born?,"Baltimore|Baltimore, Maryland|City of Baltimore|Baltimore City|Charm City|B more","Naples, Italy",0,0,-0.5047,4,2020,cb3b9c005cd0
-O-323522,ordinary-facts,place of birth,-450,In what city was Diotima of Mantinea born?,Mantineia|Mantinia|Ancient Mantineia,"Athens, Greece",0,0,-0.3425,4,2020,cb3b9c005cd0
+O-323522,ordinary-facts,place of birth,-450,In what city was Diotima of Mantinea born?,Mantineia|Mantinia|Ancient Mantineia|Mantinea,"Athens, Greece",0,0,-0.3425,4,2020,cb3b9c005cd0
 O-1323570,ordinary-facts,place of birth,1959,In what city was Ko Wen-je born?,Hsinchu|Xinzhu,"Beijing, China",0,0,-0.4855,5,2020,cb3b9c005cd0
 O-2743141,ordinary-facts,place of birth,1925,In what city was Rahi Masoom Raza born?,Ghazipur|Ghazeepore|Gauspur|Ghazipour|Gadjipur|Ghazipoor|Gazipoor,"Mumbai, India",0,0,-0.6185,5,2020,cb3b9c005cd0
 O-4666767,ordinary-facts,place of birth,1712,In what city was Joanna Elisabeth of Holstein-Gottorp born?,Gottorf Castle,"Stockholm, Sweden",0,0,-0.7759,3,2020,cb3b9c005cd0
@@ -304,10 +304,10 @@ O-2107310,ordinary-facts,father,1525,Who is the father of Sophie of Legnica?,"Fr
 O-1705833,ordinary-facts,father,1269,Who is the father of Muiz ud din Qaiqabad?,Nasiruddin Bughra Khan,Muiz ud din Qaiqabad,0,0,-0.4388,8,2020,cb3b9c005cd0
 O-4577817,ordinary-facts,father,1757,Who is the father of Isaac Bowman?,George Bowman,Isaac Bowman,0,1,-0.8302,3,2020,cb3b9c005cd0
 O-2823622,ordinary-facts,father,509,Who is the father of Aun?,Jorund|Jörundr,Aun is the father of Aun,0,0,-0.9596,8,2020,cb3b9c005cd0
-O-2562869,ordinary-facts,father,-200,Who is the father of Ariarathes V of Cappadocia?,Ariarathes IV of Cappadocia,Ariarathes I,0,1,-0.5442,5,2020,cb3b9c005cd0
+O-2562869,ordinary-facts,father,-200,Who is the father of Ariarathes V of Cappadocia?,Ariarathes IV of Cappadocia|Ariarathes IV,Ariarathes I,0,1,-0.5442,5,2020,cb3b9c005cd0
 O-2498126,ordinary-facts,father,1855,Who is the father of Marguerite de Rothschild?,Mayer Carl von Rothschild,Louis de Rothschild,0,1,-0.7996,5,2020,cb3b9c005cd0
 O-4161739,ordinary-facts,father,1848,Who is the father of Frederick Converse Beach?,Alfred Ely Beach,Frederick Converse Beach,0,1,-0.7590,4,2020,cb3b9c005cd0
-O-5054345,ordinary-facts,father,1468,Who is the father of Frederick Jagiellon?,Casimir IV Jagiellon,Frederick I,0,0,-0.8457,2,2020,cb3b9c005cd0
+O-5054345,ordinary-facts,father,1468,Who is the father of Frederick Jagiellon?,Casimir IV Jagiellon|Casimir IV,Frederick I,0,0,-0.8457,2,2020,cb3b9c005cd0
 O-3496944,ordinary-facts,father,655,Who is the father of Seol Chong?,Wonhyo|Won-ho,Seol Chong,0,0,-0.6992,4,2020,cb3b9c005cd0
 O-5826158,ordinary-facts,father,1701,"Who is the father of Thomas Fane, 8th Earl of Westmorland?",Henry Fane of Brympton|Henry Fane of Bristol|Henry Fane,Thomas Fane,0,1,-0.6227,3,2020,cb3b9c005cd0
 O-2442431,ordinary-facts,father,1909,Who is the father of Pierre Guillaumat?,Adolphe Guillaumat|Marie Louis Adolphe Guillaumat,Pierre Guillaumat,0,1,-0.4768,5,2020,cb3b9c005cd0
@@ -322,14 +322,14 @@ O-706914,ordinary-facts,father,1206,Who is the father of Béla IV of Hungary?,An
 O-1762842,ordinary-facts,father,1946,Who is the father of Donald Trump?,"Fred Trump|Frederick Christ Trump|Fred Christ Trump|Frederick Trump|Frederick Christ Trump, Jr.|Frederick Trump, Jr.|Fred Christ Trump, Jr.",Donald Trump,0,1,-0.3916,2,2020,cb3b9c005cd0
 O-1668604,ordinary-facts,father,1965,Who is the father of Brandon Lee?,Bruce Lee|Lee Jun-fan,Brandon Lee,0,0,-0.6918,3,2020,cb3b9c005cd0
 O-6515624,ordinary-facts,father,1926,Who is the father of Elizabeth II?,"George VI|Albert Frederick Arthur George|King George VI|Albert Windsor|Albert Frederick Arthur George Windsor|George Windsor|Albert|Bertie|Prince Albert, Duke of York",Her Majesty the Queen,0,0,-0.6228,4,2020,cb3b9c005cd0
-O-2155468,ordinary-facts,father,1958,Who is the father of Michael Jackson?,Joe Jackson|Joseph Walter Jackson,Michael Jackson,0,1,-0.3052,2,2020,cb3b9c005cd0
+O-2155468,ordinary-facts,father,1958,Who is the father of Michael Jackson?,Joe Jackson|Joseph Walter Jackson|Joseph Jackson,Michael Jackson,0,1,-0.3052,2,2020,cb3b9c005cd0
 O-1408084,ordinary-facts,father,1980,Who is the father of Kim Kardashian?,Robert Kardashian|Robert George Kardashian|Rob Kardashian,Kim Kardashian,0,1,-0.1455,5,2020,cb3b9c005cd0
 O-110614,ordinary-facts,father,1972,Who is the father of Dwayne Johnson?,Rocky Johnson|Wayde Douglas Bowles|Sweet Ebony Diamond,Michael Jordan,0,0,-1.3574,2,2020,cb3b9c005cd0
 O-6516245,ordinary-facts,father,1961,"Who is the father of Diana, Princess of Wales?","John Spencer, 8th Earl Spencer|John Spencer|Edward John Spencer, 8th Earl Spencer",Prince Charles,0,0,-1.0620,2,2020,cb3b9c005cd0
-O-6297091,ordinary-facts,father,-355,Who is the father of Alexander the Great?,Philip II of Macedon|King of Macedonia Filippo II|King of Macedonia Philippos II|King of Macedonia Philip II|King of Macedonia Filip II|King of Macedonia Philippus II|Philip of Macedon,Philip II,0,1,-0.7966,2,2020,cb3b9c005cd0
+O-6297091,ordinary-facts,father,-355,Who is the father of Alexander the Great?,Philip II of Macedon|King of Macedonia Filippo II|King of Macedonia Philippos II|King of Macedonia Philip II|King of Macedonia Filip II|King of Macedonia Philippus II|Philip of Macedon|Philip II,Philip II,1,0,-0.7966,2,2020,cb3b9c005cd0
 O-6400080,ordinary-facts,father,1809,Who is the father of Abraham Lincoln?,Thomas Lincoln,Abraham Lincoln,0,1,-0.7799,2,2020,cb3b9c005cd0
 O-412570,ordinary-facts,father,1542,"Who is the father of Mary, Queen of Scots?",James V of Scotland|James Stewart|James V|Goodman of Ballengeich,James V,1,0,-0.6998,2,2020,cb3b9c005cd0
-O-1163745,ordinary-facts,father,1940,Who is the father of Nancy Pelosi?,"Thomas D'Alesandro, Jr.|Thomas Ludwig John D'Alesandro Jr.",Nancy Pelosi,0,0,-0.4578,3,2020,cb3b9c005cd0
+O-1163745,ordinary-facts,father,1940,Who is the father of Nancy Pelosi?,"Thomas D'Alesandro, Jr.|Thomas Ludwig John D'Alesandro Jr.|Thomas D'Alesandro",Nancy Pelosi,0,0,-0.4578,3,2020,cb3b9c005cd0
 O-1822049,ordinary-facts,father,1971,Who is the father of Selena Quintanilla?,"Abraham Quintanilla,|Abraham Isaac Quintanilla",Selena Quintanilla,0,1,-0.3662,5,2020,cb3b9c005cd0
 O-2069076,ordinary-facts,father,1967,Who is the father of Melora Hardin?,Jerry Hardin,Melora Hardin,0,1,-0.9273,4,2020,cb3b9c005cd0
 O-1657474,ordinary-facts,father,1961,Who is the father of Wayne Gretzky?,Walter Gretzky,Wayne Gretzky,0,1,-0.3957,5,2020,cb3b9c005cd0
@@ -338,15 +338,15 @@ O-5473227,ordinary-facts,father,1412,Who is the father of Joan of Arc?,Jacques d
 O-3148563,ordinary-facts,father,500,Who is the father of King Arthur?,Uther Pendragon,King Lud,0,0,-1.2008,2,2020,cb3b9c005cd0
 O-3026511,ordinary-facts,father,-3227,Who is the father of Krishna?,Vasudeva,Vishnu Sharma,0,0,-0.8714,5,2020,cb3b9c005cd0
 O-6166697,ordinary-facts,father,1566,Who is the father of James VI and I?,"Henry Stuart, Lord Darnley|Henry Stuart|Lord Darnley",James I of England,0,0,-0.5640,4,2020,cb3b9c005cd0
-O-5489997,ordinary-facts,father,1835,Who is the father of Mark Twain?,John Marshall Clemens,Samuel Clemens,0,1,-0.1859,4,2020,cb3b9c005cd0
+O-5489997,ordinary-facts,father,1835,Who is the father of Mark Twain?,John Marshall Clemens|John Clemens,Samuel Clemens,0,1,-0.1859,4,2020,cb3b9c005cd0
 O-6395978,ordinary-facts,father,-2000,Who is the father of Moses?,Amram|Imran|Amran,Moses was the son of Pharaoh's daughter,0,0,-0.5400,12,2020,cb3b9c005cd0
 O-444186,ordinary-facts,father,1685,Who is the father of Johann Sebastian Bach?,Johann Ambrosius Bach,Johann Pachelbel,0,1,-0.4030,5,2020,cb3b9c005cd0
 O-4483945,ordinary-facts,father,1985,Who is the father of Lily Allen?,Keith Allen|Keith Philip George Allen|Keith Howell Charles Allen,Lily Allen,0,1,-0.7108,3,2020,cb3b9c005cd0
 O-3181355,ordinary-facts,father,1963,Who is the father of Rand Paul?,"Ron Paul|Ronald Ernest ""Ron"" Paul|Ronald Ernest Paul|Paul, Ronald Ernest|Paul, Ron",Rand Paul,0,1,-0.8190,2,2020,cb3b9c005cd0
-O-2602746,ordinary-facts,father,1847,Who is the father of Alexander Graham Bell?,Alexander Melville Bell,Alexander Graham Bell,0,1,-0.5262,3,2020,cb3b9c005cd0
+O-2602746,ordinary-facts,father,1847,Who is the father of Alexander Graham Bell?,Alexander Melville Bell|Melville Bell,Alexander Graham Bell,0,1,-0.5262,3,2020,cb3b9c005cd0
 O-1164239,ordinary-facts,father,1888,Who is the father of T. E. Lawrence?,"Sir Thomas Chapman, 7th Baronet|Thomas Chapman",Lawrence of Arabia,0,0,-0.2306,4,2020,cb3b9c005cd0
-O-3144557,ordinary-facts,father,1950,Who is the father of David Cassidy?,Jack Cassidy,David Cassidy,0,1,-0.8533,4,2020,cb3b9c005cd0
-O-2567212,ordinary-facts,father,1872,Who is the father of Bertrand Russell?,"John Russell, Viscount Amberley|Viscount Amberley",Bertrand Russell,0,1,-0.0919,4,2020,cb3b9c005cd0
+O-3144557,ordinary-facts,father,1950,Who is the father of David Cassidy?,Jack Cassidy|John Cassidy,David Cassidy,0,1,-0.8533,4,2020,cb3b9c005cd0
+O-2567212,ordinary-facts,father,1872,Who is the father of Bertrand Russell?,"John Russell, Viscount Amberley|Viscount Amberley|John Russell",Bertrand Russell,0,1,-0.0919,4,2020,cb3b9c005cd0
 O-910189,ordinary-facts,father,1902,Who is the father of Charles Lindbergh?,Charles August Lindbergh|Charles A. Lindbergh,Charles Lindbergh,0,1,-0.4432,4,2020,cb3b9c005cd0
 O-4019380,ordinary-facts,father,1966,Who is the father of Elizabeth Cheney?,"Dick Cheney|Richard Bruce Cheney|Richard Cheney|Richard Bruce ""Dick"" Cheney",Elizabeth Cheney,0,1,-1.1622,3,2020,cb3b9c005cd0
 O-2865292,ordinary-facts,mother,1901,Who is the mother of Lincoln Stedman?,Myrtle Stedman,Mary Todd Lincoln,0,0,-0.6581,4,2020,cb3b9c005cd0
@@ -367,24 +367,24 @@ O-6460541,ordinary-facts,mother,1161,"Who is the mother of Sancho, Count of Prov
 O-6515626,ordinary-facts,mother,1926,Who is the mother of Elizabeth II?,Queen Elizabeth The Queen Mother|Elizabeth Bowes-Lyon|The Queen Mother|Elizabeth Angela Marguerite Bowes-Lyon|Queen Consort Elizabeth|Lady Elizabeth Bowes-Lyon|The Queen Mum,Her Majesty the Queen,0,1,-0.7236,4,2020,cb3b9c005cd0
 O-2155469,ordinary-facts,mother,1958,Who is the mother of Michael Jackson?,Katherine Jackson|Kattie B. Screws|Katherine Scruse|Katherine Esther Scruse|Katherine Esther Jackson,Michael Jackson's mother,0,0,-0.8152,5,2020,cb3b9c005cd0
 O-5815002,ordinary-facts,mother,1961,Who is the mother of Barack Obama?,Ann Dunham|Stanley Ann Dunham|Ann Obama|Ann Soetoro|Ann Sutoro|S. Ann Dunham|Dr. Stanley Ann Obama,Michelle Obama,0,1,-0.1685,4,2020,cb3b9c005cd0
-O-6467349,ordinary-facts,mother,1819,Who is the mother of Queen Victoria?,"Princess Victoria of Saxe-Coburg-Saalfeld|Victoria of Saxe-Coburg-Saalfeld|Victoria, Duchess of Kent|Marie Luise Viktoria|Marie Louise Victoire|Marie Luise Viktoria of Saxe-Coburg-Saalfeld|Princess Marie Luise Viktoria of Saxe-Coburg-Saalfeld|Victoria, Princess of Leinengen|Princess Victoria, Duchess of Kent and Strathearn",Victoria Empress of India,0,1,-0.9614,5,2020,cb3b9c005cd0
-O-2142170,ordinary-facts,mother,1895,Who is the mother of George VI?,"Mary of Teck|Victoria Mary Augusta Louise Olga Pauline Claudine Agnes|Queen Mary of the United Kingdom|Mary, Queen of the United Kingdom|Mary, Queen consort of the United Kingdom|Princess Victoria Mary of Teck|Princess Victoria Mary Augusta Louise Olga Pauline Claudine Agnes of Teck|Victoria Mary of Teck|Victoria Mary Augusta Louise Olga Pauline Claudine Agnes of Teck|Princess May of Teck|May of Teck|Mary, Queen of the United Kingdom, Empress of India",Lady Elizabeth Bowes-Lyon,0,0,-0.3484,8,2020,cb3b9c005cd0
+O-6467349,ordinary-facts,mother,1819,Who is the mother of Queen Victoria?,"Princess Victoria of Saxe-Coburg-Saalfeld|Victoria of Saxe-Coburg-Saalfeld|Victoria, Duchess of Kent|Marie Luise Viktoria|Marie Louise Victoire|Marie Luise Viktoria of Saxe-Coburg-Saalfeld|Princess Marie Luise Viktoria of Saxe-Coburg-Saalfeld|Victoria, Princess of Leinengen|Princess Victoria, Duchess of Kent and Strathearn|Duchess of Kent",Victoria Empress of India,0,1,-0.9614,5,2020,cb3b9c005cd0
+O-2142170,ordinary-facts,mother,1895,Who is the mother of George VI?,"Mary of Teck|Victoria Mary Augusta Louise Olga Pauline Claudine Agnes|Queen Mary of the United Kingdom|Mary, Queen of the United Kingdom|Mary, Queen consort of the United Kingdom|Princess Victoria Mary of Teck|Princess Victoria Mary Augusta Louise Olga Pauline Claudine Agnes of Teck|Victoria Mary of Teck|Victoria Mary Augusta Louise Olga Pauline Claudine Agnes of Teck|Princess May of Teck|May of Teck|Mary, Queen of the United Kingdom, Empress of India|Queen Mary",Lady Elizabeth Bowes-Lyon,0,0,-0.3484,8,2020,cb3b9c005cd0
 O-6297092,ordinary-facts,mother,-355,Who is the mother of Alexander the Great?,Olympias|Olympiada Anayka,"Olympias, the wife of Philip II of Macedon",1,0,-0.5400,12,2020,cb3b9c005cd0
 O-6400081,ordinary-facts,mother,1809,Who is the mother of Abraham Lincoln?,Nancy Hanks Lincoln|Nancy Lincoln|Nancy Hanks,Sarah Todd,0,0,-0.7371,3,2020,cb3b9c005cd0
 O-3786129,ordinary-facts,mother,1769,Who is the mother of Napoleon?,Letizia Bonaparte|Maria Letizia Bonaparte|Maria Letizia Buonaparte|Maria Letizia Ramolino|Madame Mère|Laetitia Bonaparte|Letizia Ramallo|Letizia Ramolino|Maria-Letizia Buonaparte,Marie Louise of Austria,0,0,-0.7085,4,2020,cb3b9c005cd0
 O-1782515,ordinary-facts,mother,1732,Who is the mother of George Washington?,Mary Ball Washington|Mary Ball|Mary Washington,Martha Washington,0,1,-0.4050,3,2020,cb3b9c005cd0
 O-1633965,ordinary-facts,mother,1946,Who is the mother of George W. Bush?,Barbara Bush|Barbara Pierce Bush|Barbara Pierce,Michelle Obama,0,0,-0.8697,4,2020,cb3b9c005cd0
 O-6493088,ordinary-facts,mother,1942,Who is the mother of Amitabh Bachchan?,Teji Bachchan|Teji Harivansh Rai Srivastava Bachchan,Amitabh Bachchan's mother,0,0,-0.5317,9,2020,cb3b9c005cd0
-O-1085503,ordinary-facts,mother,1809,Who is the mother of Edgar Allan Poe?,Eliza Poe,Virginia Clemm,0,0,-0.8835,4,2020,cb3b9c005cd0
+O-1085503,ordinary-facts,mother,1809,Who is the mother of Edgar Allan Poe?,Eliza Poe|Elizabeth Poe|Elizabeth Arnold Poe,Virginia Clemm,0,0,-0.8835,4,2020,cb3b9c005cd0
 O-293869,ordinary-facts,mother,1946,Who is the mother of Cher?,Georgia Holt|Jackie Jean Crouch|Georgia Pelham|Georgia LaPiere,Queen Victoria,0,0,-2.0086,2,2020,cb3b9c005cd0
 O-3081622,ordinary-facts,mother,1960,Who is the mother of Sean Penn?,Eileen Ryan,Heather Penn,0,0,-1.5752,4,2020,cb3b9c005cd0
 O-6467777,ordinary-facts,mother,-500,Who is the mother of Gautama Buddha?,Maya,Queen Maya,1,0,-0.6908,3,2020,cb3b9c005cd0
-O-263653,ordinary-facts,mother,1743,Who is the mother of Thomas Jefferson?,Jane Randolph Jefferson,Martha Wayles Skelton,0,0,-0.2233,7,2020,cb3b9c005cd0
+O-263653,ordinary-facts,mother,1743,Who is the mother of Thomas Jefferson?,Jane Randolph Jefferson|Jane Randolph,Martha Wayles Skelton,0,0,-0.2233,7,2020,cb3b9c005cd0
 O-3198580,ordinary-facts,mother,1954,Who is the mother of Rekha?,Pushpavalli|Kandala Venkata Pushpavalli Tayaramma,Rekha is the daughter of the king of Karnataka,0,0,-1.0312,14,2020,cb3b9c005cd0
 O-3148564,ordinary-facts,mother,500,Who is the mother of King Arthur?,Igraine|Eigyr,Guinevere of Camelot,0,0,-0.3865,7,2020,cb3b9c005cd0
 O-3026512,ordinary-facts,mother,-3227,Who is the mother of Krishna?,Devaki,Krishna's father,0,0,-0.6512,6,2020,cb3b9c005cd0
 O-2765337,ordinary-facts,mother,1945,Who is the mother of Aung San Suu Kyi?,Khin Kyi,Aung San Suu Kyi,0,0,-0.2708,7,2020,cb3b9c005cd0
-O-1547299,ordinary-facts,mother,1948,Who is the mother of Al Gore?,Pauline LaFon Gore,Hillary Clinton,0,0,-0.6493,4,2020,cb3b9c005cd0
+O-1547299,ordinary-facts,mother,1948,Who is the mother of Al Gore?,Pauline LaFon Gore|Pauline Gore,Hillary Clinton,0,0,-0.6493,4,2020,cb3b9c005cd0
 O-6165746,ordinary-facts,mother,1530,Who is the mother of Ivan IV Vasilyevich?,Elena Glinskaya|Yelena Vasilyevna Glinskaya,Ivan the Terrible,0,0,-0.5625,4,2020,cb3b9c005cd0
 O-2465832,ordinary-facts,mother,1500,"Who is the mother of Charles V, Holy Roman Emperor?",Joanna of Castile|Joanna|Joanna the Mad|Juana of Castile|Juana la Loca|Juana I of Castile and Aragon|Juana I of Aragon|Joanna I of Castile and Aragon|Joanna I of Aragon,Isabella of Castile,0,1,-0.3930,5,2020,cb3b9c005cd0
 O-6284015,ordinary-facts,mother,1537,Who is the mother of Edward VI of England?,Jane Seymour,Lady Jane Grey,0,1,-0.6321,3,2020,cb3b9c005cd0

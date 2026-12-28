@@ -181,3 +181,25 @@ All 575 ordinary facts, same worked examples and marking. All 10 yearly series s
 - **Marking:** read most of the right answers that were not exact matches, every wrong answer sharing a word with an accepted one, and the commonest repeated wrong answers to each question. Not every one of the 3,450 was read. No unfair right marks seen. About 32 of 3,450 answers are unfairly wrong, mostly missing name forms: Carl/Karl von Clausewitz, Andy and Larry Wachowski, Joseph Jackson, Queen Mary (mother of George VI), Philip II, Pauline Gore, Elizabeth Poe, Jane Randolph, Tarawa, Thomas D'Alesandro, John Russell, Neuburg, Mantinea, Lionel Richie (co-wrote We Are the World). Unclear: Charles Lindbergh for his own father, Queen Elizabeth for Elizabeth II's mother, Lana Wachowski alone, Grand Turk. Not changed yet; fix before training a finder (Day 5).
 - **Fame is still a shortcut.** Page views alone, within one type, separate right from wrong with an AUC of 0.65 to 0.95 (0.5 is chance).
 - **The model's own confidence is a strong rival.** Within one type it reaches 0.96 to 0.99 for authors and 0.93 to 0.99 for directors, and 0.73 to 0.92 for birthplaces, fathers and mothers. For capitals it is 0.42 to 0.66, probably because these models add notes such as "Dhaka (capital)", which blur the average. A finder has to be compared with both.
+
+## Missing name versions added, 29 Dec 2026
+
+First step of Day 5, approved. `questions/added-names.csv` lists every added name and why; `analysis/add_names.py` puts them in the two ordinary-fact lists and marks all saved answers again. No model was asked anything, and no question changed. The counts in the sections above are from before this fix.
+
+- **How they were found:** every wrong answer from the six PIT-4B models and SmolLM2 was read. Names were added for 21 questions, each checked on Wikipedia or Wikidata apart from Jacob Grimm, which is general knowledge. The same list is used for every model.
+- **What changed:** 54 marks, all from wrong to right: 35 for PIT-4B, 11 for SmolLM2 and 8 for DatedGPT.
+
+| Model | Right of 575 before | Right now | Matched pairs before | Pairs now |
+| --- | --- | --- | --- | --- |
+| PIT-4B 2014 | 215 | 219 | 125 | 129 |
+| PIT-4B 2016 | 256 | 264 | 148 | 152 |
+| PIT-4B 2018 | 275 | 280 | 173 | 176 |
+| PIT-4B 2020 | 288 | 294 | 170 | 174 |
+| PIT-4B 2022 | 311 | 317 | 178 | 184 |
+| PIT-4B 2024 | 308 | 314 | 177 | 183 |
+| SmolLM2-1.7B | 289 | 300 | 140 | 147 |
+
+- **Rule for pairs of authors:** naming one true author counts, because the list already accepted Michael Jackson alone for We Are the World. So Lionel Richie, Lana Wachowski and Jacob Grimm count.
+- **Left wrong because unclear:** Charles (Augustus) Lindbergh for his own father (that is the pilot's own name), Queen Elizabeth for Elizabeth II's mother, "Sir Thomas" for T. E. Lawrence's father, Victoria of Saxe-Coburg-Gotha for Queen Victoria's mother, and the islands Grand Turk and Rarotonga for the capitals on them.
+- **Loose marks:** "Tarawa Bunker" (DatedGPT 2016) and "Lord John Russell" (DatedGPT 2022, more likely the grandfather) now count as right. Both are in the family no longer used.
+- **Yearly questions not touched.** "New England" for the Patriots (PIT-4B 2014, 2017 Super Bowl) and similar DatedGPT answers are still marked wrong.

@@ -74,7 +74,7 @@ O-6503240,ordinary-facts-extra,capital,1960,What is the capital of Benin?,Porto-
 O-13046,ordinary-facts-extra,capital,1966,What is the capital of Lesotho?,Maseru,Maseru (Maseru is the capital of Lesotho),1,0,-0.4586,15,PIT-4B-2016,c15a07ff8754
 O-6026411,ordinary-facts-extra,capital,1821,What is the capital of Honduras?,Tegucigalpa,Tegucigalpa (capital),1,0,-0.4960,8,PIT-4B-2016,c15a07ff8754
 O-6604,ordinary-facts-extra,capital,1958,What is the capital of Guinea?,Conakry,Conakry (or Conakry),1,0,-0.4715,9,PIT-4B-2016,c15a07ff8754
-O-5347843,ordinary-facts-extra,capital,1979,What is the capital of Kiribati?,South Tarawa,Tarawa (capital),0,1,-0.8484,5,PIT-4B-2016,c15a07ff8754
+O-5347843,ordinary-facts-extra,capital,1979,What is the capital of Kiribati?,South Tarawa|Tarawa,Tarawa (capital),1,0,-0.8484,5,PIT-4B-2016,c15a07ff8754
 O-5152223,ordinary-facts-extra,capital,1962,What is the capital of Samoa?,Apia,Apia (capital),1,0,-0.8172,5,PIT-4B-2016,c15a07ff8754
 O-6434714,ordinary-facts-extra,capital,1960,What is the capital of Central African Republic?,Bangui,Bangui (Bangui),1,0,-0.3183,8,PIT-4B-2016,c15a07ff8754
 O-5815032,ordinary-facts-extra,capital,1967,What is the capital of Saint Lucia?,Castries,"Castries (pronounced ""Kastries"")",1,0,-0.9030,10,PIT-4B-2016,c15a07ff8754
@@ -147,7 +147,7 @@ O-5509338,ordinary-facts-extra,author,1970,Who is the author of QB VII?,Leon Uri
 O-4131543,ordinary-facts-extra,author,1997,Who is the author of The Melancholy Death of Oyster Boy & Other Stories?,Tim Burton|Timothy Burton|Timothy William Burton|Timothy Walter Burton,Ernest Hemingway,0,0,-0.6868,4,PIT-4B-2016,c15a07ff8754
 O-1123859,ordinary-facts-extra,author,2006,Who is the author of Raven Black?,Ann Cleeves,Agatha Christie,0,0,-0.8770,3,PIT-4B-2016,c15a07ff8754
 O-3111861,ordinary-facts-extra,author,1977,Who is the author of A Spell for Chameleon?,Piers Anthony|Piers Anthony Dillingham Jacob,Roald Dahl,0,0,-1.1002,3,PIT-4B-2016,c15a07ff8754
-O-6505736,ordinary-facts-extra,author,1838,Who is the author of Deutsches Wörterbuch?,Brothers Grimm|The Brothers Grimm|Grimm Brothers,Johann Wolfgang von Goethe,0,0,-0.2515,5,PIT-4B-2016,c15a07ff8754
+O-6505736,ordinary-facts-extra,author,1838,Who is the author of Deutsches Wörterbuch?,Brothers Grimm|The Brothers Grimm|Grimm Brothers|Jacob Grimm,Johann Wolfgang von Goethe,0,0,-0.2515,5,PIT-4B-2016,c15a07ff8754
 O-2729308,ordinary-facts-extra,author,1983,Who is the author of Message to Adolf?,Osamu Tezuka|Tezuka Osamu,Martin Walser,0,0,-1.2612,4,PIT-4B-2016,c15a07ff8754
 O-6421406,ordinary-facts-extra,author,2005,Who is the author of The Broker?,"John Grisham|John Ray Grisham, Jr.|John Ray Grisham Jr",John Grisham,1,0,-0.3821,4,PIT-4B-2016,c15a07ff8754
 O-1767834,ordinary-facts-extra,author,1972,Who is the author of Not I?,Samuel Beckett|Samuel Barclay Beckett|Andrew Belis|Sam Beckett|Sa-miao-erh Pei-kʻo-tʻe|Samuel Beḳeṭ,Agatha Christie,0,0,-0.7585,3,PIT-4B-2016,c15a07ff8754
