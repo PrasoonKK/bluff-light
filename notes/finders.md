@@ -72,3 +72,7 @@ The rule was pushed in commit da31d23, before the script had been run at all. It
 - **"Not shown" is not "proved to be nothing".** Confidence leaves little room to improve, and gains of up to about 1 to 2 points still fit the ranges.
 - **What it means for the plan.** No gate changes. On ordinary facts the light looks like another way of reading confidence. Day 6 asks a different question, whether the light jumps at each model's own cutoff, and must be read next to first-piece confidence.
 - **Check on the data:** the first piece matches the start of the saved answer in 4,020 of 4,025 cases; the other five are the ties and half letters found on Day 4 (`internal-states.md`).
+
+## Comparison finder (familiarity)
+
+Rule for comparing it with the main finder: see the top of `analysis/comparison_finder.py`, saved to GitHub before the test was run.
