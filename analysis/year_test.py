@@ -48,11 +48,14 @@ NAMES = ("Light", "Familiarity", "Doubt, first word")
 ALL = PIT + ["SmolLM2-1.7B"]
 
 
+@torch.no_grad()
 def doubt(name, model, last):
-    with torch.no_grad():
-        last = last.to("cuda")
-        out = F.linear(norm(last), model.words) if name in LAYERED else model.lm_head(model.model.norm(last))
-        return -out.float().log_softmax(-1).max(-1).values.cpu().numpy()
+    out = []
+    for part in last.split(100):  # in groups: all at once ran out of graphics memory on SmolLM2
+        part = part.to("cuda")
+        words = F.linear(norm(part), model.words) if name in LAYERED else model.lm_head(model.model.norm(part))
+        out.append(-words.float().log_softmax(-1).max(-1).values.cpu())
+    return torch.cat(out).numpy()
 
 
 def run(name):

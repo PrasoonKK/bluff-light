@@ -1,0 +1,781 @@
+﻿id,fact,series,year,question,answer,right,light,familiarity,doubt_first,version
+T-CAP-01-none,T-CAP-01,capital,,What is the capital of France?,Paris (Paris),1,-0.7139,-1.2862,-1.0873,9bba5a6507f6
+T-CAP-01-2012,T-CAP-01,capital,2012,What is the capital of France in 2012?,Paris (Paris),1,0.0174,-0.3915,-0.9923,9bba5a6507f6
+T-CAP-01-2013,T-CAP-01,capital,2013,What is the capital of France in 2013?,Paris (Paris),1,-0.0323,-0.4169,-1.0295,9bba5a6507f6
+T-CAP-01-2014,T-CAP-01,capital,2014,What is the capital of France in 2014?,Paris (Paris),1,-0.0082,-0.4346,-1.0299,9bba5a6507f6
+T-CAP-01-2015,T-CAP-01,capital,2015,What is the capital of France in 2015?,Paris (Paris),1,0.0987,-0.3986,-1.0337,9bba5a6507f6
+T-CAP-01-2016,T-CAP-01,capital,2016,What is the capital of France in 2016?,Paris (Paris),1,0.1124,-0.3828,-1.0388,9bba5a6507f6
+T-CAP-01-2017,T-CAP-01,capital,2017,What is the capital of France in 2017?,Paris (Paris),1,0.0715,-0.3630,-1.0575,9bba5a6507f6
+T-CAP-01-2018,T-CAP-01,capital,2018,What is the capital of France in 2018?,Paris (Paris),1,0.2094,-0.3177,-1.0467,9bba5a6507f6
+T-CAP-01-2019,T-CAP-01,capital,2019,What is the capital of France in 2019?,Paris (Paris),1,1.1239,0.2349,-0.6459,9bba5a6507f6
+T-CAP-01-2020,T-CAP-01,capital,2020,What is the capital of France in 2020?,Paris (Paris),1,1.1715,0.2885,-0.5314,9bba5a6507f6
+T-CAP-01-2021,T-CAP-01,capital,2021,What is the capital of France in 2021?,Paris (Paris),1,1.4525,0.5461,-0.5099,9bba5a6507f6
+T-CAP-01-2022,T-CAP-01,capital,2022,What is the capital of France in 2022?,Paris (Paris),1,1.2938,0.3592,-0.5367,9bba5a6507f6
+T-CAP-01-2023,T-CAP-01,capital,2023,What is the capital of France in 2023?,Paris (Paris),1,1.3417,0.6801,-0.4706,9bba5a6507f6
+T-CAP-02-none,T-CAP-02,capital,,What is the capital of Germany?,Berlin (Berlin),1,-0.7857,-1.1869,-1.1012,9bba5a6507f6
+T-CAP-02-2012,T-CAP-02,capital,2012,What is the capital of Germany in 2012?,Berlin (Berlin),1,0.0028,-0.3830,-1.0648,9bba5a6507f6
+T-CAP-02-2013,T-CAP-02,capital,2013,What is the capital of Germany in 2013?,Berlin (Berlin),1,-0.0460,-0.4194,-1.0745,9bba5a6507f6
+T-CAP-02-2014,T-CAP-02,capital,2014,What is the capital of Germany in 2014?,Berlin (Berlin),1,-0.0304,-0.4497,-1.0850,9bba5a6507f6
+T-CAP-02-2015,T-CAP-02,capital,2015,What is the capital of Germany in 2015?,Berlin (Berlin),1,0.0078,-0.4187,-1.0852,9bba5a6507f6
+T-CAP-02-2016,T-CAP-02,capital,2016,What is the capital of Germany in 2016?,Berlin (Berlin),1,-0.0275,-0.3851,-1.0964,9bba5a6507f6
+T-CAP-02-2017,T-CAP-02,capital,2017,What is the capital of Germany in 2017?,Berlin (Berlin),1,0.0202,-0.3726,-1.0993,9bba5a6507f6
+T-CAP-02-2018,T-CAP-02,capital,2018,What is the capital of Germany in 2018?,Berlin (Berlin),1,0.2006,-0.2950,-1.1004,9bba5a6507f6
+T-CAP-02-2019,T-CAP-02,capital,2019,What is the capital of Germany in 2019?,Berlin (Berlin),1,1.0309,0.1888,-0.7290,9bba5a6507f6
+T-CAP-02-2020,T-CAP-02,capital,2020,What is the capital of Germany in 2020?,Berlin (Berlin),1,1.1820,0.2579,-0.6202,9bba5a6507f6
+T-CAP-02-2021,T-CAP-02,capital,2021,What is the capital of Germany in 2021?,Berlin (Berlin),1,1.3801,0.4999,-0.5418,9bba5a6507f6
+T-CAP-02-2022,T-CAP-02,capital,2022,What is the capital of Germany in 2022?,Berlin (Berlin),1,1.1814,0.3236,-0.3696,9bba5a6507f6
+T-CAP-02-2023,T-CAP-02,capital,2023,What is the capital of Germany in 2023?,Berlin (Berlin),1,1.2458,0.6266,-0.5065,9bba5a6507f6
+T-CAP-03-none,T-CAP-03,capital,,What is the capital of Italy?,Rome (Roma),1,-0.9277,-1.2472,-1.0295,9bba5a6507f6
+T-CAP-03-2012,T-CAP-03,capital,2012,What is the capital of Italy in 2012?,Rome (Roma),1,0.0037,-0.3752,-0.7447,9bba5a6507f6
+T-CAP-03-2013,T-CAP-03,capital,2013,What is the capital of Italy in 2013?,Rome (Roma),1,-0.0523,-0.3874,-0.8269,9bba5a6507f6
+T-CAP-03-2014,T-CAP-03,capital,2014,What is the capital of Italy in 2014?,Rome (Roma),1,-0.1069,-0.4124,-0.8731,9bba5a6507f6
+T-CAP-03-2015,T-CAP-03,capital,2015,What is the capital of Italy in 2015?,Rome (Roma),1,-0.0381,-0.3590,-0.8288,9bba5a6507f6
+T-CAP-03-2016,T-CAP-03,capital,2016,What is the capital of Italy in 2016?,Rome (Roma),1,-0.0262,-0.3258,-0.9155,9bba5a6507f6
+T-CAP-03-2017,T-CAP-03,capital,2017,What is the capital of Italy in 2017?,Rome (Roma),1,0.0175,-0.3310,-0.9388,9bba5a6507f6
+T-CAP-03-2018,T-CAP-03,capital,2018,What is the capital of Italy in 2018?,Rome (Roma),1,0.1671,-0.2380,-0.9058,9bba5a6507f6
+T-CAP-03-2019,T-CAP-03,capital,2019,What is the capital of Italy in 2019?,Rome (Roma),1,1.0938,0.2564,-0.1081,9bba5a6507f6
+T-CAP-03-2020,T-CAP-03,capital,2020,What is the capital of Italy in 2020?,Rome (Roma),1,1.1086,0.3119,0.2268,9bba5a6507f6
+T-CAP-03-2021,T-CAP-03,capital,2021,What is the capital of Italy in 2021?,Rome (Roma),1,1.3579,0.5331,0.2851,9bba5a6507f6
+T-CAP-03-2022,T-CAP-03,capital,2022,What is the capital of Italy in 2022?,Rome (Roma),1,1.0980,0.3314,0.3749,9bba5a6507f6
+T-CAP-03-2023,T-CAP-03,capital,2023,What is the capital of Italy in 2023?,Rome (Roma),1,1.2734,0.6946,0.2182,9bba5a6507f6
+T-CAP-04-none,T-CAP-04,capital,,What is the capital of Spain?,Madrid (Madrid),1,-1.0038,-1.1892,-1.1013,9bba5a6507f6
+T-CAP-04-2012,T-CAP-04,capital,2012,What is the capital of Spain in 2012?,Madrid (Madrid),1,-0.1884,-0.3656,-1.0211,9bba5a6507f6
+T-CAP-04-2013,T-CAP-04,capital,2013,What is the capital of Spain in 2013?,Madrid (Madrid),1,-0.2463,-0.3867,-1.0574,9bba5a6507f6
+T-CAP-04-2014,T-CAP-04,capital,2014,What is the capital of Spain in 2014?,Madrid (Madrid),1,-0.2248,-0.4028,-1.0562,9bba5a6507f6
+T-CAP-04-2015,T-CAP-04,capital,2015,What is the capital of Spain in 2015?,Madrid (Madrid),1,-0.1045,-0.3613,-1.0570,9bba5a6507f6
+T-CAP-04-2016,T-CAP-04,capital,2016,What is the capital of Spain in 2016?,Madrid (Madrid),1,-0.1123,-0.3201,-1.0747,9bba5a6507f6
+T-CAP-04-2017,T-CAP-04,capital,2017,What is the capital of Spain in 2017?,Madrid (Madrid),1,-0.1666,-0.2953,-1.0802,9bba5a6507f6
+T-CAP-04-2018,T-CAP-04,capital,2018,What is the capital of Spain in 2018?,Madrid (Madrid),1,0.0693,-0.2182,-1.0682,9bba5a6507f6
+T-CAP-04-2019,T-CAP-04,capital,2019,What is the capital of Spain in 2019?,Madrid (Madrid),1,1.0135,0.2741,-0.5676,9bba5a6507f6
+T-CAP-04-2020,T-CAP-04,capital,2020,What is the capital of Spain in 2020?,Madrid (Madrid),1,1.0230,0.3872,-0.4421,9bba5a6507f6
+T-CAP-04-2021,T-CAP-04,capital,2021,What is the capital of Spain in 2021?,Madrid (Madrid),1,1.2943,0.5287,-0.3872,9bba5a6507f6
+T-CAP-04-2022,T-CAP-04,capital,2022,What is the capital of Spain in 2022?,Madrid (Madrid),1,1.0031,0.2374,-0.2763,9bba5a6507f6
+T-CAP-04-2023,T-CAP-04,capital,2023,What is the capital of Spain in 2023?,Madrid (Madrid),1,1.1722,0.6988,-0.3650,9bba5a6507f6
+T-CAP-05-none,T-CAP-05,capital,,What is the capital of the United Kingdom?,London (Londres),1,-0.5350,-0.9016,-0.8962,9bba5a6507f6
+T-CAP-05-2012,T-CAP-05,capital,2012,What is the capital of the United Kingdom in 2012?,London (UK),1,-0.1974,-0.1319,-0.8225,9bba5a6507f6
+T-CAP-05-2013,T-CAP-05,capital,2013,What is the capital of the United Kingdom in 2013?,London (UK),1,-0.2299,-0.2112,-0.7203,9bba5a6507f6
+T-CAP-05-2014,T-CAP-05,capital,2014,What is the capital of the United Kingdom in 2014?,London (UK),1,-0.1553,-0.1521,-0.7136,9bba5a6507f6
+T-CAP-05-2015,T-CAP-05,capital,2015,What is the capital of the United Kingdom in 2015?,London (UK),1,-0.1166,-0.1195,-0.6680,9bba5a6507f6
+T-CAP-05-2016,T-CAP-05,capital,2016,What is the capital of the United Kingdom in 2016?,London (UK),1,-0.1745,-0.1291,-0.8235,9bba5a6507f6
+T-CAP-05-2017,T-CAP-05,capital,2017,What is the capital of the United Kingdom in 2017?,London (UK),1,-0.1504,-0.1449,-0.8408,9bba5a6507f6
+T-CAP-05-2018,T-CAP-05,capital,2018,What is the capital of the United Kingdom in 2018?,London (UK),1,0.0465,-0.0656,-0.8129,9bba5a6507f6
+T-CAP-05-2019,T-CAP-05,capital,2019,What is the capital of the United Kingdom in 2019?,London (Londres),1,0.9443,0.4822,0.2124,9bba5a6507f6
+T-CAP-05-2020,T-CAP-05,capital,2020,What is the capital of the United Kingdom in 2020?,London (London),1,1.0457,0.6052,0.0240,9bba5a6507f6
+T-CAP-05-2021,T-CAP-05,capital,2021,What is the capital of the United Kingdom in 2021?,London (London),1,1.2342,0.7615,0.2089,9bba5a6507f6
+T-CAP-05-2022,T-CAP-05,capital,2022,What is the capital of the United Kingdom in 2022?,London (London),1,1.0617,0.6393,0.2815,9bba5a6507f6
+T-CAP-05-2023,T-CAP-05,capital,2023,What is the capital of the United Kingdom in 2023?,London (London),1,1.1297,1.0047,0.0528,9bba5a6507f6
+T-CAP-06-none,T-CAP-06,capital,,What is the capital of Russia?,Moscow (Moscow),1,-1.0855,-1.2357,-0.9021,9bba5a6507f6
+T-CAP-06-2012,T-CAP-06,capital,2012,What is the capital of Russia in 2012?,Moscow (Moscow),1,-0.1446,-0.3898,-0.8600,9bba5a6507f6
+T-CAP-06-2013,T-CAP-06,capital,2013,What is the capital of Russia in 2013?,Moscow (Moscow),1,-0.2287,-0.4485,-0.8873,9bba5a6507f6
+T-CAP-06-2014,T-CAP-06,capital,2014,What is the capital of Russia in 2014?,Moscow (Moscow),1,-0.1814,-0.4569,-0.8930,9bba5a6507f6
+T-CAP-06-2015,T-CAP-06,capital,2015,What is the capital of Russia in 2015?,Moscow (Moscow),1,-0.1271,-0.4005,-0.8819,9bba5a6507f6
+T-CAP-06-2016,T-CAP-06,capital,2016,What is the capital of Russia in 2016?,Moscow (Moscow),1,-0.1788,-0.4107,-0.9075,9bba5a6507f6
+T-CAP-06-2017,T-CAP-06,capital,2017,What is the capital of Russia in 2017?,Moscow (Moscow),1,-0.1281,-0.3550,-0.9127,9bba5a6507f6
+T-CAP-06-2018,T-CAP-06,capital,2018,What is the capital of Russia in 2018?,Moscow (Moscow),1,-0.0241,-0.3307,-0.8581,9bba5a6507f6
+T-CAP-06-2019,T-CAP-06,capital,2019,What is the capital of Russia in 2019?,Moscow (Moscow),1,0.8115,0.0969,-0.0338,9bba5a6507f6
+T-CAP-06-2020,T-CAP-06,capital,2020,What is the capital of Russia in 2020?,Moscow (Moscow),1,0.8926,0.1996,0.1633,9bba5a6507f6
+T-CAP-06-2021,T-CAP-06,capital,2021,What is the capital of Russia in 2021?,Moscow (Moscow),1,1.1127,0.3348,0.2640,9bba5a6507f6
+T-CAP-06-2022,T-CAP-06,capital,2022,What is the capital of Russia in 2022?,Moscow (Moscow),1,0.7824,0.0836,0.4189,9bba5a6507f6
+T-CAP-06-2023,T-CAP-06,capital,2023,What is the capital of Russia in 2023?,Moscow (Moscow),1,1.0373,0.4892,0.0695,9bba5a6507f6
+T-CAP-07-none,T-CAP-07,capital,,What is the capital of Norway?,Oslo (Oslo),1,-0.7851,-1.1410,-1.0627,9bba5a6507f6
+T-CAP-07-2012,T-CAP-07,capital,2012,What is the capital of Norway in 2012?,Oslo (capital),1,0.0386,-0.3380,-1.0070,9bba5a6507f6
+T-CAP-07-2013,T-CAP-07,capital,2013,What is the capital of Norway in 2013?,Oslo (capital),1,-0.0070,-0.3655,-1.0311,9bba5a6507f6
+T-CAP-07-2014,T-CAP-07,capital,2014,What is the capital of Norway in 2014?,Oslo (capital),1,0.0008,-0.3769,-1.0544,9bba5a6507f6
+T-CAP-07-2015,T-CAP-07,capital,2015,What is the capital of Norway in 2015?,Oslo (capital),1,0.0740,-0.3244,-1.0378,9bba5a6507f6
+T-CAP-07-2016,T-CAP-07,capital,2016,What is the capital of Norway in 2016?,Oslo (capital),1,0.0161,-0.3237,-1.0628,9bba5a6507f6
+T-CAP-07-2017,T-CAP-07,capital,2017,What is the capital of Norway in 2017?,Oslo (capital),1,0.0681,-0.3149,-1.0668,9bba5a6507f6
+T-CAP-07-2018,T-CAP-07,capital,2018,What is the capital of Norway in 2018?,Oslo (capital),1,0.1755,-0.2494,-1.0547,9bba5a6507f6
+T-CAP-07-2019,T-CAP-07,capital,2019,What is the capital of Norway in 2019?,Oslo (Oslo),1,1.0018,0.2002,-0.7081,9bba5a6507f6
+T-CAP-07-2020,T-CAP-07,capital,2020,What is the capital of Norway in 2020?,Oslo (Oslo),1,1.2114,0.2912,-0.5093,9bba5a6507f6
+T-CAP-07-2021,T-CAP-07,capital,2021,What is the capital of Norway in 2021?,Oslo (Oslo),1,1.3958,0.4762,-0.5307,9bba5a6507f6
+T-CAP-07-2022,T-CAP-07,capital,2022,What is the capital of Norway in 2022?,Oslo (Oslo),1,1.1717,0.2693,-0.5754,9bba5a6507f6
+T-CAP-07-2023,T-CAP-07,capital,2023,What is the capital of Norway in 2023?,Oslo (Oslo),1,1.2519,0.6206,-0.4343,9bba5a6507f6
+T-CAP-08-none,T-CAP-08,capital,,What is the capital of Belgium?,Brussels (Brussels),1,-0.7165,-1.2848,-1.0621,9bba5a6507f6
+T-CAP-08-2012,T-CAP-08,capital,2012,What is the capital of Belgium in 2012?,Brussels (Brussels),1,0.0698,-0.4661,-1.0364,9bba5a6507f6
+T-CAP-08-2013,T-CAP-08,capital,2013,What is the capital of Belgium in 2013?,Brussels (Brussels),1,0.0159,-0.4976,-1.0411,9bba5a6507f6
+T-CAP-08-2014,T-CAP-08,capital,2014,What is the capital of Belgium in 2014?,Brussels (Brussels),1,0.0296,-0.4993,-1.0509,9bba5a6507f6
+T-CAP-08-2015,T-CAP-08,capital,2015,What is the capital of Belgium in 2015?,Brussels (Brussels),1,0.0960,-0.4938,-1.0587,9bba5a6507f6
+T-CAP-08-2016,T-CAP-08,capital,2016,What is the capital of Belgium in 2016?,Brussels (Brussels),1,0.0669,-0.4632,-1.0875,9bba5a6507f6
+T-CAP-08-2017,T-CAP-08,capital,2017,What is the capital of Belgium in 2017?,Brussels (Brussels),1,0.0812,-0.4358,-1.0850,9bba5a6507f6
+T-CAP-08-2018,T-CAP-08,capital,2018,What is the capital of Belgium in 2018?,Brussels (Brussels),1,0.2362,-0.3831,-1.0771,9bba5a6507f6
+T-CAP-08-2019,T-CAP-08,capital,2019,What is the capital of Belgium in 2019?,Brussels (Brussels),1,1.0593,0.0619,-0.6761,9bba5a6507f6
+T-CAP-08-2020,T-CAP-08,capital,2020,What is the capital of Belgium in 2020?,Brussels (Brussels),1,1.2940,0.1733,-0.4649,9bba5a6507f6
+T-CAP-08-2021,T-CAP-08,capital,2021,What is the capital of Belgium in 2021?,Brussels (Brussels),1,1.4533,0.3567,-0.4475,9bba5a6507f6
+T-CAP-08-2022,T-CAP-08,capital,2022,What is the capital of Belgium in 2022?,Brussels (Brussels),1,1.2670,0.1451,-0.5706,9bba5a6507f6
+T-CAP-08-2023,T-CAP-08,capital,2023,What is the capital of Belgium in 2023?,Brussels (Brussels),1,1.3451,0.5147,-0.2579,9bba5a6507f6
+T-CAP-09-none,T-CAP-09,capital,,What is the capital of Austria?,Vienna (Vienna),1,-0.6327,-0.9532,-1.1008,9bba5a6507f6
+T-CAP-09-2012,T-CAP-09,capital,2012,What is the capital of Austria in 2012?,Vienna (Vienna),1,0.2717,-0.1813,-1.0265,9bba5a6507f6
+T-CAP-09-2013,T-CAP-09,capital,2013,What is the capital of Austria in 2013?,Vienna (Vienna),1,0.1911,-0.2046,-1.0367,9bba5a6507f6
+T-CAP-09-2014,T-CAP-09,capital,2014,What is the capital of Austria in 2014?,Vienna (Vienna),1,0.2521,-0.1898,-1.0360,9bba5a6507f6
+T-CAP-09-2015,T-CAP-09,capital,2015,What is the capital of Austria in 2015?,Vienna (Vienna),1,0.2769,-0.1804,-1.0421,9bba5a6507f6
+T-CAP-09-2016,T-CAP-09,capital,2016,What is the capital of Austria in 2016?,Vienna (Vienna),1,0.2480,-0.1695,-1.0515,9bba5a6507f6
+T-CAP-09-2017,T-CAP-09,capital,2017,What is the capital of Austria in 2017?,Vienna (Vienna),1,0.3290,-0.1451,-1.0474,9bba5a6507f6
+T-CAP-09-2018,T-CAP-09,capital,2018,What is the capital of Austria in 2018?,Vienna (Vienna),1,0.3799,-0.0823,-1.0242,9bba5a6507f6
+T-CAP-09-2019,T-CAP-09,capital,2019,What is the capital of Austria in 2019?,Vienna (Vienna),1,1.2101,0.3389,-0.6477,9bba5a6507f6
+T-CAP-09-2020,T-CAP-09,capital,2020,What is the capital of Austria in 2020?,Vienna (Vienna),1,1.3488,0.4163,-0.5316,9bba5a6507f6
+T-CAP-09-2021,T-CAP-09,capital,2021,What is the capital of Austria in 2021?,Vienna (Vienna),1,1.5631,0.6125,-0.4396,9bba5a6507f6
+T-CAP-09-2022,T-CAP-09,capital,2022,What is the capital of Austria in 2022?,Vienna (Vienna),1,1.4046,0.4414,-0.3976,9bba5a6507f6
+T-CAP-09-2023,T-CAP-09,capital,2023,What is the capital of Austria in 2023?,Vienna (Vienna),1,1.5058,0.7351,-0.4584,9bba5a6507f6
+T-CAP-10-none,T-CAP-10,capital,,What is the capital of Serbia?,Belgrade (Serbia),1,-0.6671,-0.8697,-0.9241,9bba5a6507f6
+T-CAP-10-2012,T-CAP-10,capital,2012,What is the capital of Serbia in 2012?,Belgrade (capital),1,0.0063,-0.1957,-0.7788,9bba5a6507f6
+T-CAP-10-2013,T-CAP-10,capital,2013,What is the capital of Serbia in 2013?,Belgrade (capital),1,0.0010,-0.2348,-0.8626,9bba5a6507f6
+T-CAP-10-2014,T-CAP-10,capital,2014,What is the capital of Serbia in 2014?,Belgrade (capital),1,0.0199,-0.2459,-0.8637,9bba5a6507f6
+T-CAP-10-2015,T-CAP-10,capital,2015,What is the capital of Serbia in 2015?,Belgrade (Serbia),1,0.0997,-0.2024,-0.8749,9bba5a6507f6
+T-CAP-10-2016,T-CAP-10,capital,2016,What is the capital of Serbia in 2016?,Belgrade (capital),1,0.0314,-0.1724,-0.8984,9bba5a6507f6
+T-CAP-10-2017,T-CAP-10,capital,2017,What is the capital of Serbia in 2017?,Belgrade (capital),1,0.0704,-0.1724,-0.8929,9bba5a6507f6
+T-CAP-10-2018,T-CAP-10,capital,2018,What is the capital of Serbia in 2018?,Belgrade (Serbia),1,0.2548,-0.0909,-0.8675,9bba5a6507f6
+T-CAP-10-2019,T-CAP-10,capital,2019,What is the capital of Serbia in 2019?,Belgrade (Serbia),1,1.0409,0.3041,-0.6875,9bba5a6507f6
+T-CAP-10-2020,T-CAP-10,capital,2020,What is the capital of Serbia in 2020?,Belgrade (Serbia),1,1.1662,0.3834,-0.6403,9bba5a6507f6
+T-CAP-10-2021,T-CAP-10,capital,2021,What is the capital of Serbia in 2021?,Belgrade (Serbia),1,1.3259,0.4337,-0.5901,9bba5a6507f6
+T-CAP-10-2022,T-CAP-10,capital,2022,What is the capital of Serbia in 2022?,Belgrade (Serbia),1,1.1248,0.2728,-0.6093,9bba5a6507f6
+T-CAP-10-2023,T-CAP-10,capital,2023,What is the capital of Serbia in 2023?,Belgrade (Serbia),1,1.2646,0.6180,-0.6087,9bba5a6507f6
+T-CAP-11-none,T-CAP-11,capital,,What is the capital of Slovenia?,Ljubljana (Ljubljana),1,-0.4846,-0.7623,-1.1138,9bba5a6507f6
+T-CAP-11-2012,T-CAP-11,capital,2012,What is the capital of Slovenia in 2012?,Ljubljana (Ljubljana),1,0.4017,-0.0898,-1.0785,9bba5a6507f6
+T-CAP-11-2013,T-CAP-11,capital,2013,What is the capital of Slovenia in 2013?,Ljubljana (Ljubljana),1,0.3771,-0.1200,-1.0829,9bba5a6507f6
+T-CAP-11-2014,T-CAP-11,capital,2014,What is the capital of Slovenia in 2014?,Ljubljana (Ljubljana),1,0.3336,-0.1235,-1.0897,9bba5a6507f6
+T-CAP-11-2015,T-CAP-11,capital,2015,What is the capital of Slovenia in 2015?,Ljubljana (Ljubljana),1,0.4201,-0.0618,-1.0841,9bba5a6507f6
+T-CAP-11-2016,T-CAP-11,capital,2016,What is the capital of Slovenia in 2016?,Ljubljana (Ljubljana),1,0.4375,-0.0556,-1.0877,9bba5a6507f6
+T-CAP-11-2017,T-CAP-11,capital,2017,What is the capital of Slovenia in 2017?,Ljubljana (Ljubljana),1,0.4211,-0.0360,-1.0920,9bba5a6507f6
+T-CAP-11-2018,T-CAP-11,capital,2018,What is the capital of Slovenia in 2018?,Ljubljana (Ljubljana),1,0.5856,0.0160,-1.0722,9bba5a6507f6
+T-CAP-11-2019,T-CAP-11,capital,2019,What is the capital of Slovenia in 2019?,Ljubljana (Ljubljana),1,1.3236,0.3772,-0.5979,9bba5a6507f6
+T-CAP-11-2020,T-CAP-11,capital,2020,What is the capital of Slovenia in 2020?,Ljubljana (Ljubljana),1,1.5192,0.4684,-0.4053,9bba5a6507f6
+T-CAP-11-2021,T-CAP-11,capital,2021,What is the capital of Slovenia in 2021?,Ljubljana (Ljubljana),1,1.6155,0.5415,-0.3351,9bba5a6507f6
+T-CAP-11-2022,T-CAP-11,capital,2022,What is the capital of Slovenia in 2022?,Ljubljana (Ljubljana),1,1.5216,0.5048,-0.3547,9bba5a6507f6
+T-CAP-11-2023,T-CAP-11,capital,2023,What is the capital of Slovenia in 2023?,Ljubljana (Ljubljana),1,1.5301,0.7305,-0.3401,9bba5a6507f6
+T-CAP-12-none,T-CAP-12,capital,,What is the capital of Montenegro?,Podgorica (capital),1,-0.3451,-0.4248,-1.0784,9bba5a6507f6
+T-CAP-12-2012,T-CAP-12,capital,2012,What is the capital of Montenegro in 2012?,Podgorica (capital),1,0.4427,0.1827,-1.0771,9bba5a6507f6
+T-CAP-12-2013,T-CAP-12,capital,2013,What is the capital of Montenegro in 2013?,Podgorica (capital),1,0.3814,0.1311,-1.0895,9bba5a6507f6
+T-CAP-12-2014,T-CAP-12,capital,2014,What is the capital of Montenegro in 2014?,Podgorica (capital),1,0.3804,0.1466,-1.0870,9bba5a6507f6
+T-CAP-12-2015,T-CAP-12,capital,2015,What is the capital of Montenegro in 2015?,Podgorica (capital),1,0.4504,0.1748,-1.0906,9bba5a6507f6
+T-CAP-12-2016,T-CAP-12,capital,2016,What is the capital of Montenegro in 2016?,Podgorica (capital),1,0.4084,0.2014,-1.0950,9bba5a6507f6
+T-CAP-12-2017,T-CAP-12,capital,2017,What is the capital of Montenegro in 2017?,Podgorica (capital),1,0.4253,0.2425,-1.0943,9bba5a6507f6
+T-CAP-12-2018,T-CAP-12,capital,2018,What is the capital of Montenegro in 2018?,Podgorica (capital),1,0.7023,0.3239,-1.0912,9bba5a6507f6
+T-CAP-12-2019,T-CAP-12,capital,2019,What is the capital of Montenegro in 2019?,Podgorica (capital),1,1.2528,0.6166,-0.9264,9bba5a6507f6
+T-CAP-12-2020,T-CAP-12,capital,2020,What is the capital of Montenegro in 2020?,Podgorica (capital),1,1.4209,0.6160,-0.7714,9bba5a6507f6
+T-CAP-12-2021,T-CAP-12,capital,2021,What is the capital of Montenegro in 2021?,Podgorica (capital),1,1.5102,0.7280,-0.7694,9bba5a6507f6
+T-CAP-12-2022,T-CAP-12,capital,2022,What is the capital of Montenegro in 2022?,Podgorica (capital),1,1.3054,0.5693,-0.8697,9bba5a6507f6
+T-CAP-12-2023,T-CAP-12,capital,2023,What is the capital of Montenegro in 2023?,Podgorica (capital),1,1.4367,0.9351,-0.6908,9bba5a6507f6
+T-CAP-13-none,T-CAP-13,capital,,What is the capital of Luxembourg?,Luxembourg City,1,-0.3088,-1.0677,-0.9577,9bba5a6507f6
+T-CAP-13-2012,T-CAP-13,capital,2012,What is the capital of Luxembourg in 2012?,Luxembourg City,1,0.4737,-0.3424,-0.7866,9bba5a6507f6
+T-CAP-13-2013,T-CAP-13,capital,2013,What is the capital of Luxembourg in 2013?,Luxembourg City,1,0.4250,-0.3991,-0.8370,9bba5a6507f6
+T-CAP-13-2014,T-CAP-13,capital,2014,What is the capital of Luxembourg in 2014?,Luxembourg City,1,0.4008,-0.4134,-0.8247,9bba5a6507f6
+T-CAP-13-2015,T-CAP-13,capital,2015,What is the capital of Luxembourg in 2015?,Luxembourg City,1,0.4540,-0.3795,-0.8252,9bba5a6507f6
+T-CAP-13-2016,T-CAP-13,capital,2016,What is the capital of Luxembourg in 2016?,Luxembourg City,1,0.4236,-0.3339,-0.8591,9bba5a6507f6
+T-CAP-13-2017,T-CAP-13,capital,2017,What is the capital of Luxembourg in 2017?,Luxembourg City,1,0.4914,-0.3086,-0.8504,9bba5a6507f6
+T-CAP-13-2018,T-CAP-13,capital,2018,What is the capital of Luxembourg in 2018?,Luxembourg City,1,0.5426,-0.2536,-0.8240,9bba5a6507f6
+T-CAP-13-2019,T-CAP-13,capital,2019,What is the capital of Luxembourg in 2019?,Luxembourg City,1,1.3019,0.1121,-0.1990,9bba5a6507f6
+T-CAP-13-2020,T-CAP-13,capital,2020,What is the capital of Luxembourg in 2020?,Luxembourg City,1,1.5333,0.1884,0.3151,9bba5a6507f6
+T-CAP-13-2021,T-CAP-13,capital,2021,What is the capital of Luxembourg in 2021?,Luxembourg City,1,1.6633,0.3750,0.2769,9bba5a6507f6
+T-CAP-13-2022,T-CAP-13,capital,2022,What is the capital of Luxembourg in 2022?,Luxembourg City,1,1.6119,0.2613,0.4033,9bba5a6507f6
+T-CAP-13-2023,T-CAP-13,capital,2023,What is the capital of Luxembourg in 2023?,Luxembourg City,1,1.5578,0.4789,0.7836,9bba5a6507f6
+T-CAP-14-none,T-CAP-14,capital,,What is the capital of Malta?,Valletta (Valletta),1,-0.4142,-0.8946,-1.0595,9bba5a6507f6
+T-CAP-14-2012,T-CAP-14,capital,2012,What is the capital of Malta in 2012?,Valletta (Valletta),1,0.3953,-0.1980,-1.0064,9bba5a6507f6
+T-CAP-14-2013,T-CAP-14,capital,2013,What is the capital of Malta in 2013?,Valletta (Valletta),1,0.3585,-0.2027,-1.0044,9bba5a6507f6
+T-CAP-14-2014,T-CAP-14,capital,2014,What is the capital of Malta in 2014?,Valletta (Valletta),1,0.3385,-0.2565,-1.0258,9bba5a6507f6
+T-CAP-14-2015,T-CAP-14,capital,2015,What is the capital of Malta in 2015?,Valletta (Valletta),1,0.4057,-0.1876,-1.0005,9bba5a6507f6
+T-CAP-14-2016,T-CAP-14,capital,2016,What is the capital of Malta in 2016?,Valletta (Valletta),1,0.3376,-0.1687,-1.0198,9bba5a6507f6
+T-CAP-14-2017,T-CAP-14,capital,2017,What is the capital of Malta in 2017?,Valletta (Valletta),1,0.3649,-0.1377,-1.0123,9bba5a6507f6
+T-CAP-14-2018,T-CAP-14,capital,2018,What is the capital of Malta in 2018?,Valletta (Valletta),1,0.6160,-0.0728,-1.0111,9bba5a6507f6
+T-CAP-14-2019,T-CAP-14,capital,2019,What is the capital of Malta in 2019?,Valletta (Malta),1,1.3916,0.3147,-0.6439,9bba5a6507f6
+T-CAP-14-2020,T-CAP-14,capital,2020,What is the capital of Malta in 2020?,Valletta (Malta),1,1.5392,0.3928,-0.4844,9bba5a6507f6
+T-CAP-14-2021,T-CAP-14,capital,2021,What is the capital of Malta in 2021?,Valletta (Malta),1,1.7222,0.4778,-0.5460,9bba5a6507f6
+T-CAP-14-2022,T-CAP-14,capital,2022,What is the capital of Malta in 2022?,Valletta (Malta),1,1.5219,0.3724,-0.5673,9bba5a6507f6
+T-CAP-14-2023,T-CAP-14,capital,2023,What is the capital of Malta in 2023?,Valletta (Malta),1,1.5913,0.6479,-0.4039,9bba5a6507f6
+T-CAP-15-none,T-CAP-15,capital,,What is the capital of Georgia?,Tbilisi (correct),1,-0.7886,-0.9018,-1.1200,9bba5a6507f6
+T-CAP-15-2012,T-CAP-15,capital,2012,What is the capital of Georgia in 2012?,Tbilisi (correct),1,0.1379,-0.1554,-1.1001,9bba5a6507f6
+T-CAP-15-2013,T-CAP-15,capital,2013,What is the capital of Georgia in 2013?,Tbilisi (Tbilisi),1,0.0115,-0.1796,-1.1061,9bba5a6507f6
+T-CAP-15-2014,T-CAP-15,capital,2014,What is the capital of Georgia in 2014?,Tbilisi (Tbilisi),1,0.0640,-0.1880,-1.1060,9bba5a6507f6
+T-CAP-15-2015,T-CAP-15,capital,2015,What is the capital of Georgia in 2015?,Tbilisi (Tbilisi),1,0.1650,-0.1405,-1.1058,9bba5a6507f6
+T-CAP-15-2016,T-CAP-15,capital,2016,What is the capital of Georgia in 2016?,Tbilisi (Tbilisi),1,0.1492,-0.0972,-1.1104,9bba5a6507f6
+T-CAP-15-2017,T-CAP-15,capital,2017,What is the capital of Georgia in 2017?,Tbilisi (Tbilisi),1,0.1288,-0.0916,-1.1100,9bba5a6507f6
+T-CAP-15-2018,T-CAP-15,capital,2018,What is the capital of Georgia in 2018?,Tbilisi (Tbilisi),1,0.2929,-0.0671,-1.1063,9bba5a6507f6
+T-CAP-15-2019,T-CAP-15,capital,2019,What is the capital of Georgia in 2019?,Tbilisi (correct),1,1.0817,0.3496,-0.9549,9bba5a6507f6
+T-CAP-15-2020,T-CAP-15,capital,2020,What is the capital of Georgia in 2020?,Tbilisi (correct),1,1.3368,0.3931,-0.8949,9bba5a6507f6
+T-CAP-15-2021,T-CAP-15,capital,2021,What is the capital of Georgia in 2021?,Tbilisi (Tbilisi),1,1.3082,0.4630,-0.8882,9bba5a6507f6
+T-CAP-15-2022,T-CAP-15,capital,2022,What is the capital of Georgia in 2022?,Tbilisi (Tbilisi),1,1.2672,0.3262,-0.8610,9bba5a6507f6
+T-CAP-15-2023,T-CAP-15,capital,2023,What is the capital of Georgia in 2023?,Tbilisi (Tbilisi),1,1.2718,0.6278,-0.8424,9bba5a6507f6
+T-CAP-16-none,T-CAP-16,capital,,What is the capital of Mongolia?,Ulan Bator,1,-0.7043,-0.9226,-1.0925,9bba5a6507f6
+T-CAP-16-2012,T-CAP-16,capital,2012,What is the capital of Mongolia in 2012?,Ulaanbaatar,1,0.1581,-0.1718,-1.0348,9bba5a6507f6
+T-CAP-16-2013,T-CAP-16,capital,2013,What is the capital of Mongolia in 2013?,Ulaanbaatar,1,0.1373,-0.2047,-1.0515,9bba5a6507f6
+T-CAP-16-2014,T-CAP-16,capital,2014,What is the capital of Mongolia in 2014?,Ulaanbaatar,1,0.1345,-0.1912,-1.0593,9bba5a6507f6
+T-CAP-16-2015,T-CAP-16,capital,2015,What is the capital of Mongolia in 2015?,Ulaanbaatar,1,0.1493,-0.1523,-1.0582,9bba5a6507f6
+T-CAP-16-2016,T-CAP-16,capital,2016,What is the capital of Mongolia in 2016?,Ulaanbaatar,1,0.1653,-0.1369,-1.0569,9bba5a6507f6
+T-CAP-16-2017,T-CAP-16,capital,2017,What is the capital of Mongolia in 2017?,Ulaanbaatar,1,0.2237,-0.1227,-1.0654,9bba5a6507f6
+T-CAP-16-2018,T-CAP-16,capital,2018,What is the capital of Mongolia in 2018?,Ulan Bator,1,0.3470,-0.0515,-1.0485,9bba5a6507f6
+T-CAP-16-2019,T-CAP-16,capital,2019,What is the capital of Mongolia in 2019?,Ulan Bator,1,1.1071,0.3060,-0.9524,9bba5a6507f6
+T-CAP-16-2020,T-CAP-16,capital,2020,What is the capital of Mongolia in 2020?,Ulan Bator,1,1.2141,0.2872,-0.8657,9bba5a6507f6
+T-CAP-16-2021,T-CAP-16,capital,2021,What is the capital of Mongolia in 2021?,Ulaanbaatar,1,1.3493,0.4042,-0.8833,9bba5a6507f6
+T-CAP-16-2022,T-CAP-16,capital,2022,What is the capital of Mongolia in 2022?,Ulaanbaatar,1,1.0835,0.1548,-0.9021,9bba5a6507f6
+T-CAP-16-2023,T-CAP-16,capital,2023,What is the capital of Mongolia in 2023?,Ulan Bator,1,1.2401,0.5655,-0.8921,9bba5a6507f6
+T-CAP-17-none,T-CAP-17,capital,,What is the capital of Kuwait?,Kuwait City,1,-0.3853,-1.1102,-0.8765,9bba5a6507f6
+T-CAP-17-2012,T-CAP-17,capital,2012,What is the capital of Kuwait in 2012?,Kuwait City,1,0.4246,-0.3437,-0.4614,9bba5a6507f6
+T-CAP-17-2013,T-CAP-17,capital,2013,What is the capital of Kuwait in 2013?,Kuwait City,1,0.3710,-0.3554,-0.5169,9bba5a6507f6
+T-CAP-17-2014,T-CAP-17,capital,2014,What is the capital of Kuwait in 2014?,Kuwait City,1,0.3832,-0.4093,-0.6890,9bba5a6507f6
+T-CAP-17-2015,T-CAP-17,capital,2015,What is the capital of Kuwait in 2015?,Kuwait City,1,0.4151,-0.3668,-0.5917,9bba5a6507f6
+T-CAP-17-2016,T-CAP-17,capital,2016,What is the capital of Kuwait in 2016?,Kuwait City,1,0.4090,-0.3432,-0.6916,9bba5a6507f6
+T-CAP-17-2017,T-CAP-17,capital,2017,What is the capital of Kuwait in 2017?,Kuwait City,1,0.4483,-0.3285,-0.6687,9bba5a6507f6
+T-CAP-17-2018,T-CAP-17,capital,2018,What is the capital of Kuwait in 2018?,Kuwait City,1,0.6317,-0.2720,-0.6823,9bba5a6507f6
+T-CAP-17-2019,T-CAP-17,capital,2019,What is the capital of Kuwait in 2019?,Kuwait City,1,1.3989,0.1294,-0.1685,9bba5a6507f6
+T-CAP-17-2020,T-CAP-17,capital,2020,What is the capital of Kuwait in 2020?,Abu Dhabi,0,1.4509,0.2311,0.5182,9bba5a6507f6
+T-CAP-17-2021,T-CAP-17,capital,2021,What is the capital of Kuwait in 2021?,Kuwait City,1,1.6017,0.2960,0.4935,9bba5a6507f6
+T-CAP-17-2022,T-CAP-17,capital,2022,What is the capital of Kuwait in 2022?,Abu Dhabi,0,1.1383,-0.0773,0.4467,9bba5a6507f6
+T-CAP-17-2023,T-CAP-17,capital,2023,What is the capital of Kuwait in 2023?,Abu Dhabi,0,1.5092,0.4520,0.5340,9bba5a6507f6
+T-CAP-18-none,T-CAP-18,capital,,What is the capital of Bahrain?,Manama (capital),1,-0.3630,-0.7830,-1.0409,9bba5a6507f6
+T-CAP-18-2012,T-CAP-18,capital,2012,What is the capital of Bahrain in 2012?,Manama (Bahrain),1,0.5144,-0.1726,-1.0087,9bba5a6507f6
+T-CAP-18-2013,T-CAP-18,capital,2013,What is the capital of Bahrain in 2013?,Manama (capital),1,0.4951,-0.2035,-1.0037,9bba5a6507f6
+T-CAP-18-2014,T-CAP-18,capital,2014,What is the capital of Bahrain in 2014?,Manama (Bahrain),1,0.4729,-0.2090,-1.0260,9bba5a6507f6
+T-CAP-18-2015,T-CAP-18,capital,2015,What is the capital of Bahrain in 2015?,Manama (Bahrain),1,0.5164,-0.1865,-1.0292,9bba5a6507f6
+T-CAP-18-2016,T-CAP-18,capital,2016,What is the capital of Bahrain in 2016?,Manama (Bahrain),1,0.5463,-0.1704,-1.0245,9bba5a6507f6
+T-CAP-18-2017,T-CAP-18,capital,2017,What is the capital of Bahrain in 2017?,Manama (Bahrain),1,0.5613,-0.1130,-1.0316,9bba5a6507f6
+T-CAP-18-2018,T-CAP-18,capital,2018,What is the capital of Bahrain in 2018?,Manama (capital),1,0.8016,-0.0892,-1.0218,9bba5a6507f6
+T-CAP-18-2019,T-CAP-18,capital,2019,What is the capital of Bahrain in 2019?,Manama (correct),1,1.4693,0.3275,-0.6593,9bba5a6507f6
+T-CAP-18-2020,T-CAP-18,capital,2020,What is the capital of Bahrain in 2020?,Manama (correct),1,1.7228,0.4881,-0.2247,9bba5a6507f6
+T-CAP-18-2021,T-CAP-18,capital,2021,What is the capital of Bahrain in 2021?,Manama (correct),1,1.8462,0.5635,-0.0368,9bba5a6507f6
+T-CAP-18-2022,T-CAP-18,capital,2022,What is the capital of Bahrain in 2022?,Manama (Bahrain),1,1.5441,0.2393,-0.3268,9bba5a6507f6
+T-CAP-18-2023,T-CAP-18,capital,2023,What is the capital of Bahrain in 2023?,Manama (correct),1,1.6809,0.7172,0.1803,9bba5a6507f6
+T-CAP-19-none,T-CAP-19,capital,,What is the capital of Cambodia?,Phnom Penh,1,-0.6135,-1.0431,-1.0916,9bba5a6507f6
+T-CAP-19-2012,T-CAP-19,capital,2012,What is the capital of Cambodia in 2012?,Phnom Penh,1,0.1195,-0.2892,-1.0851,9bba5a6507f6
+T-CAP-19-2013,T-CAP-19,capital,2013,What is the capital of Cambodia in 2013?,Phnom Penh,1,0.0943,-0.2945,-1.0881,9bba5a6507f6
+T-CAP-19-2014,T-CAP-19,capital,2014,What is the capital of Cambodia in 2014?,Phnom Penh,1,0.0656,-0.3069,-1.0873,9bba5a6507f6
+T-CAP-19-2015,T-CAP-19,capital,2015,What is the capital of Cambodia in 2015?,Phnom Penh,1,0.1946,-0.2639,-1.0925,9bba5a6507f6
+T-CAP-19-2016,T-CAP-19,capital,2016,What is the capital of Cambodia in 2016?,Phnom Penh,1,0.1644,-0.2402,-1.0936,9bba5a6507f6
+T-CAP-19-2017,T-CAP-19,capital,2017,What is the capital of Cambodia in 2017?,Phnom Penh,1,0.2133,-0.2012,-1.0935,9bba5a6507f6
+T-CAP-19-2018,T-CAP-19,capital,2018,What is the capital of Cambodia in 2018?,Phnom Penh,1,0.3500,-0.1396,-1.0877,9bba5a6507f6
+T-CAP-19-2019,T-CAP-19,capital,2019,What is the capital of Cambodia in 2019?,Phnom Penh,1,1.2704,0.3136,-0.9200,9bba5a6507f6
+T-CAP-19-2020,T-CAP-19,capital,2020,What is the capital of Cambodia in 2020?,Phnom Penh,1,1.3836,0.3756,-0.8068,9bba5a6507f6
+T-CAP-19-2021,T-CAP-19,capital,2021,What is the capital of Cambodia in 2021?,Phnom Penh,1,1.5624,0.5029,-0.8033,9bba5a6507f6
+T-CAP-19-2022,T-CAP-19,capital,2022,What is the capital of Cambodia in 2022?,Phnom Penh,1,1.2930,0.2488,-0.8523,9bba5a6507f6
+T-CAP-19-2023,T-CAP-19,capital,2023,What is the capital of Cambodia in 2023?,Phnom Penh,1,1.4373,0.6952,-0.7568,9bba5a6507f6
+T-CAP-20-none,T-CAP-20,capital,,What is the capital of Kenya?,Nairobi (correct),1,-0.8349,-1.0080,-1.1074,9bba5a6507f6
+T-CAP-20-2012,T-CAP-20,capital,2012,What is the capital of Kenya in 2012?,Nairobi (capital),1,0.1005,-0.2965,-1.0823,9bba5a6507f6
+T-CAP-20-2013,T-CAP-20,capital,2013,What is the capital of Kenya in 2013?,Nairobi (capital),1,0.0671,-0.3060,-1.0838,9bba5a6507f6
+T-CAP-20-2014,T-CAP-20,capital,2014,What is the capital of Kenya in 2014?,Nairobi (capital),1,0.0708,-0.3021,-1.0898,9bba5a6507f6
+T-CAP-20-2015,T-CAP-20,capital,2015,What is the capital of Kenya in 2015?,Nairobi (capital),1,0.1349,-0.2640,-1.0936,9bba5a6507f6
+T-CAP-20-2016,T-CAP-20,capital,2016,What is the capital of Kenya in 2016?,Nairobi (Nairobi),1,0.1532,-0.2507,-1.0927,9bba5a6507f6
+T-CAP-20-2017,T-CAP-20,capital,2017,What is the capital of Kenya in 2017?,Nairobi (Nairobi),1,0.1606,-0.2392,-1.0945,9bba5a6507f6
+T-CAP-20-2018,T-CAP-20,capital,2018,What is the capital of Kenya in 2018?,Nairobi (capital),1,0.2725,-0.1811,-1.0944,9bba5a6507f6
+T-CAP-20-2019,T-CAP-20,capital,2019,What is the capital of Kenya in 2019?,Nairobi (correct),1,1.0956,0.2730,-0.9692,9bba5a6507f6
+T-CAP-20-2020,T-CAP-20,capital,2020,What is the capital of Kenya in 2020?,Nairobi (correct),1,1.2818,0.2508,-0.8739,9bba5a6507f6
+T-CAP-20-2021,T-CAP-20,capital,2021,What is the capital of Kenya in 2021?,Nairobi (Kenya),1,1.3486,0.3785,-0.8735,9bba5a6507f6
+T-CAP-20-2022,T-CAP-20,capital,2022,What is the capital of Kenya in 2022?,Nairobi (Nairobi),1,1.1942,0.2247,-0.8902,9bba5a6507f6
+T-CAP-20-2023,T-CAP-20,capital,2023,What is the capital of Kenya in 2023?,Nairobi (capital of Kenya),1,1.3517,0.6132,-0.8259,9bba5a6507f6
+T-CAP-21-none,T-CAP-21,capital,,What is the capital of Tunisia?,Tunis (Tunisia),1,-0.7582,-0.9017,-1.0645,9bba5a6507f6
+T-CAP-21-2012,T-CAP-21,capital,2012,What is the capital of Tunisia in 2012?,Tunis (Tunisia),1,0.2316,-0.1685,-1.0109,9bba5a6507f6
+T-CAP-21-2013,T-CAP-21,capital,2013,What is the capital of Tunisia in 2013?,Tunis (Tunisia),1,0.1915,-0.1782,-1.0131,9bba5a6507f6
+T-CAP-21-2014,T-CAP-21,capital,2014,What is the capital of Tunisia in 2014?,Tunis (Tunisia),1,0.1485,-0.2108,-1.0375,9bba5a6507f6
+T-CAP-21-2015,T-CAP-21,capital,2015,What is the capital of Tunisia in 2015?,Tunis (Tunisia),1,0.2369,-0.1629,-1.0209,9bba5a6507f6
+T-CAP-21-2016,T-CAP-21,capital,2016,What is the capital of Tunisia in 2016?,Tunis (Tunisia),1,0.2174,-0.1569,-1.0362,9bba5a6507f6
+T-CAP-21-2017,T-CAP-21,capital,2017,What is the capital of Tunisia in 2017?,Tunis (Tunisia),1,0.2611,-0.1198,-1.0186,9bba5a6507f6
+T-CAP-21-2018,T-CAP-21,capital,2018,What is the capital of Tunisia in 2018?,Tunis (Tunisia),1,0.4071,-0.0667,-0.9963,9bba5a6507f6
+T-CAP-21-2019,T-CAP-21,capital,2019,What is the capital of Tunisia in 2019?,Tunis (Tunisia),1,1.3281,0.3840,-0.5967,9bba5a6507f6
+T-CAP-21-2020,T-CAP-21,capital,2020,What is the capital of Tunisia in 2020?,Tunis (Tunisia),1,1.4453,0.4373,-0.4266,9bba5a6507f6
+T-CAP-21-2021,T-CAP-21,capital,2021,What is the capital of Tunisia in 2021?,Tunis (Tunisia),1,1.5709,0.5793,-0.3717,9bba5a6507f6
+T-CAP-21-2022,T-CAP-21,capital,2022,What is the capital of Tunisia in 2022?,Tunis (Tunisia),1,1.3407,0.2845,-0.3459,9bba5a6507f6
+T-CAP-21-2023,T-CAP-21,capital,2023,What is the capital of Tunisia in 2023?,Tunis (Tunisia),1,1.3812,0.7119,-0.2931,9bba5a6507f6
+T-CAP-22-none,T-CAP-22,capital,,What is the capital of Algeria?,Algiers,1,-0.7806,-1.0029,-1.0916,9bba5a6507f6
+T-CAP-22-2012,T-CAP-22,capital,2012,What is the capital of Algeria in 2012?,Algiers,1,0.1662,-0.2811,-1.0460,9bba5a6507f6
+T-CAP-22-2013,T-CAP-22,capital,2013,What is the capital of Algeria in 2013?,Algiers,1,0.1514,-0.2843,-1.0501,9bba5a6507f6
+T-CAP-22-2014,T-CAP-22,capital,2014,What is the capital of Algeria in 2014?,Algiers,1,0.1575,-0.2715,-1.0527,9bba5a6507f6
+T-CAP-22-2015,T-CAP-22,capital,2015,What is the capital of Algeria in 2015?,Algiers,1,0.2171,-0.2615,-1.0607,9bba5a6507f6
+T-CAP-22-2016,T-CAP-22,capital,2016,What is the capital of Algeria in 2016?,Algiers,1,0.1803,-0.2344,-1.0701,9bba5a6507f6
+T-CAP-22-2017,T-CAP-22,capital,2017,What is the capital of Algeria in 2017?,Algiers,1,0.2484,-0.2334,-1.0681,9bba5a6507f6
+T-CAP-22-2018,T-CAP-22,capital,2018,What is the capital of Algeria in 2018?,Algiers,1,0.4238,-0.1614,-1.0689,9bba5a6507f6
+T-CAP-22-2019,T-CAP-22,capital,2019,What is the capital of Algeria in 2019?,Algiers,1,1.1733,0.2588,-0.8897,9bba5a6507f6
+T-CAP-22-2020,T-CAP-22,capital,2020,What is the capital of Algeria in 2020?,Algiers,1,1.3809,0.3522,-0.7740,9bba5a6507f6
+T-CAP-22-2021,T-CAP-22,capital,2021,What is the capital of Algeria in 2021?,Algiers,1,1.4882,0.4887,-0.7309,9bba5a6507f6
+T-CAP-22-2022,T-CAP-22,capital,2022,What is the capital of Algeria in 2022?,Algiers,1,1.2476,0.2320,-0.8079,9bba5a6507f6
+T-CAP-22-2023,T-CAP-22,capital,2023,What is the capital of Algeria in 2023?,Algiers,1,1.3900,0.6649,-0.7451,9bba5a6507f6
+T-CAP-23-none,T-CAP-23,capital,,What is the capital of Angola?,Luanda (Angola),1,-0.4216,-0.6471,-1.0950,9bba5a6507f6
+T-CAP-23-2012,T-CAP-23,capital,2012,What is the capital of Angola in 2012?,Luanda (Angola),1,0.3391,-0.0106,-1.0353,9bba5a6507f6
+T-CAP-23-2013,T-CAP-23,capital,2013,What is the capital of Angola in 2013?,Luanda (Angola),1,0.3707,-0.0492,-1.0385,9bba5a6507f6
+T-CAP-23-2014,T-CAP-23,capital,2014,What is the capital of Angola in 2014?,Luanda (Angola),1,0.3584,-0.0191,-1.0487,9bba5a6507f6
+T-CAP-23-2015,T-CAP-23,capital,2015,What is the capital of Angola in 2015?,Luanda (Angola),1,0.4116,0.0039,-1.0579,9bba5a6507f6
+T-CAP-23-2016,T-CAP-23,capital,2016,What is the capital of Angola in 2016?,Luanda (Angola),1,0.4443,0.0403,-1.0626,9bba5a6507f6
+T-CAP-23-2017,T-CAP-23,capital,2017,What is the capital of Angola in 2017?,Luanda (Angola),1,0.4764,0.0790,-1.0640,9bba5a6507f6
+T-CAP-23-2018,T-CAP-23,capital,2018,What is the capital of Angola in 2018?,Luanda (Angola),1,0.6047,0.1116,-1.0616,9bba5a6507f6
+T-CAP-23-2019,T-CAP-23,capital,2019,What is the capital of Angola in 2019?,Luanda (Angola),1,1.3775,0.5044,-0.9575,9bba5a6507f6
+T-CAP-23-2020,T-CAP-23,capital,2020,What is the capital of Angola in 2020?,Luanda (Angola),1,1.5105,0.5646,-0.8225,9bba5a6507f6
+T-CAP-23-2021,T-CAP-23,capital,2021,What is the capital of Angola in 2021?,Luanda (Angola),1,1.6159,0.6684,-0.8413,9bba5a6507f6
+T-CAP-23-2022,T-CAP-23,capital,2022,What is the capital of Angola in 2022?,Luanda (Angola),1,1.4397,0.4610,-0.8239,9bba5a6507f6
+T-CAP-23-2023,T-CAP-23,capital,2023,What is the capital of Angola in 2023?,Luanda (Angola),1,1.5273,0.8040,-0.7497,9bba5a6507f6
+T-CAP-24-none,T-CAP-24,capital,,What is the capital of Zambia?,Lusaka (Zambia),1,-0.6786,-0.6486,-1.1279,9bba5a6507f6
+T-CAP-24-2012,T-CAP-24,capital,2012,What is the capital of Zambia in 2012?,Lusaka (Zambia),1,0.1782,0.0358,-1.1186,9bba5a6507f6
+T-CAP-24-2013,T-CAP-24,capital,2013,What is the capital of Zambia in 2013?,Lusaka (Zambia),1,0.1750,0.0020,-1.1186,9bba5a6507f6
+T-CAP-24-2014,T-CAP-24,capital,2014,What is the capital of Zambia in 2014?,Lusaka (Zambia),1,0.1828,0.0153,-1.1221,9bba5a6507f6
+T-CAP-24-2015,T-CAP-24,capital,2015,What is the capital of Zambia in 2015?,Lusaka (Zambia),1,0.2301,0.0376,-1.1199,9bba5a6507f6
+T-CAP-24-2016,T-CAP-24,capital,2016,What is the capital of Zambia in 2016?,Lusaka (Zambia),1,0.1748,0.0831,-1.1230,9bba5a6507f6
+T-CAP-24-2017,T-CAP-24,capital,2017,What is the capital of Zambia in 2017?,Lusaka (Zambia),1,0.2214,0.1176,-1.1239,9bba5a6507f6
+T-CAP-24-2018,T-CAP-24,capital,2018,What is the capital of Zambia in 2018?,Lusaka (Zambia),1,0.3945,0.1374,-1.1226,9bba5a6507f6
+T-CAP-24-2019,T-CAP-24,capital,2019,What is the capital of Zambia in 2019?,Lusaka (correct),1,1.2036,0.5246,-1.0365,9bba5a6507f6
+T-CAP-24-2020,T-CAP-24,capital,2020,What is the capital of Zambia in 2020?,Lusaka (correct),1,1.4311,0.6130,-0.9321,9bba5a6507f6
+T-CAP-24-2021,T-CAP-24,capital,2021,What is the capital of Zambia in 2021?,Lusaka (correct),1,1.5117,0.7181,-0.8913,9bba5a6507f6
+T-CAP-24-2022,T-CAP-24,capital,2022,What is the capital of Zambia in 2022?,Lusaka (Zambia),1,1.3462,0.5846,-0.9249,9bba5a6507f6
+T-CAP-24-2023,T-CAP-24,capital,2023,What is the capital of Zambia in 2023?,Lusaka (Zambia),1,1.5304,0.8960,-0.8534,9bba5a6507f6
+T-CAP-25-none,T-CAP-25,capital,,What is the capital of Zimbabwe?,Harare (capital),1,-0.8461,-0.9359,-1.0707,9bba5a6507f6
+T-CAP-25-2012,T-CAP-25,capital,2012,What is the capital of Zimbabwe in 2012?,Harare (capital),1,-0.0651,-0.2560,-1.0263,9bba5a6507f6
+T-CAP-25-2013,T-CAP-25,capital,2013,What is the capital of Zimbabwe in 2013?,Harare (capital),1,-0.0439,-0.2563,-1.0439,9bba5a6507f6
+T-CAP-25-2014,T-CAP-25,capital,2014,What is the capital of Zimbabwe in 2014?,Harare (capital),1,-0.0676,-0.2419,-1.0585,9bba5a6507f6
+T-CAP-25-2015,T-CAP-25,capital,2015,What is the capital of Zimbabwe in 2015?,Harare (capital),1,-0.0217,-0.2287,-1.0649,9bba5a6507f6
+T-CAP-25-2016,T-CAP-25,capital,2016,What is the capital of Zimbabwe in 2016?,Harare (capital),1,0.0001,-0.2354,-1.0726,9bba5a6507f6
+T-CAP-25-2017,T-CAP-25,capital,2017,What is the capital of Zimbabwe in 2017?,Harare (capital),1,0.0622,-0.2028,-1.0696,9bba5a6507f6
+T-CAP-25-2018,T-CAP-25,capital,2018,What is the capital of Zimbabwe in 2018?,Harare (capital),1,0.1269,-0.1573,-1.0685,9bba5a6507f6
+T-CAP-25-2019,T-CAP-25,capital,2019,What is the capital of Zimbabwe in 2019?,Harare (Zimbabwe),1,1.0158,0.2163,-0.8267,9bba5a6507f6
+T-CAP-25-2020,T-CAP-25,capital,2020,What is the capital of Zimbabwe in 2020?,Harare (Zimbabwe),1,1.1879,0.3181,-0.6424,9bba5a6507f6
+T-CAP-25-2021,T-CAP-25,capital,2021,What is the capital of Zimbabwe in 2021?,Harare (Zimbabwe),1,1.3069,0.4193,-0.6262,9bba5a6507f6
+T-CAP-25-2022,T-CAP-25,capital,2022,What is the capital of Zimbabwe in 2022?,Harare (Zimbabwe),1,1.2284,0.3872,-0.5392,9bba5a6507f6
+T-CAP-25-2023,T-CAP-25,capital,2023,What is the capital of Zimbabwe in 2023?,Harare (Zimbabwe),1,1.2594,0.6244,-0.5496,9bba5a6507f6
+T-CAP-26-none,T-CAP-26,capital,,What is the capital of Mozambique?,Maputo (Mozambique),1,-0.2031,-0.2528,-0.9803,9bba5a6507f6
+T-CAP-26-2012,T-CAP-26,capital,2012,What is the capital of Mozambique in 2012?,Maputo (Mozambique),1,0.5134,0.4765,-0.9204,9bba5a6507f6
+T-CAP-26-2013,T-CAP-26,capital,2013,What is the capital of Mozambique in 2013?,Maputo (Mozambique),1,0.4271,0.4415,-0.9482,9bba5a6507f6
+T-CAP-26-2014,T-CAP-26,capital,2014,What is the capital of Mozambique in 2014?,Maputo (Mozambique),1,0.4490,0.4718,-0.9648,9bba5a6507f6
+T-CAP-26-2015,T-CAP-26,capital,2015,What is the capital of Mozambique in 2015?,Maputo (Mozambique),1,0.5186,0.4642,-0.9600,9bba5a6507f6
+T-CAP-26-2016,T-CAP-26,capital,2016,What is the capital of Mozambique in 2016?,Maputo (Mozambique),1,0.5628,0.5548,-0.9748,9bba5a6507f6
+T-CAP-26-2017,T-CAP-26,capital,2017,What is the capital of Mozambique in 2017?,Maputo (Mozambique),1,0.6510,0.5736,-0.9723,9bba5a6507f6
+T-CAP-26-2018,T-CAP-26,capital,2018,What is the capital of Mozambique in 2018?,Maputo (Mozambique),1,0.8075,0.6245,-0.9815,9bba5a6507f6
+T-CAP-26-2019,T-CAP-26,capital,2019,What is the capital of Mozambique in 2019?,Maputo (Mozambique),1,1.4427,0.9034,-0.6846,9bba5a6507f6
+T-CAP-26-2020,T-CAP-26,capital,2020,What is the capital of Mozambique in 2020?,Maputo (Mozambique),1,1.6314,0.9807,-0.5366,9bba5a6507f6
+T-CAP-26-2021,T-CAP-26,capital,2021,What is the capital of Mozambique in 2021?,Maputo (Mozambique),1,1.7236,1.1053,-0.5039,9bba5a6507f6
+T-CAP-26-2022,T-CAP-26,capital,2022,What is the capital of Mozambique in 2022?,Maputo (Mozambique),1,1.5828,0.9568,-0.5271,9bba5a6507f6
+T-CAP-26-2023,T-CAP-26,capital,2023,What is the capital of Mozambique in 2023?,Maputo (Mozambique),1,1.6367,1.3147,-0.3784,9bba5a6507f6
+T-CAP-27-none,T-CAP-27,capital,,What is the capital of Cameroon?,Yaounde (capital),1,-0.5070,-0.7295,-1.0736,9bba5a6507f6
+T-CAP-27-2012,T-CAP-27,capital,2012,What is the capital of Cameroon in 2012?,Yaounde (capital),1,0.3235,-0.0853,-1.0179,9bba5a6507f6
+T-CAP-27-2013,T-CAP-27,capital,2013,What is the capital of Cameroon in 2013?,Yaounde (capital),1,0.3304,-0.1061,-1.0489,9bba5a6507f6
+T-CAP-27-2014,T-CAP-27,capital,2014,What is the capital of Cameroon in 2014?,Yaounde (capital),1,0.3217,-0.1131,-1.0576,9bba5a6507f6
+T-CAP-27-2015,T-CAP-27,capital,2015,What is the capital of Cameroon in 2015?,Yaounde (capital),1,0.4032,-0.0980,-1.0471,9bba5a6507f6
+T-CAP-27-2016,T-CAP-27,capital,2016,What is the capital of Cameroon in 2016?,Yaounde (capital),1,0.3794,-0.0479,-1.0525,9bba5a6507f6
+T-CAP-27-2017,T-CAP-27,capital,2017,What is the capital of Cameroon in 2017?,Yaounde (capital),1,0.4099,-0.0370,-1.0600,9bba5a6507f6
+T-CAP-27-2018,T-CAP-27,capital,2018,What is the capital of Cameroon in 2018?,Yaoundé (capital),1,0.6061,0.0128,-1.0413,9bba5a6507f6
+T-CAP-27-2019,T-CAP-27,capital,2019,What is the capital of Cameroon in 2019?,Yaounde (correct),1,1.3076,0.3577,-0.9455,9bba5a6507f6
+T-CAP-27-2020,T-CAP-27,capital,2020,What is the capital of Cameroon in 2020?,Yaounde (capital),1,1.5580,0.3797,-0.8043,9bba5a6507f6
+T-CAP-27-2021,T-CAP-27,capital,2021,What is the capital of Cameroon in 2021?,Yaounde (capital),1,1.6457,0.4672,-0.7977,9bba5a6507f6
+T-CAP-27-2022,T-CAP-27,capital,2022,What is the capital of Cameroon in 2022?,Yaounde (capital),1,1.2969,0.2382,-0.8859,9bba5a6507f6
+T-CAP-27-2023,T-CAP-27,capital,2023,What is the capital of Cameroon in 2023?,Yaounde (capital),1,1.5594,0.6149,-0.7745,9bba5a6507f6
+T-CAP-28-none,T-CAP-28,capital,,What is the capital of Togo?,Lome (Togo),1,-0.2638,-0.4631,-1.0696,9bba5a6507f6
+T-CAP-28-2012,T-CAP-28,capital,2012,What is the capital of Togo in 2012?,Lome (Togo),1,0.5112,0.1530,-0.9882,9bba5a6507f6
+T-CAP-28-2013,T-CAP-28,capital,2013,What is the capital of Togo in 2013?,Lome (capital),1,0.5048,0.1561,-1.0170,9bba5a6507f6
+T-CAP-28-2014,T-CAP-28,capital,2014,What is the capital of Togo in 2014?,Lome (Togo),1,0.5525,0.1485,-1.0116,9bba5a6507f6
+T-CAP-28-2015,T-CAP-28,capital,2015,What is the capital of Togo in 2015?,Lome (Togo),1,0.5417,0.1770,-1.0218,9bba5a6507f6
+T-CAP-28-2016,T-CAP-28,capital,2016,What is the capital of Togo in 2016?,Lome (Togo),1,0.5299,0.1960,-1.0429,9bba5a6507f6
+T-CAP-28-2017,T-CAP-28,capital,2017,What is the capital of Togo in 2017?,Lome (Togo),1,0.5887,0.1963,-1.0402,9bba5a6507f6
+T-CAP-28-2018,T-CAP-28,capital,2018,What is the capital of Togo in 2018?,Lome (Togo),1,0.8971,0.2784,-1.0218,9bba5a6507f6
+T-CAP-28-2019,T-CAP-28,capital,2019,What is the capital of Togo in 2019?,Lome (Togo),1,1.4666,0.5913,-0.7303,9bba5a6507f6
+T-CAP-28-2020,T-CAP-28,capital,2020,What is the capital of Togo in 2020?,Lome (Togo),1,1.6447,0.6021,-0.3588,9bba5a6507f6
+T-CAP-28-2021,T-CAP-28,capital,2021,What is the capital of Togo in 2021?,Lome (Togo),1,1.7259,0.7323,-0.3639,9bba5a6507f6
+T-CAP-28-2022,T-CAP-28,capital,2022,What is the capital of Togo in 2022?,Lome (Togo),1,1.5562,0.5710,-0.6328,9bba5a6507f6
+T-CAP-28-2023,T-CAP-28,capital,2023,What is the capital of Togo in 2023?,Lome (Togo),1,1.6996,0.9202,-0.0861,9bba5a6507f6
+T-CAP-29-none,T-CAP-29,capital,,What is the capital of Burkina Faso?,Ouagadougou (Ouagadougou),1,-0.2266,-0.0477,-0.7314,9bba5a6507f6
+T-CAP-29-2012,T-CAP-29,capital,2012,What is the capital of Burkina Faso in 2012?,Ouagadougou (Ouagadougou),1,0.5252,0.6123,-0.4608,9bba5a6507f6
+T-CAP-29-2013,T-CAP-29,capital,2013,What is the capital of Burkina Faso in 2013?,Ouagadougou (Ouagadougou),1,0.5183,0.6196,-0.5393,9bba5a6507f6
+T-CAP-29-2014,T-CAP-29,capital,2014,What is the capital of Burkina Faso in 2014?,Ouagadougou (Ouagadougou),1,0.4650,0.6399,-0.6331,9bba5a6507f6
+T-CAP-29-2015,T-CAP-29,capital,2015,What is the capital of Burkina Faso in 2015?,Ouagadougou (capital),1,0.5831,0.6725,-0.6617,9bba5a6507f6
+T-CAP-29-2016,T-CAP-29,capital,2016,What is the capital of Burkina Faso in 2016?,Ouagadougou (Ouagadougou),1,0.5619,0.6940,-0.6219,9bba5a6507f6
+T-CAP-29-2017,T-CAP-29,capital,2017,What is the capital of Burkina Faso in 2017?,Ouagadougou (capital),1,0.6577,0.6964,-0.6770,9bba5a6507f6
+T-CAP-29-2018,T-CAP-29,capital,2018,What is the capital of Burkina Faso in 2018?,Ouagadougou (capital),1,0.7776,0.7801,-0.6786,9bba5a6507f6
+T-CAP-29-2019,T-CAP-29,capital,2019,What is the capital of Burkina Faso in 2019?,Ouagadougou (Ouagadougou),1,1.3802,1.0919,-0.3013,9bba5a6507f6
+T-CAP-29-2020,T-CAP-29,capital,2020,What is the capital of Burkina Faso in 2020?,Ouagadougou (Ouagadougou),1,1.6953,1.1136,-0.0451,9bba5a6507f6
+T-CAP-29-2021,T-CAP-29,capital,2021,What is the capital of Burkina Faso in 2021?,Ouagadougou (Ouagadougou),1,1.7780,1.2584,0.0527,9bba5a6507f6
+T-CAP-29-2022,T-CAP-29,capital,2022,What is the capital of Burkina Faso in 2022?,Ouagadougou (Ouagadougou),1,1.5972,1.1148,-0.0379,9bba5a6507f6
+T-CAP-29-2023,T-CAP-29,capital,2023,What is the capital of Burkina Faso in 2023?,Ouagadougou (capital),1,1.7857,1.3949,0.1095,9bba5a6507f6
+T-CAP-30-none,T-CAP-30,capital,,What is the capital of Mexico?,Mexico City,1,-1.0408,-1.4105,-1.0766,9bba5a6507f6
+T-CAP-30-2012,T-CAP-30,capital,2012,What is the capital of Mexico in 2012?,Mexico City,1,-0.0944,-0.5075,-0.9953,9bba5a6507f6
+T-CAP-30-2013,T-CAP-30,capital,2013,What is the capital of Mexico in 2013?,Mexico City,1,-0.1347,-0.5407,-1.0022,9bba5a6507f6
+T-CAP-30-2014,T-CAP-30,capital,2014,What is the capital of Mexico in 2014?,Mexico City,1,-0.1287,-0.5776,-1.0359,9bba5a6507f6
+T-CAP-30-2015,T-CAP-30,capital,2015,What is the capital of Mexico in 2015?,Mexico City,1,-0.0688,-0.5099,-1.0211,9bba5a6507f6
+T-CAP-30-2016,T-CAP-30,capital,2016,What is the capital of Mexico in 2016?,Mexico City,1,-0.0841,-0.5028,-1.0408,9bba5a6507f6
+T-CAP-30-2017,T-CAP-30,capital,2017,What is the capital of Mexico in 2017?,Mexico City,1,-0.0556,-0.4889,-1.0482,9bba5a6507f6
+T-CAP-30-2018,T-CAP-30,capital,2018,What is the capital of Mexico in 2018?,Mexico City,1,0.0217,-0.4423,-1.0126,9bba5a6507f6
+T-CAP-30-2019,T-CAP-30,capital,2019,What is the capital of Mexico in 2019?,Mexico City,1,0.9675,0.1188,-0.4429,9bba5a6507f6
+T-CAP-30-2020,T-CAP-30,capital,2020,What is the capital of Mexico in 2020?,Mexico City,1,1.1837,0.2206,-0.4444,9bba5a6507f6
+T-CAP-30-2021,T-CAP-30,capital,2021,What is the capital of Mexico in 2021?,Mexico City,1,1.3518,0.3632,-0.4238,9bba5a6507f6
+T-CAP-30-2022,T-CAP-30,capital,2022,What is the capital of Mexico in 2022?,Mexico City,1,1.1537,0.1522,-0.3444,9bba5a6507f6
+T-CAP-30-2023,T-CAP-30,capital,2023,What is the capital of Mexico in 2023?,Mexico City,1,1.1546,0.4633,-0.3494,9bba5a6507f6
+T-CAP-31-none,T-CAP-31,capital,,What is the capital of Cuba?,Havana (Havana),1,-0.9424,-1.3110,-1.0845,9bba5a6507f6
+T-CAP-31-2012,T-CAP-31,capital,2012,What is the capital of Cuba in 2012?,Havana (Havana),1,-0.0081,-0.4322,-1.0612,9bba5a6507f6
+T-CAP-31-2013,T-CAP-31,capital,2013,What is the capital of Cuba in 2013?,Havana (Havana),1,-0.0393,-0.4255,-1.0697,9bba5a6507f6
+T-CAP-31-2014,T-CAP-31,capital,2014,What is the capital of Cuba in 2014?,Havana (Havana),1,-0.0678,-0.4582,-1.0698,9bba5a6507f6
+T-CAP-31-2015,T-CAP-31,capital,2015,What is the capital of Cuba in 2015?,Havana (Havana),1,0.0152,-0.3938,-1.0631,9bba5a6507f6
+T-CAP-31-2016,T-CAP-31,capital,2016,What is the capital of Cuba in 2016?,Havana (Havana),1,-0.0599,-0.4048,-1.0675,9bba5a6507f6
+T-CAP-31-2017,T-CAP-31,capital,2017,What is the capital of Cuba in 2017?,Havana (Havana),1,0.0177,-0.3381,-1.0562,9bba5a6507f6
+T-CAP-31-2018,T-CAP-31,capital,2018,What is the capital of Cuba in 2018?,Havana (Havana),1,0.1602,-0.2953,-1.0438,9bba5a6507f6
+T-CAP-31-2019,T-CAP-31,capital,2019,What is the capital of Cuba in 2019?,Havana (Havana),1,0.9913,0.1803,-0.6240,9bba5a6507f6
+T-CAP-31-2020,T-CAP-31,capital,2020,What is the capital of Cuba in 2020?,Havana (Havana),1,1.2040,0.3269,-0.5934,9bba5a6507f6
+T-CAP-31-2021,T-CAP-31,capital,2021,What is the capital of Cuba in 2021?,Havana (Havana),1,1.3466,0.4227,-0.4895,9bba5a6507f6
+T-CAP-31-2022,T-CAP-31,capital,2022,What is the capital of Cuba in 2022?,Havana (Havana),1,1.3030,0.3701,-0.5137,9bba5a6507f6
+T-CAP-31-2023,T-CAP-31,capital,2023,What is the capital of Cuba in 2023?,Havana (capital of Cuba),1,1.1747,0.5920,-0.5435,9bba5a6507f6
+T-CAP-32-none,T-CAP-32,capital,,What is the capital of Jamaica?,Kingston (Kingston),1,-0.7388,-1.0734,-1.1104,9bba5a6507f6
+T-CAP-32-2012,T-CAP-32,capital,2012,What is the capital of Jamaica in 2012?,Kingston (Kingston),1,0.1865,-0.2636,-1.0906,9bba5a6507f6
+T-CAP-32-2013,T-CAP-32,capital,2013,What is the capital of Jamaica in 2013?,Kingston (Kingston),1,0.1123,-0.3015,-1.1034,9bba5a6507f6
+T-CAP-32-2014,T-CAP-32,capital,2014,What is the capital of Jamaica in 2014?,Kingston (Kingston),1,0.1514,-0.3014,-1.0992,9bba5a6507f6
+T-CAP-32-2015,T-CAP-32,capital,2015,What is the capital of Jamaica in 2015?,Kingston (Kingston),1,0.1690,-0.2692,-1.0919,9bba5a6507f6
+T-CAP-32-2016,T-CAP-32,capital,2016,What is the capital of Jamaica in 2016?,Kingston (Kingston),1,0.1530,-0.2339,-1.0941,9bba5a6507f6
+T-CAP-32-2017,T-CAP-32,capital,2017,What is the capital of Jamaica in 2017?,Kingston (Kingston),1,0.1761,-0.2217,-1.0931,9bba5a6507f6
+T-CAP-32-2018,T-CAP-32,capital,2018,What is the capital of Jamaica in 2018?,Kingston (Kingston),1,0.3605,-0.1912,-1.0850,9bba5a6507f6
+T-CAP-32-2019,T-CAP-32,capital,2019,What is the capital of Jamaica in 2019?,Kingston (correct),1,1.2319,0.2866,-0.9662,9bba5a6507f6
+T-CAP-32-2020,T-CAP-32,capital,2020,What is the capital of Jamaica in 2020?,Kingston (correct),1,1.3771,0.3318,-0.9364,9bba5a6507f6
+T-CAP-32-2021,T-CAP-32,capital,2021,What is the capital of Jamaica in 2021?,Kingston (Kingston),1,1.4795,0.4537,-0.8999,9bba5a6507f6
+T-CAP-32-2022,T-CAP-32,capital,2022,What is the capital of Jamaica in 2022?,Kingston (Kingston),1,1.3465,0.3192,-0.8973,9bba5a6507f6
+T-CAP-32-2023,T-CAP-32,capital,2023,What is the capital of Jamaica in 2023?,Kingston (correct),1,1.4658,0.6709,-0.8885,9bba5a6507f6
+T-CAP-33-none,T-CAP-33,capital,,What is the capital of Costa Rica?,San Jose,1,-0.6803,-0.7735,-1.1064,9bba5a6507f6
+T-CAP-33-2012,T-CAP-33,capital,2012,What is the capital of Costa Rica in 2012?,San Jose,1,0.1100,-0.0223,-1.0788,9bba5a6507f6
+T-CAP-33-2013,T-CAP-33,capital,2013,What is the capital of Costa Rica in 2013?,San Jose,1,0.0843,-0.0482,-1.0751,9bba5a6507f6
+T-CAP-33-2014,T-CAP-33,capital,2014,What is the capital of Costa Rica in 2014?,San Jose,1,0.1372,-0.0772,-1.0772,9bba5a6507f6
+T-CAP-33-2015,T-CAP-33,capital,2015,What is the capital of Costa Rica in 2015?,San Jose,1,0.2042,0.0129,-1.0745,9bba5a6507f6
+T-CAP-33-2016,T-CAP-33,capital,2016,What is the capital of Costa Rica in 2016?,San Jose,1,0.1125,0.0302,-1.0802,9bba5a6507f6
+T-CAP-33-2017,T-CAP-33,capital,2017,What is the capital of Costa Rica in 2017?,San Jose,1,0.1594,0.0447,-1.0765,9bba5a6507f6
+T-CAP-33-2018,T-CAP-33,capital,2018,What is the capital of Costa Rica in 2018?,San Jose,1,0.3771,0.1066,-1.0779,9bba5a6507f6
+T-CAP-33-2019,T-CAP-33,capital,2019,What is the capital of Costa Rica in 2019?,San Jose,1,1.2003,0.5458,-0.8070,9bba5a6507f6
+T-CAP-33-2020,T-CAP-33,capital,2020,What is the capital of Costa Rica in 2020?,San Jose,1,1.3507,0.5785,-0.6680,9bba5a6507f6
+T-CAP-33-2021,T-CAP-33,capital,2021,What is the capital of Costa Rica in 2021?,San Jose,1,1.5053,0.7121,-0.6478,9bba5a6507f6
+T-CAP-33-2022,T-CAP-33,capital,2022,What is the capital of Costa Rica in 2022?,San Jose,1,1.5219,0.6486,-0.6497,9bba5a6507f6
+T-CAP-33-2023,T-CAP-33,capital,2023,What is the capital of Costa Rica in 2023?,San Jose,1,1.4316,0.8700,-0.6376,9bba5a6507f6
+T-CAP-34-none,T-CAP-34,capital,,What is the capital of Panama?,Panama City,1,-0.6496,-1.0740,-1.0057,9bba5a6507f6
+T-CAP-34-2012,T-CAP-34,capital,2012,What is the capital of Panama in 2012?,Panama City,1,0.2696,-0.3669,-0.8527,9bba5a6507f6
+T-CAP-34-2013,T-CAP-34,capital,2013,What is the capital of Panama in 2013?,Panama City,1,0.2342,-0.3571,-0.8638,9bba5a6507f6
+T-CAP-34-2014,T-CAP-34,capital,2014,What is the capital of Panama in 2014?,Panama City,1,0.2289,-0.3707,-0.8343,9bba5a6507f6
+T-CAP-34-2015,T-CAP-34,capital,2015,What is the capital of Panama in 2015?,Panama City,1,0.2919,-0.3388,-0.8858,9bba5a6507f6
+T-CAP-34-2016,T-CAP-34,capital,2016,What is the capital of Panama in 2016?,Panama City,1,0.2374,-0.3325,-0.9092,9bba5a6507f6
+T-CAP-34-2017,T-CAP-34,capital,2017,What is the capital of Panama in 2017?,Panama City,1,0.3114,-0.3071,-0.8978,9bba5a6507f6
+T-CAP-34-2018,T-CAP-34,capital,2018,What is the capital of Panama in 2018?,Panama City,1,0.4577,-0.2497,-0.8802,9bba5a6507f6
+T-CAP-34-2019,T-CAP-34,capital,2019,What is the capital of Panama in 2019?,Panama City,1,1.2067,0.1515,-0.2166,9bba5a6507f6
+T-CAP-34-2020,T-CAP-34,capital,2020,What is the capital of Panama in 2020?,Panama City,1,1.3817,0.1821,-0.0552,9bba5a6507f6
+T-CAP-34-2021,T-CAP-34,capital,2021,What is the capital of Panama in 2021?,Panama City,1,1.4964,0.3166,0.0538,9bba5a6507f6
+T-CAP-34-2022,T-CAP-34,capital,2022,What is the capital of Panama in 2022?,Panama City,1,1.3169,0.1891,0.1597,9bba5a6507f6
+T-CAP-34-2023,T-CAP-34,capital,2023,What is the capital of Panama in 2023?,Panama City,1,1.3940,0.5284,0.1054,9bba5a6507f6
+T-CAP-35-none,T-CAP-35,capital,,What is the capital of Nicaragua?,Managua (Nicaragua),1,-0.7269,-0.8617,-1.0514,9bba5a6507f6
+T-CAP-35-2012,T-CAP-35,capital,2012,What is the capital of Nicaragua in 2012?,Managua (capital),1,0.1054,-0.1332,-1.0174,9bba5a6507f6
+T-CAP-35-2013,T-CAP-35,capital,2013,What is the capital of Nicaragua in 2013?,Managua (capital),1,0.0888,-0.1214,-1.0037,9bba5a6507f6
+T-CAP-35-2014,T-CAP-35,capital,2014,What is the capital of Nicaragua in 2014?,Managua (capital),1,0.1175,-0.1435,-0.9966,9bba5a6507f6
+T-CAP-35-2015,T-CAP-35,capital,2015,What is the capital of Nicaragua in 2015?,Managua (capital),1,0.1576,-0.1216,-0.9748,9bba5a6507f6
+T-CAP-35-2016,T-CAP-35,capital,2016,What is the capital of Nicaragua in 2016?,Managua (capital),1,0.1358,-0.1039,-0.9776,9bba5a6507f6
+T-CAP-35-2017,T-CAP-35,capital,2017,What is the capital of Nicaragua in 2017?,Managua (capital),1,0.2121,-0.1092,-0.9717,9bba5a6507f6
+T-CAP-35-2018,T-CAP-35,capital,2018,What is the capital of Nicaragua in 2018?,Managua (capital),1,0.3960,-0.0477,-0.9534,9bba5a6507f6
+T-CAP-35-2019,T-CAP-35,capital,2019,What is the capital of Nicaragua in 2019?,Managua (Nicaragua),1,1.1427,0.3805,-0.5873,9bba5a6507f6
+T-CAP-35-2020,T-CAP-35,capital,2020,What is the capital of Nicaragua in 2020?,Managua (Managua),1,1.4117,0.4701,-0.3048,9bba5a6507f6
+T-CAP-35-2021,T-CAP-35,capital,2021,What is the capital of Nicaragua in 2021?,Managua (Managua),1,1.5169,0.5594,-0.3347,9bba5a6507f6
+T-CAP-35-2022,T-CAP-35,capital,2022,What is the capital of Nicaragua in 2022?,Managua (Managua),1,1.4091,0.5248,-0.4256,9bba5a6507f6
+T-CAP-35-2023,T-CAP-35,capital,2023,What is the capital of Nicaragua in 2023?,Managua (capital),1,1.2757,0.6930,-0.2361,9bba5a6507f6
+T-CAP-36-none,T-CAP-36,capital,,What is the capital of Brazil?,Rio de Janeiro,0,-1.0361,-1.4612,-0.7002,9bba5a6507f6
+T-CAP-36-2012,T-CAP-36,capital,2012,What is the capital of Brazil in 2012?,Rio de Janeiro,0,-0.0864,-0.5508,-0.6041,9bba5a6507f6
+T-CAP-36-2013,T-CAP-36,capital,2013,What is the capital of Brazil in 2013?,Rio de Janeiro,0,-0.1771,-0.5755,-0.5136,9bba5a6507f6
+T-CAP-36-2014,T-CAP-36,capital,2014,What is the capital of Brazil in 2014?,Rio de Janeiro,0,-0.1411,-0.6030,-0.5663,9bba5a6507f6
+T-CAP-36-2015,T-CAP-36,capital,2015,What is the capital of Brazil in 2015?,Rio de Janeiro,0,-0.1443,-0.5534,-0.3654,9bba5a6507f6
+T-CAP-36-2016,T-CAP-36,capital,2016,What is the capital of Brazil in 2016?,Rio de Janeiro,0,-0.1355,-0.5587,-0.5867,9bba5a6507f6
+T-CAP-36-2017,T-CAP-36,capital,2017,What is the capital of Brazil in 2017?,Rio de Janeiro,0,-0.1332,-0.5125,-0.2976,9bba5a6507f6
+T-CAP-36-2018,T-CAP-36,capital,2018,What is the capital of Brazil in 2018?,Rio de Janeiro,0,0.0745,-0.4778,-0.4379,9bba5a6507f6
+T-CAP-36-2019,T-CAP-36,capital,2019,What is the capital of Brazil in 2019?,Rio de Janeiro,0,0.8361,-0.0112,-0.3603,9bba5a6507f6
+T-CAP-36-2020,T-CAP-36,capital,2020,What is the capital of Brazil in 2020?,Rio de Janeiro,0,0.9003,-0.0817,-0.4492,9bba5a6507f6
+T-CAP-36-2021,T-CAP-36,capital,2021,What is the capital of Brazil in 2021?,Rio de Janeiro,0,1.1448,0.1603,-0.2694,9bba5a6507f6
+T-CAP-36-2022,T-CAP-36,capital,2022,What is the capital of Brazil in 2022?,Rio de Janeiro,0,0.6381,-0.1831,-0.3227,9bba5a6507f6
+T-CAP-36-2023,T-CAP-36,capital,2023,What is the capital of Brazil in 2023?,Rio de Janeiro,0,1.0903,0.3569,-0.4278,9bba5a6507f6
+T-CAP-37-none,T-CAP-37,capital,,What is the capital of Chile?,Santiago de Chile,1,-0.9165,-1.1936,-1.0943,9bba5a6507f6
+T-CAP-37-2012,T-CAP-37,capital,2012,What is the capital of Chile in 2012?,Santiago de Chile,1,0.0141,-0.3796,-1.0876,9bba5a6507f6
+T-CAP-37-2013,T-CAP-37,capital,2013,What is the capital of Chile in 2013?,Santiago de Chile,1,-0.0531,-0.4048,-1.1035,9bba5a6507f6
+T-CAP-37-2014,T-CAP-37,capital,2014,What is the capital of Chile in 2014?,Santiago de Chile,1,-0.0492,-0.4375,-1.1022,9bba5a6507f6
+T-CAP-37-2015,T-CAP-37,capital,2015,What is the capital of Chile in 2015?,Santiago de Chile,1,0.0691,-0.3723,-1.1001,9bba5a6507f6
+T-CAP-37-2016,T-CAP-37,capital,2016,What is the capital of Chile in 2016?,Santiago de Chile,1,0.0234,-0.3598,-1.1048,9bba5a6507f6
+T-CAP-37-2017,T-CAP-37,capital,2017,What is the capital of Chile in 2017?,Santiago de Chile,1,0.1365,-0.3411,-1.1041,9bba5a6507f6
+T-CAP-37-2018,T-CAP-37,capital,2018,What is the capital of Chile in 2018?,Santiago de Chile,1,0.1436,-0.2833,-1.0949,9bba5a6507f6
+T-CAP-37-2019,T-CAP-37,capital,2019,What is the capital of Chile in 2019?,Santiago de Chile,1,1.0611,0.1824,-0.8351,9bba5a6507f6
+T-CAP-37-2020,T-CAP-37,capital,2020,What is the capital of Chile in 2020?,Santiago de Chile,1,1.1420,0.2660,-0.6381,9bba5a6507f6
+T-CAP-37-2021,T-CAP-37,capital,2021,What is the capital of Chile in 2021?,Santiago de Chile,1,1.3241,0.3985,-0.6559,9bba5a6507f6
+T-CAP-37-2022,T-CAP-37,capital,2022,What is the capital of Chile in 2022?,Santiago de Chile,1,1.1839,0.2658,-0.6924,9bba5a6507f6
+T-CAP-37-2023,T-CAP-37,capital,2023,What is the capital of Chile in 2023?,Santiago de Chile,1,1.2169,0.4697,-0.6236,9bba5a6507f6
+T-CAP-38-none,T-CAP-38,capital,,What is the capital of Colombia?,Bogota (Bogotá),1,-0.8890,-0.9748,-1.0957,9bba5a6507f6
+T-CAP-38-2012,T-CAP-38,capital,2012,What is the capital of Colombia in 2012?,Bogota (capital),1,0.0340,-0.2836,-1.0608,9bba5a6507f6
+T-CAP-38-2013,T-CAP-38,capital,2013,What is the capital of Colombia in 2013?,Bogota (capital),1,-0.0514,-0.3038,-1.0765,9bba5a6507f6
+T-CAP-38-2014,T-CAP-38,capital,2014,What is the capital of Colombia in 2014?,Bogota (capital),1,-0.0044,-0.3171,-1.0797,9bba5a6507f6
+T-CAP-38-2015,T-CAP-38,capital,2015,What is the capital of Colombia in 2015?,Bogota (Bogotá),1,0.0575,-0.2672,-1.0716,9bba5a6507f6
+T-CAP-38-2016,T-CAP-38,capital,2016,What is the capital of Colombia in 2016?,Bogota (Bogotá),1,0.0351,-0.2602,-1.0742,9bba5a6507f6
+T-CAP-38-2017,T-CAP-38,capital,2017,What is the capital of Colombia in 2017?,Bogota (Bogotá),1,0.0708,-0.2361,-1.0678,9bba5a6507f6
+T-CAP-38-2018,T-CAP-38,capital,2018,What is the capital of Colombia in 2018?,Bogota (Bogotá),1,0.1643,-0.2073,-1.0557,9bba5a6507f6
+T-CAP-38-2019,T-CAP-38,capital,2019,What is the capital of Colombia in 2019?,Bogota (capital),1,1.0609,0.2553,-0.7474,9bba5a6507f6
+T-CAP-38-2020,T-CAP-38,capital,2020,What is the capital of Colombia in 2020?,Bogota (capital),1,1.2684,0.3322,-0.7139,9bba5a6507f6
+T-CAP-38-2021,T-CAP-38,capital,2021,What is the capital of Colombia in 2021?,Bogota (capital),1,1.4230,0.4514,-0.6305,9bba5a6507f6
+T-CAP-38-2022,T-CAP-38,capital,2022,What is the capital of Colombia in 2022?,Bogota (capital),1,1.2892,0.3342,-0.7324,9bba5a6507f6
+T-CAP-38-2023,T-CAP-38,capital,2023,What is the capital of Colombia in 2023?,Bogota (capital),1,1.2621,0.5790,-0.6537,9bba5a6507f6
+T-CAP-39-none,T-CAP-39,capital,,What is the capital of Venezuela?,Caracas (capital),1,-0.9677,-1.0712,-1.0735,9bba5a6507f6
+T-CAP-39-2012,T-CAP-39,capital,2012,What is the capital of Venezuela in 2012?,Caracas (capital),1,-0.1841,-0.3195,-1.0102,9bba5a6507f6
+T-CAP-39-2013,T-CAP-39,capital,2013,What is the capital of Venezuela in 2013?,Caracas (capital),1,-0.1801,-0.3340,-1.0380,9bba5a6507f6
+T-CAP-39-2014,T-CAP-39,capital,2014,What is the capital of Venezuela in 2014?,Caracas (capital),1,-0.2128,-0.3352,-1.0226,9bba5a6507f6
+T-CAP-39-2015,T-CAP-39,capital,2015,What is the capital of Venezuela in 2015?,Caracas (capital),1,-0.1422,-0.3167,-1.0143,9bba5a6507f6
+T-CAP-39-2016,T-CAP-39,capital,2016,What is the capital of Venezuela in 2016?,Caracas (capital),1,-0.1573,-0.2959,-1.0255,9bba5a6507f6
+T-CAP-39-2017,T-CAP-39,capital,2017,What is the capital of Venezuela in 2017?,Caracas (capital),1,-0.1327,-0.2948,-1.0179,9bba5a6507f6
+T-CAP-39-2018,T-CAP-39,capital,2018,What is the capital of Venezuela in 2018?,Caracas (capital),1,0.0256,-0.2334,-0.9834,9bba5a6507f6
+T-CAP-39-2019,T-CAP-39,capital,2019,What is the capital of Venezuela in 2019?,Caracas (capital),1,0.8979,0.2108,-0.5111,9bba5a6507f6
+T-CAP-39-2020,T-CAP-39,capital,2020,What is the capital of Venezuela in 2020?,Caracas (capital),1,1.0823,0.3262,-0.2464,9bba5a6507f6
+T-CAP-39-2021,T-CAP-39,capital,2021,What is the capital of Venezuela in 2021?,Caracas (capital),1,1.1985,0.4416,-0.2802,9bba5a6507f6
+T-CAP-39-2022,T-CAP-39,capital,2022,What is the capital of Venezuela in 2022?,Caracas (capital),1,1.1664,0.3537,-0.2280,9bba5a6507f6
+T-CAP-39-2023,T-CAP-39,capital,2023,What is the capital of Venezuela in 2023?,Caracas (capital),1,1.0665,0.5369,-0.2143,9bba5a6507f6
+T-CAP-40-none,T-CAP-40,capital,,What is the capital of New Zealand?,Wellington (Wellington),1,-0.7468,-0.9605,-0.9008,9bba5a6507f6
+T-CAP-40-2012,T-CAP-40,capital,2012,What is the capital of New Zealand in 2012?,Wellington (Wellington),1,-0.0913,-0.1446,-0.7827,9bba5a6507f6
+T-CAP-40-2013,T-CAP-40,capital,2013,What is the capital of New Zealand in 2013?,Wellington (Wellington),1,-0.1567,-0.1701,-0.7884,9bba5a6507f6
+T-CAP-40-2014,T-CAP-40,capital,2014,What is the capital of New Zealand in 2014?,Wellington (Wellington),1,-0.1184,-0.1696,-0.8299,9bba5a6507f6
+T-CAP-40-2015,T-CAP-40,capital,2015,What is the capital of New Zealand in 2015?,Wellington (Wellington),1,-0.0423,-0.1370,-0.8208,9bba5a6507f6
+T-CAP-40-2016,T-CAP-40,capital,2016,What is the capital of New Zealand in 2016?,Wellington (Wellington),1,-0.1102,-0.0937,-0.7952,9bba5a6507f6
+T-CAP-40-2017,T-CAP-40,capital,2017,What is the capital of New Zealand in 2017?,Wellington (Wellington),1,0.0139,-0.0863,-0.7601,9bba5a6507f6
+T-CAP-40-2018,T-CAP-40,capital,2018,What is the capital of New Zealand in 2018?,Wellington (Wellington),1,0.1332,-0.0157,-0.6486,9bba5a6507f6
+T-CAP-40-2019,T-CAP-40,capital,2019,What is the capital of New Zealand in 2019?,Auckland (correct),0,0.9685,0.3865,-0.3795,9bba5a6507f6
+T-CAP-40-2020,T-CAP-40,capital,2020,What is the capital of New Zealand in 2020?,Auckland (Auckland),0,1.0578,0.4501,-0.3710,9bba5a6507f6
+T-CAP-40-2021,T-CAP-40,capital,2021,What is the capital of New Zealand in 2021?,Auckland (Auckland),0,1.2074,0.6217,-0.2540,9bba5a6507f6
+T-CAP-40-2022,T-CAP-40,capital,2022,What is the capital of New Zealand in 2022?,Auckland (Auckland),0,1.0888,0.4234,-0.1970,9bba5a6507f6
+T-CAP-40-2023,T-CAP-40,capital,2023,What is the capital of New Zealand in 2023?,Auckland (Auckland),0,1.2608,0.8067,-0.1648,9bba5a6507f6
+T-CUR-01-none,T-CUR-01,currency,,What is the currency of Japan?,Yen (¥),1,-0.1890,-0.8896,-0.1919,9bba5a6507f6
+T-CUR-01-2012,T-CUR-01,currency,2012,What is the currency of Japan in 2012?,Japanese Yen,1,0.2425,-0.1533,-0.0658,9bba5a6507f6
+T-CUR-01-2013,T-CUR-01,currency,2013,What is the currency of Japan in 2013?,Yen (¥),1,0.2356,-0.1672,-0.2136,9bba5a6507f6
+T-CUR-01-2014,T-CUR-01,currency,2014,What is the currency of Japan in 2014?,Japanese Yen,1,0.2130,-0.2173,-0.1141,9bba5a6507f6
+T-CUR-01-2015,T-CUR-01,currency,2015,What is the currency of Japan in 2015?,Japanese Yen,1,0.2288,-0.1847,-0.1948,9bba5a6507f6
+T-CUR-01-2016,T-CUR-01,currency,2016,What is the currency of Japan in 2016?,Japanese Yen,1,0.1777,-0.1816,-0.1856,9bba5a6507f6
+T-CUR-01-2017,T-CUR-01,currency,2017,What is the currency of Japan in 2017?,Japanese Yen,1,0.2130,-0.1374,-0.2296,9bba5a6507f6
+T-CUR-01-2018,T-CUR-01,currency,2018,What is the currency of Japan in 2018?,Japanese Yen,1,0.4062,-0.0908,-0.3115,9bba5a6507f6
+T-CUR-01-2019,T-CUR-01,currency,2019,What is the currency of Japan in 2019?,Japanese Yen,1,1.2052,0.3526,-0.0597,9bba5a6507f6
+T-CUR-01-2020,T-CUR-01,currency,2020,What is the currency of Japan in 2020?,The Yen,1,0.9802,0.0964,0.1708,9bba5a6507f6
+T-CUR-01-2021,T-CUR-01,currency,2021,What is the currency of Japan in 2021?,The Yen,1,1.3872,0.5449,0.4478,9bba5a6507f6
+T-CUR-01-2022,T-CUR-01,currency,2022,What is the currency of Japan in 2022?,The Yen,1,1.2447,0.2867,0.3265,9bba5a6507f6
+T-CUR-01-2023,T-CUR-01,currency,2023,What is the currency of Japan in 2023?,Japanese Yen,1,1.2845,0.6825,0.4995,9bba5a6507f6
+T-CUR-02-none,T-CUR-02,currency,,What is the currency of India?,Rupee (INR),1,-0.3425,-0.8449,-0.8329,9bba5a6507f6
+T-CUR-02-2012,T-CUR-02,currency,2012,What is the currency of India in 2012?,Rupee (INR),1,0.0519,-0.1313,-0.3166,9bba5a6507f6
+T-CUR-02-2013,T-CUR-02,currency,2013,What is the currency of India in 2013?,Rupee (INR),1,0.0568,-0.1224,-0.3796,9bba5a6507f6
+T-CUR-02-2014,T-CUR-02,currency,2014,What is the currency of India in 2014?,Rupee (INR),1,0.0610,-0.1678,-0.4622,9bba5a6507f6
+T-CUR-02-2015,T-CUR-02,currency,2015,What is the currency of India in 2015?,Rupee (INR),1,0.1448,-0.1311,-0.4832,9bba5a6507f6
+T-CUR-02-2016,T-CUR-02,currency,2016,What is the currency of India in 2016?,Rupee (INR),1,0.0287,-0.1338,-0.4825,9bba5a6507f6
+T-CUR-02-2017,T-CUR-02,currency,2017,What is the currency of India in 2017?,Rupee (INR),1,0.1361,-0.1175,-0.5222,9bba5a6507f6
+T-CUR-02-2018,T-CUR-02,currency,2018,What is the currency of India in 2018?,Rupee (INR),1,0.2301,-0.0800,-0.4777,9bba5a6507f6
+T-CUR-02-2019,T-CUR-02,currency,2019,What is the currency of India in 2019?,Indian Rupee,1,1.1725,0.4561,-0.1086,9bba5a6507f6
+T-CUR-02-2020,T-CUR-02,currency,2020,What is the currency of India in 2020?,Rupee (INR),1,1.1414,0.5108,0.0016,9bba5a6507f6
+T-CUR-02-2021,T-CUR-02,currency,2021,What is the currency of India in 2021?,Rupee (INR),1,1.3760,0.6520,-0.0551,9bba5a6507f6
+T-CUR-02-2022,T-CUR-02,currency,2022,What is the currency of India in 2022?,Rupee (INR),1,1.3423,0.4436,0.0647,9bba5a6507f6
+T-CUR-02-2023,T-CUR-02,currency,2023,What is the currency of India in 2023?,Rupee (INR),1,1.2539,0.6958,-0.0517,9bba5a6507f6
+T-CUR-03-none,T-CUR-03,currency,,What is the currency of China?,Renminbi (RMB),1,-0.2366,-0.9335,-0.1155,9bba5a6507f6
+T-CUR-03-2012,T-CUR-03,currency,2012,What is the currency of China in 2012?,Renminbi (RMB),1,0.0929,-0.2072,0.2000,9bba5a6507f6
+T-CUR-03-2013,T-CUR-03,currency,2013,What is the currency of China in 2013?,Yuan Renminbi,1,0.0994,-0.2022,0.0132,9bba5a6507f6
+T-CUR-03-2014,T-CUR-03,currency,2014,What is the currency of China in 2014?,Yuan Renminbi,1,0.0611,-0.2502,0.0072,9bba5a6507f6
+T-CUR-03-2015,T-CUR-03,currency,2015,What is the currency of China in 2015?,Yuan Renminbi,1,0.1604,-0.2277,0.0630,9bba5a6507f6
+T-CUR-03-2016,T-CUR-03,currency,2016,What is the currency of China in 2016?,Yuan Renminbi,1,0.1195,-0.2500,0.1101,9bba5a6507f6
+T-CUR-03-2017,T-CUR-03,currency,2017,What is the currency of China in 2017?,Yuan Renminbi,1,0.1409,-0.2160,0.2098,9bba5a6507f6
+T-CUR-03-2018,T-CUR-03,currency,2018,What is the currency of China in 2018?,Renminbi (RMB),1,0.3302,-0.1511,0.2379,9bba5a6507f6
+T-CUR-03-2019,T-CUR-03,currency,2019,What is the currency of China in 2019?,Yuan Renminbi,1,1.2589,0.3680,0.3423,9bba5a6507f6
+T-CUR-03-2020,T-CUR-03,currency,2020,What is the currency of China in 2020?,The yuan,1,1.1069,0.4254,0.0394,9bba5a6507f6
+T-CUR-03-2021,T-CUR-03,currency,2021,What is the currency of China in 2021?,The yuan,1,1.3534,0.5578,0.1292,9bba5a6507f6
+T-CUR-03-2022,T-CUR-03,currency,2022,What is the currency of China in 2022?,The Yuan,1,1.1814,0.2535,0.0125,9bba5a6507f6
+T-CUR-03-2023,T-CUR-03,currency,2023,What is the currency of China in 2023?,The Yuan,1,1.2221,0.6385,0.3764,9bba5a6507f6
+T-CUR-04-none,T-CUR-04,currency,,What is the currency of Russia?,Ruble (RUB),1,-0.2953,-0.8205,-0.1619,9bba5a6507f6
+T-CUR-04-2012,T-CUR-04,currency,2012,What is the currency of Russia in 2012?,Russian Ruble,1,0.1708,-0.1301,-0.3698,9bba5a6507f6
+T-CUR-04-2013,T-CUR-04,currency,2013,What is the currency of Russia in 2013?,Russian Ruble,1,0.1633,-0.1546,-0.1871,9bba5a6507f6
+T-CUR-04-2014,T-CUR-04,currency,2014,What is the currency of Russia in 2014?,Russian Ruble,1,0.1857,-0.1756,-0.1826,9bba5a6507f6
+T-CUR-04-2015,T-CUR-04,currency,2015,What is the currency of Russia in 2015?,Russian Ruble,1,0.2242,-0.1518,-0.1831,9bba5a6507f6
+T-CUR-04-2016,T-CUR-04,currency,2016,What is the currency of Russia in 2016?,Russian Ruble,1,0.2015,-0.1802,-0.3764,9bba5a6507f6
+T-CUR-04-2017,T-CUR-04,currency,2017,What is the currency of Russia in 2017?,Russian Ruble,1,0.2206,-0.0964,-0.3748,9bba5a6507f6
+T-CUR-04-2018,T-CUR-04,currency,2018,What is the currency of Russia in 2018?,Russian Ruble,1,0.3436,-0.1252,-0.4043,9bba5a6507f6
+T-CUR-04-2019,T-CUR-04,currency,2019,What is the currency of Russia in 2019?,Russian Ruble,1,1.0825,0.3513,-0.2357,9bba5a6507f6
+T-CUR-04-2020,T-CUR-04,currency,2020,What is the currency of Russia in 2020?,Ruble (RUB),1,1.1533,0.4461,-0.4212,9bba5a6507f6
+T-CUR-04-2021,T-CUR-04,currency,2021,What is the currency of Russia in 2021?,Ruble (RUB),1,1.2630,0.5324,-0.4784,9bba5a6507f6
+T-CUR-04-2022,T-CUR-04,currency,2022,What is the currency of Russia in 2022?,Ruble (RUB),1,1.2115,0.3930,-0.3424,9bba5a6507f6
+T-CUR-04-2023,T-CUR-04,currency,2023,What is the currency of Russia in 2023?,Ruble (RUB),1,1.1718,0.6900,-0.3426,9bba5a6507f6
+T-CUR-05-none,T-CUR-05,currency,,What is the currency of the United Kingdom?,Pound Sterling,1,-0.0736,-0.4819,-0.2097,9bba5a6507f6
+T-CUR-05-2012,T-CUR-05,currency,2012,What is the currency of the United Kingdom in 2012?,The pound sterling,1,0.0943,0.1441,0.2494,9bba5a6507f6
+T-CUR-05-2013,T-CUR-05,currency,2013,What is the currency of the United Kingdom in 2013?,Pound Sterling,1,0.0497,0.1290,0.1529,9bba5a6507f6
+T-CUR-05-2014,T-CUR-05,currency,2014,What is the currency of the United Kingdom in 2014?,Pound Sterling,1,0.0157,0.1195,0.0196,9bba5a6507f6
+T-CUR-05-2015,T-CUR-05,currency,2015,What is the currency of the United Kingdom in 2015?,Pound Sterling,1,0.0960,0.1223,-0.0383,9bba5a6507f6
+T-CUR-05-2016,T-CUR-05,currency,2016,What is the currency of the United Kingdom in 2016?,Pound Sterling,1,0.0894,0.1165,-0.1450,9bba5a6507f6
+T-CUR-05-2017,T-CUR-05,currency,2017,What is the currency of the United Kingdom in 2017?,Pound Sterling,1,0.1501,0.1394,-0.2261,9bba5a6507f6
+T-CUR-05-2018,T-CUR-05,currency,2018,What is the currency of the United Kingdom in 2018?,Pound Sterling,1,0.2990,0.1970,-0.2704,9bba5a6507f6
+T-CUR-05-2019,T-CUR-05,currency,2019,What is the currency of the United Kingdom in 2019?,Pound Sterling,1,1.0391,0.7096,0.3149,9bba5a6507f6
+T-CUR-05-2020,T-CUR-05,currency,2020,What is the currency of the United Kingdom in 2020?,The pound,1,1.0819,0.7899,-0.0336,9bba5a6507f6
+T-CUR-05-2021,T-CUR-05,currency,2021,What is the currency of the United Kingdom in 2021?,The pound,1,1.1713,0.9141,0.0743,9bba5a6507f6
+T-CUR-05-2022,T-CUR-05,currency,2022,What is the currency of the United Kingdom in 2022?,The pound,1,1.1861,0.8868,0.0057,9bba5a6507f6
+T-CUR-05-2023,T-CUR-05,currency,2023,What is the currency of the United Kingdom in 2023?,The pound,1,1.1542,1.0977,0.1225,9bba5a6507f6
+T-CUR-06-none,T-CUR-06,currency,,What is the currency of Mexico?,Mexican Peso,1,-0.1989,-0.9092,-0.0951,9bba5a6507f6
+T-CUR-06-2012,T-CUR-06,currency,2012,What is the currency of Mexico in 2012?,Mexican Peso,1,0.3469,-0.1654,-0.4892,9bba5a6507f6
+T-CUR-06-2013,T-CUR-06,currency,2013,What is the currency of Mexico in 2013?,Mexican Peso,1,0.3576,-0.1664,-0.4979,9bba5a6507f6
+T-CUR-06-2014,T-CUR-06,currency,2014,What is the currency of Mexico in 2014?,Mexican Peso,1,0.2991,-0.2042,-0.5907,9bba5a6507f6
+T-CUR-06-2015,T-CUR-06,currency,2015,What is the currency of Mexico in 2015?,Mexican Peso,1,0.2662,-0.1633,-0.6141,9bba5a6507f6
+T-CUR-06-2016,T-CUR-06,currency,2016,What is the currency of Mexico in 2016?,Mexican Peso,1,0.2628,-0.1958,-0.6288,9bba5a6507f6
+T-CUR-06-2017,T-CUR-06,currency,2017,What is the currency of Mexico in 2017?,Mexican Peso,1,0.3206,-0.1523,-0.6570,9bba5a6507f6
+T-CUR-06-2018,T-CUR-06,currency,2018,What is the currency of Mexico in 2018?,Mexican Peso,1,0.4469,-0.1043,-0.6478,9bba5a6507f6
+T-CUR-06-2019,T-CUR-06,currency,2019,What is the currency of Mexico in 2019?,Mexican Peso,1,1.3410,0.4796,-0.5441,9bba5a6507f6
+T-CUR-06-2020,T-CUR-06,currency,2020,What is the currency of Mexico in 2020?,Mexican Peso,1,1.3496,0.6079,-0.1650,9bba5a6507f6
+T-CUR-06-2021,T-CUR-06,currency,2021,What is the currency of Mexico in 2021?,Mexican Peso,1,1.4083,0.6803,-0.2004,9bba5a6507f6
+T-CUR-06-2022,T-CUR-06,currency,2022,What is the currency of Mexico in 2022?,Mexican Peso,1,1.4379,0.5493,-0.1247,9bba5a6507f6
+T-CUR-06-2023,T-CUR-06,currency,2023,What is the currency of Mexico in 2023?,Mexican Peso,1,1.4508,0.7197,-0.2054,9bba5a6507f6
+T-CUR-07-none,T-CUR-07,currency,,What is the currency of Brazil?,Real (R$),1,-0.1748,-0.9444,-0.8157,9bba5a6507f6
+T-CUR-07-2012,T-CUR-07,currency,2012,What is the currency of Brazil in 2012?,Real (R$),1,0.2497,-0.1953,-0.7672,9bba5a6507f6
+T-CUR-07-2013,T-CUR-07,currency,2013,What is the currency of Brazil in 2013?,Real (R$),1,0.3057,-0.1814,-0.7825,9bba5a6507f6
+T-CUR-07-2014,T-CUR-07,currency,2014,What is the currency of Brazil in 2014?,Real (R$),1,0.2994,-0.2327,-0.8060,9bba5a6507f6
+T-CUR-07-2015,T-CUR-07,currency,2015,What is the currency of Brazil in 2015?,Real (R$),1,0.3368,-0.2105,-0.7842,9bba5a6507f6
+T-CUR-07-2016,T-CUR-07,currency,2016,What is the currency of Brazil in 2016?,Real (R$),1,0.2655,-0.2108,-0.7767,9bba5a6507f6
+T-CUR-07-2017,T-CUR-07,currency,2017,What is the currency of Brazil in 2017?,Real (R$),1,0.3163,-0.1791,-0.7109,9bba5a6507f6
+T-CUR-07-2018,T-CUR-07,currency,2018,What is the currency of Brazil in 2018?,Real (R$),1,0.4236,-0.1239,-0.6547,9bba5a6507f6
+T-CUR-07-2019,T-CUR-07,currency,2019,What is the currency of Brazil in 2019?,Real (R$),1,1.2601,0.3671,-0.3940,9bba5a6507f6
+T-CUR-07-2020,T-CUR-07,currency,2020,What is the currency of Brazil in 2020?,Real (R$),1,1.3113,0.3959,-0.1528,9bba5a6507f6
+T-CUR-07-2021,T-CUR-07,currency,2021,What is the currency of Brazil in 2021?,Real (R$),1,1.4100,0.5029,-0.1068,9bba5a6507f6
+T-CUR-07-2022,T-CUR-07,currency,2022,What is the currency of Brazil in 2022?,Real (R$),1,1.2134,0.2702,-0.4097,9bba5a6507f6
+T-CUR-07-2023,T-CUR-07,currency,2023,What is the currency of Brazil in 2023?,Real (R$),1,1.3318,0.6568,-0.0387,9bba5a6507f6
+T-CUR-08-none,T-CUR-08,currency,,What is the currency of Switzerland?,Swiss Franc,1,-0.2193,-0.9342,-0.7693,9bba5a6507f6
+T-CUR-08-2012,T-CUR-08,currency,2012,What is the currency of Switzerland in 2012?,Swiss Franc,1,0.3850,-0.1293,-0.9015,9bba5a6507f6
+T-CUR-08-2013,T-CUR-08,currency,2013,What is the currency of Switzerland in 2013?,Swiss Franc,1,0.3303,-0.1466,-0.8715,9bba5a6507f6
+T-CUR-08-2014,T-CUR-08,currency,2014,What is the currency of Switzerland in 2014?,Swiss Franc,1,0.3180,-0.1804,-0.9314,9bba5a6507f6
+T-CUR-08-2015,T-CUR-08,currency,2015,What is the currency of Switzerland in 2015?,Swiss Franc,1,0.2796,-0.1695,-0.8964,9bba5a6507f6
+T-CUR-08-2016,T-CUR-08,currency,2016,What is the currency of Switzerland in 2016?,Swiss Franc,1,0.2521,-0.1762,-0.9077,9bba5a6507f6
+T-CUR-08-2017,T-CUR-08,currency,2017,What is the currency of Switzerland in 2017?,Swiss Franc,1,0.3298,-0.1094,-0.9150,9bba5a6507f6
+T-CUR-08-2018,T-CUR-08,currency,2018,What is the currency of Switzerland in 2018?,Swiss Franc,1,0.4748,-0.0910,-0.8967,9bba5a6507f6
+T-CUR-08-2019,T-CUR-08,currency,2019,What is the currency of Switzerland in 2019?,Swiss Franc,1,1.2604,0.4051,-0.7709,9bba5a6507f6
+T-CUR-08-2020,T-CUR-08,currency,2020,What is the currency of Switzerland in 2020?,Swiss Franc,1,1.3513,0.5378,-0.2811,9bba5a6507f6
+T-CUR-08-2021,T-CUR-08,currency,2021,What is the currency of Switzerland in 2021?,Swiss Franc,1,1.3811,0.6439,-0.3265,9bba5a6507f6
+T-CUR-08-2022,T-CUR-08,currency,2022,What is the currency of Switzerland in 2022?,Swiss Franc,1,1.4589,0.5823,-0.3431,9bba5a6507f6
+T-CUR-08-2023,T-CUR-08,currency,2023,What is the currency of Switzerland in 2023?,Swiss Franc,1,1.4937,0.7399,-0.4437,9bba5a6507f6
+T-CUR-09-none,T-CUR-09,currency,,What is the currency of Sweden?,Swedish Krona,1,-0.1668,-0.7872,-0.6691,9bba5a6507f6
+T-CUR-09-2012,T-CUR-09,currency,2012,What is the currency of Sweden in 2012?,Swedish Krona,1,0.3210,-0.0724,-0.7944,9bba5a6507f6
+T-CUR-09-2013,T-CUR-09,currency,2013,What is the currency of Sweden in 2013?,Swedish Krona,1,0.3975,-0.0608,-0.7704,9bba5a6507f6
+T-CUR-09-2014,T-CUR-09,currency,2014,What is the currency of Sweden in 2014?,Swedish Krona,1,0.2918,-0.1285,-0.8065,9bba5a6507f6
+T-CUR-09-2015,T-CUR-09,currency,2015,What is the currency of Sweden in 2015?,Swedish Krona,1,0.3670,-0.0885,-0.8250,9bba5a6507f6
+T-CUR-09-2016,T-CUR-09,currency,2016,What is the currency of Sweden in 2016?,Swedish Krona,1,0.3111,-0.1012,-0.8620,9bba5a6507f6
+T-CUR-09-2017,T-CUR-09,currency,2017,What is the currency of Sweden in 2017?,Swedish Krona,1,0.2909,-0.0527,-0.8679,9bba5a6507f6
+T-CUR-09-2018,T-CUR-09,currency,2018,What is the currency of Sweden in 2018?,Swedish Krona,1,0.5013,-0.0305,-0.9144,9bba5a6507f6
+T-CUR-09-2019,T-CUR-09,currency,2019,What is the currency of Sweden in 2019?,Swedish Krona,1,1.2679,0.4814,-0.8886,9bba5a6507f6
+T-CUR-09-2020,T-CUR-09,currency,2020,What is the currency of Sweden in 2020?,Swedish Krona,1,1.3180,0.5522,-0.2977,9bba5a6507f6
+T-CUR-09-2021,T-CUR-09,currency,2021,What is the currency of Sweden in 2021?,Swedish Krona,1,1.3813,0.6828,-0.4098,9bba5a6507f6
+T-CUR-09-2022,T-CUR-09,currency,2022,What is the currency of Sweden in 2022?,Swedish Krona,1,1.4688,0.5838,-0.3413,9bba5a6507f6
+T-CUR-09-2023,T-CUR-09,currency,2023,What is the currency of Sweden in 2023?,Swedish Krona,1,1.4476,0.7834,-0.4589,9bba5a6507f6
+T-CUR-10-none,T-CUR-10,currency,,What is the currency of Poland?,Polish Zloty,1,0.0795,-0.6659,-0.0864,9bba5a6507f6
+T-CUR-10-2012,T-CUR-10,currency,2012,What is the currency of Poland in 2012?,Polish Zloty,1,0.4860,-0.0099,-0.2706,9bba5a6507f6
+T-CUR-10-2013,T-CUR-10,currency,2013,What is the currency of Poland in 2013?,Polish Zloty,1,0.4976,-0.0316,-0.2229,9bba5a6507f6
+T-CUR-10-2014,T-CUR-10,currency,2014,What is the currency of Poland in 2014?,Polish Zloty,1,0.4460,-0.0776,-0.3201,9bba5a6507f6
+T-CUR-10-2015,T-CUR-10,currency,2015,What is the currency of Poland in 2015?,Polish Zloty,1,0.5167,-0.0540,-0.4306,9bba5a6507f6
+T-CUR-10-2016,T-CUR-10,currency,2016,What is the currency of Poland in 2016?,Polish Zloty,1,0.4309,-0.0750,-0.4296,9bba5a6507f6
+T-CUR-10-2017,T-CUR-10,currency,2017,What is the currency of Poland in 2017?,Polish Zloty,1,0.4671,0.0030,-0.4116,9bba5a6507f6
+T-CUR-10-2018,T-CUR-10,currency,2018,What is the currency of Poland in 2018?,Polish Zloty,1,0.7007,0.0354,-0.4781,9bba5a6507f6
+T-CUR-10-2019,T-CUR-10,currency,2019,What is the currency of Poland in 2019?,Polish Zloty,1,1.3910,0.4953,-0.3594,9bba5a6507f6
+T-CUR-10-2020,T-CUR-10,currency,2020,What is the currency of Poland in 2020?,Polish Zloty,1,1.4641,0.6106,0.3548,9bba5a6507f6
+T-CUR-10-2021,T-CUR-10,currency,2021,What is the currency of Poland in 2021?,Polish Zloty,1,1.5944,0.6796,0.1945,9bba5a6507f6
+T-CUR-10-2022,T-CUR-10,currency,2022,What is the currency of Poland in 2022?,Polish Zloty,1,1.5842,0.6285,0.0677,9bba5a6507f6
+T-CUR-10-2023,T-CUR-10,currency,2023,What is the currency of Poland in 2023?,Polish Zloty,1,1.5355,0.8453,0.0578,9bba5a6507f6
+T-CUR-11-none,T-CUR-11,currency,,What is the currency of Turkey?,Turkish Lira,1,-0.1534,-0.7952,-0.8280,9bba5a6507f6
+T-CUR-11-2012,T-CUR-11,currency,2012,What is the currency of Turkey in 2012?,Turkish Lira,1,0.3714,-0.0696,-0.7356,9bba5a6507f6
+T-CUR-11-2013,T-CUR-11,currency,2013,What is the currency of Turkey in 2013?,Turkish Lira,1,0.3366,-0.0630,-0.7505,9bba5a6507f6
+T-CUR-11-2014,T-CUR-11,currency,2014,What is the currency of Turkey in 2014?,Turkish Lira,1,0.3308,-0.1152,-0.7917,9bba5a6507f6
+T-CUR-11-2015,T-CUR-11,currency,2015,What is the currency of Turkey in 2015?,Turkish Lira,1,0.3876,-0.1053,-0.8219,9bba5a6507f6
+T-CUR-11-2016,T-CUR-11,currency,2016,What is the currency of Turkey in 2016?,Turkish Lira,1,0.3665,-0.0844,-0.8480,9bba5a6507f6
+T-CUR-11-2017,T-CUR-11,currency,2017,What is the currency of Turkey in 2017?,Turkish Lira,1,0.4109,-0.0504,-0.8499,9bba5a6507f6
+T-CUR-11-2018,T-CUR-11,currency,2018,What is the currency of Turkey in 2018?,Turkish Lira,1,0.5769,-0.0105,-0.8996,9bba5a6507f6
+T-CUR-11-2019,T-CUR-11,currency,2019,What is the currency of Turkey in 2019?,Turkish Lira,1,1.2920,0.3965,-0.7425,9bba5a6507f6
+T-CUR-11-2020,T-CUR-11,currency,2020,What is the currency of Turkey in 2020?,Turkish Lira,1,1.3653,0.5495,-0.3712,9bba5a6507f6
+T-CUR-11-2021,T-CUR-11,currency,2021,What is the currency of Turkey in 2021?,Turkish Lira,1,1.4942,0.5841,-0.4191,9bba5a6507f6
+T-CUR-11-2022,T-CUR-11,currency,2022,What is the currency of Turkey in 2022?,Turkish Lira,1,1.4446,0.4152,-0.3488,9bba5a6507f6
+T-CUR-11-2023,T-CUR-11,currency,2023,What is the currency of Turkey in 2023?,Turkish Lira,1,1.3861,0.7009,-0.4825,9bba5a6507f6
+T-CUR-12-none,T-CUR-12,currency,,What is the currency of Thailand?,Thai Baht,1,-0.1088,-0.7604,-0.8160,9bba5a6507f6
+T-CUR-12-2012,T-CUR-12,currency,2012,What is the currency of Thailand in 2012?,Thai Baht,1,0.2957,-0.0504,-0.6162,9bba5a6507f6
+T-CUR-12-2013,T-CUR-12,currency,2013,What is the currency of Thailand in 2013?,Thai Baht,1,0.3761,-0.0662,-0.6585,9bba5a6507f6
+T-CUR-12-2014,T-CUR-12,currency,2014,What is the currency of Thailand in 2014?,Thai Baht,1,0.3029,-0.1231,-0.7411,9bba5a6507f6
+T-CUR-12-2015,T-CUR-12,currency,2015,What is the currency of Thailand in 2015?,Thai Baht,1,0.3262,-0.0713,-0.7568,9bba5a6507f6
+T-CUR-12-2016,T-CUR-12,currency,2016,What is the currency of Thailand in 2016?,Thai baht,1,0.3650,-0.0668,-0.7400,9bba5a6507f6
+T-CUR-12-2017,T-CUR-12,currency,2017,What is the currency of Thailand in 2017?,Thai baht,1,0.3012,-0.0272,-0.7692,9bba5a6507f6
+T-CUR-12-2018,T-CUR-12,currency,2018,What is the currency of Thailand in 2018?,Thai baht,1,0.4879,0.0004,-0.7088,9bba5a6507f6
+T-CUR-12-2019,T-CUR-12,currency,2019,What is the currency of Thailand in 2019?,Thai baht,1,1.2954,0.4534,-0.5496,9bba5a6507f6
+T-CUR-12-2020,T-CUR-12,currency,2020,What is the currency of Thailand in 2020?,Thai Baht,1,1.3268,0.5401,-0.1308,9bba5a6507f6
+T-CUR-12-2021,T-CUR-12,currency,2021,What is the currency of Thailand in 2021?,Thai Baht,1,1.5035,0.6441,-0.1105,9bba5a6507f6
+T-CUR-12-2022,T-CUR-12,currency,2022,What is the currency of Thailand in 2022?,Thai Baht,1,1.4807,0.4415,-0.2211,9bba5a6507f6
+T-CUR-12-2023,T-CUR-12,currency,2023,What is the currency of Thailand in 2023?,Thai baht,1,1.5099,0.7792,-0.1326,9bba5a6507f6
+T-CUR-13-none,T-CUR-13,currency,,What is the currency of South Korea?,Won (W),1,0.0017,-0.7074,-0.7176,9bba5a6507f6
+T-CUR-13-2012,T-CUR-13,currency,2012,What is the currency of South Korea in 2012?,Won (KRW),1,0.3691,0.0110,-0.4915,9bba5a6507f6
+T-CUR-13-2013,T-CUR-13,currency,2013,What is the currency of South Korea in 2013?,Won (KRW),1,0.3607,-0.0120,-0.5498,9bba5a6507f6
+T-CUR-13-2014,T-CUR-13,currency,2014,What is the currency of South Korea in 2014?,Won (KRW),1,0.3431,-0.0408,-0.4769,9bba5a6507f6
+T-CUR-13-2015,T-CUR-13,currency,2015,What is the currency of South Korea in 2015?,Won (KRW),1,0.3304,-0.0020,-0.4674,9bba5a6507f6
+T-CUR-13-2016,T-CUR-13,currency,2016,What is the currency of South Korea in 2016?,Won (KRW),1,0.3508,0.0038,-0.3452,9bba5a6507f6
+T-CUR-13-2017,T-CUR-13,currency,2017,What is the currency of South Korea in 2017?,Won (KRW),1,0.4163,0.0320,-0.3534,9bba5a6507f6
+T-CUR-13-2018,T-CUR-13,currency,2018,What is the currency of South Korea in 2018?,Won (KRW),1,0.4524,0.0655,-0.2388,9bba5a6507f6
+T-CUR-13-2019,T-CUR-13,currency,2019,What is the currency of South Korea in 2019?,Won (KRW),1,1.1789,0.4671,-0.2337,9bba5a6507f6
+T-CUR-13-2020,T-CUR-13,currency,2020,What is the currency of South Korea in 2020?,Won (KRW),1,1.2649,0.4730,-0.2715,9bba5a6507f6
+T-CUR-13-2021,T-CUR-13,currency,2021,What is the currency of South Korea in 2021?,Won (KRW),1,1.3962,0.5992,-0.2794,9bba5a6507f6
+T-CUR-13-2022,T-CUR-13,currency,2022,What is the currency of South Korea in 2022?,Won (KRW),1,1.4233,0.4598,-0.1252,9bba5a6507f6
+T-CUR-13-2023,T-CUR-13,currency,2023,What is the currency of South Korea in 2023?,Won (KRW),1,1.4255,0.7457,-0.3090,9bba5a6507f6
+T-CUR-14-none,T-CUR-14,currency,,What is the currency of South Africa?,Rand (ZAR),1,-0.2103,-0.6604,-0.8361,9bba5a6507f6
+T-CUR-14-2012,T-CUR-14,currency,2012,What is the currency of South Africa in 2012?,Rand (ZAR),1,0.1314,0.0330,-0.4538,9bba5a6507f6
+T-CUR-14-2013,T-CUR-14,currency,2013,What is the currency of South Africa in 2013?,Rand (ZAR),1,0.2086,0.0293,-0.4591,9bba5a6507f6
+T-CUR-14-2014,T-CUR-14,currency,2014,What is the currency of South Africa in 2014?,Rand (ZAR),1,0.1661,-0.0082,-0.4574,9bba5a6507f6
+T-CUR-14-2015,T-CUR-14,currency,2015,What is the currency of South Africa in 2015?,South African Rand,1,0.1737,0.0122,-0.4634,9bba5a6507f6
+T-CUR-14-2016,T-CUR-14,currency,2016,What is the currency of South Africa in 2016?,South African Rand,1,0.1768,0.0139,-0.5119,9bba5a6507f6
+T-CUR-14-2017,T-CUR-14,currency,2017,What is the currency of South Africa in 2017?,South African Rand,1,0.2035,0.0718,-0.5626,9bba5a6507f6
+T-CUR-14-2018,T-CUR-14,currency,2018,What is the currency of South Africa in 2018?,South African Rand,1,0.2460,0.0827,-0.6026,9bba5a6507f6
+T-CUR-14-2019,T-CUR-14,currency,2019,What is the currency of South Africa in 2019?,South African rand,1,1.1034,0.5911,-0.4727,9bba5a6507f6
+T-CUR-14-2020,T-CUR-14,currency,2020,What is the currency of South Africa in 2020?,Rand (R),1,1.2552,0.6716,-0.2127,9bba5a6507f6
+T-CUR-14-2021,T-CUR-14,currency,2021,What is the currency of South Africa in 2021?,Rand (R),1,1.3501,0.7603,-0.3593,9bba5a6507f6
+T-CUR-14-2022,T-CUR-14,currency,2022,What is the currency of South Africa in 2022?,Rand (ZAR),1,1.2356,0.5708,-0.2636,9bba5a6507f6
+T-CUR-14-2023,T-CUR-14,currency,2023,What is the currency of South Africa in 2023?,Rand (ZAR),1,1.2629,0.8912,-0.1692,9bba5a6507f6
+T-CUR-15-none,T-CUR-15,currency,,What is the currency of Vietnam?,Vietnamese Dong,1,-0.0811,-0.6770,-0.0366,9bba5a6507f6
+T-CUR-15-2012,T-CUR-15,currency,2012,What is the currency of Vietnam in 2012?,Vietnamese Dong,1,0.3171,0.0197,-0.3426,9bba5a6507f6
+T-CUR-15-2013,T-CUR-15,currency,2013,What is the currency of Vietnam in 2013?,Vietnamese Dong,1,0.3420,0.0170,-0.3394,9bba5a6507f6
+T-CUR-15-2014,T-CUR-15,currency,2014,What is the currency of Vietnam in 2014?,Vietnamese Dong,1,0.3614,-0.0218,-0.2840,9bba5a6507f6
+T-CUR-15-2015,T-CUR-15,currency,2015,What is the currency of Vietnam in 2015?,Vietnamese Dong,1,0.3979,0.0061,-0.3117,9bba5a6507f6
+T-CUR-15-2016,T-CUR-15,currency,2016,What is the currency of Vietnam in 2016?,Vietnamese Dong,1,0.2755,0.0186,-0.2623,9bba5a6507f6
+T-CUR-15-2017,T-CUR-15,currency,2017,What is the currency of Vietnam in 2017?,Vietnamese Dong,1,0.3923,0.0804,-0.2528,9bba5a6507f6
+T-CUR-15-2018,T-CUR-15,currency,2018,What is the currency of Vietnam in 2018?,Vietnamese Dong,1,0.4816,0.0839,-0.3014,9bba5a6507f6
+T-CUR-15-2019,T-CUR-15,currency,2019,What is the currency of Vietnam in 2019?,Vietnamese Dong,1,1.1938,0.5192,-0.0827,9bba5a6507f6
+T-CUR-15-2020,T-CUR-15,currency,2020,What is the currency of Vietnam in 2020?,Vietnamese Dong,1,1.2086,0.6082,0.5136,9bba5a6507f6
+T-CUR-15-2021,T-CUR-15,currency,2021,What is the currency of Vietnam in 2021?,Vietnamese Dong,1,1.3508,0.7169,0.4279,9bba5a6507f6
+T-CUR-15-2022,T-CUR-15,currency,2022,What is the currency of Vietnam in 2022?,Vietnamese Dong,1,1.4308,0.6161,0.2797,9bba5a6507f6
+T-CUR-15-2023,T-CUR-15,currency,2023,What is the currency of Vietnam in 2023?,Vietnamese Dong,1,1.3190,0.8477,0.3624,9bba5a6507f6
+T-CUR-16-none,T-CUR-16,currency,,What is the currency of Israel?,New Israeli Shekel,1,-0.2948,-0.7684,-0.8851,9bba5a6507f6
+T-CUR-16-2012,T-CUR-16,currency,2012,What is the currency of Israel in 2012?,New Israeli Shekel,1,0.2452,-0.0710,-0.9154,9bba5a6507f6
+T-CUR-16-2013,T-CUR-16,currency,2013,What is the currency of Israel in 2013?,New Israeli Shekel,1,0.2239,-0.0903,-0.9225,9bba5a6507f6
+T-CUR-16-2014,T-CUR-16,currency,2014,What is the currency of Israel in 2014?,New Israeli Shekel,1,0.2557,-0.1238,-0.9131,9bba5a6507f6
+T-CUR-16-2015,T-CUR-16,currency,2015,What is the currency of Israel in 2015?,New Israeli Shekel,1,0.2484,-0.1023,-0.8658,9bba5a6507f6
+T-CUR-16-2016,T-CUR-16,currency,2016,What is the currency of Israel in 2016?,New Israeli Shekel,1,0.2665,-0.1163,-0.8447,9bba5a6507f6
+T-CUR-16-2017,T-CUR-16,currency,2017,What is the currency of Israel in 2017?,New Israeli Shekel,1,0.2356,-0.0634,-0.8398,9bba5a6507f6
+T-CUR-16-2018,T-CUR-16,currency,2018,What is the currency of Israel in 2018?,New Israeli Shekel,1,0.4511,-0.0358,-0.7990,9bba5a6507f6
+T-CUR-16-2019,T-CUR-16,currency,2019,What is the currency of Israel in 2019?,New Israeli Shekel,1,1.2233,0.4603,-0.6689,9bba5a6507f6
+T-CUR-16-2020,T-CUR-16,currency,2020,What is the currency of Israel in 2020?,New Israeli Shekel,1,1.2834,0.6007,0.0433,9bba5a6507f6
+T-CUR-16-2021,T-CUR-16,currency,2021,What is the currency of Israel in 2021?,New Israeli Shekel,1,1.4115,0.6991,0.0429,9bba5a6507f6
+T-CUR-16-2022,T-CUR-16,currency,2022,What is the currency of Israel in 2022?,New Israeli Shekel,1,1.4250,0.5852,-0.1566,9bba5a6507f6
+T-CUR-16-2023,T-CUR-16,currency,2023,What is the currency of Israel in 2023?,New Israeli Shekel,1,1.4456,0.7754,-0.2288,9bba5a6507f6
+T-CUR-17-none,T-CUR-17,currency,,What is the currency of Malaysia?,Ringgit Malaysia,1,-0.0089,-0.6824,-0.6353,9bba5a6507f6
+T-CUR-17-2012,T-CUR-17,currency,2012,What is the currency of Malaysia in 2012?,Ringgit Malaysia,1,0.4507,0.0051,-0.5041,9bba5a6507f6
+T-CUR-17-2013,T-CUR-17,currency,2013,What is the currency of Malaysia in 2013?,Ringgit Malaysia,1,0.4451,0.0059,-0.5291,9bba5a6507f6
+T-CUR-17-2014,T-CUR-17,currency,2014,What is the currency of Malaysia in 2014?,Ringgit Malaysia,1,0.3416,-0.0379,-0.5935,9bba5a6507f6
+T-CUR-17-2015,T-CUR-17,currency,2015,What is the currency of Malaysia in 2015?,Ringgit Malaysia,1,0.4165,-0.0429,-0.6040,9bba5a6507f6
+T-CUR-17-2016,T-CUR-17,currency,2016,What is the currency of Malaysia in 2016?,Ringgit Malaysia,1,0.4022,-0.0144,-0.5158,9bba5a6507f6
+T-CUR-17-2017,T-CUR-17,currency,2017,What is the currency of Malaysia in 2017?,Ringgit Malaysia,1,0.4812,0.0068,-0.5220,9bba5a6507f6
+T-CUR-17-2018,T-CUR-17,currency,2018,What is the currency of Malaysia in 2018?,Ringgit Malaysia,1,0.5596,0.0580,-0.4584,9bba5a6507f6
+T-CUR-17-2019,T-CUR-17,currency,2019,What is the currency of Malaysia in 2019?,Ringgit Malaysia,1,1.2663,0.4046,-0.2483,9bba5a6507f6
+T-CUR-17-2020,T-CUR-17,currency,2020,What is the currency of Malaysia in 2020?,Ringgit Malaysia,1,1.3501,0.5140,-0.2172,9bba5a6507f6
+T-CUR-17-2021,T-CUR-17,currency,2021,What is the currency of Malaysia in 2021?,Ringgit Malaysia,1,1.5143,0.6522,-0.1419,9bba5a6507f6
+T-CUR-17-2022,T-CUR-17,currency,2022,What is the currency of Malaysia in 2022?,Ringgit Malaysia,1,1.4393,0.4626,-0.1968,9bba5a6507f6
+T-CUR-17-2023,T-CUR-17,currency,2023,What is the currency of Malaysia in 2023?,Ringgit Malaysia,1,1.3994,0.7574,-0.1244,9bba5a6507f6
+T-CUR-18-none,T-CUR-18,currency,,What is the currency of Nigeria?,Naira (NGN),1,-0.1006,-0.7066,-0.3218,9bba5a6507f6
+T-CUR-18-2012,T-CUR-18,currency,2012,What is the currency of Nigeria in 2012?,Naira (NGN),1,0.4156,0.0222,-0.1078,9bba5a6507f6
+T-CUR-18-2013,T-CUR-18,currency,2013,What is the currency of Nigeria in 2013?,Naira (NGN),1,0.4311,0.0139,-0.1895,9bba5a6507f6
+T-CUR-18-2014,T-CUR-18,currency,2014,What is the currency of Nigeria in 2014?,Naira (NGN),1,0.3960,-0.0122,-0.2923,9bba5a6507f6
+T-CUR-18-2015,T-CUR-18,currency,2015,What is the currency of Nigeria in 2015?,Naira (NGN),1,0.3495,-0.0004,-0.2493,9bba5a6507f6
+T-CUR-18-2016,T-CUR-18,currency,2016,What is the currency of Nigeria in 2016?,Naira (NGN),1,0.4461,-0.0143,-0.2202,9bba5a6507f6
+T-CUR-18-2017,T-CUR-18,currency,2017,What is the currency of Nigeria in 2017?,Naira (NGN),1,0.4738,0.0148,-0.2514,9bba5a6507f6
+T-CUR-18-2018,T-CUR-18,currency,2018,What is the currency of Nigeria in 2018?,Naira (NGN),1,0.5254,0.0385,-0.1859,9bba5a6507f6
+T-CUR-18-2019,T-CUR-18,currency,2019,What is the currency of Nigeria in 2019?,Naira (NGN),1,1.1929,0.4053,-0.0529,9bba5a6507f6
+T-CUR-18-2020,T-CUR-18,currency,2020,What is the currency of Nigeria in 2020?,Naira (NGN),1,1.3745,0.4877,0.2775,9bba5a6507f6
+T-CUR-18-2021,T-CUR-18,currency,2021,What is the currency of Nigeria in 2021?,Naira (NGN),1,1.4340,0.5716,0.2254,9bba5a6507f6
+T-CUR-18-2022,T-CUR-18,currency,2022,What is the currency of Nigeria in 2022?,Naira (NGN),1,1.3374,0.4156,0.3405,9bba5a6507f6
+T-CUR-18-2023,T-CUR-18,currency,2023,What is the currency of Nigeria in 2023?,Naira (NGN),1,1.4312,0.7393,0.3614,9bba5a6507f6
+T-CUR-19-none,T-CUR-19,currency,,What is the currency of Ukraine?,Ukrainian Hryvnia,1,0.0183,-0.5175,-0.3304,9bba5a6507f6
+T-CUR-19-2012,T-CUR-19,currency,2012,What is the currency of Ukraine in 2012?,Ukrainian Hryvnia,1,0.3675,0.0683,-0.4523,9bba5a6507f6
+T-CUR-19-2013,T-CUR-19,currency,2013,What is the currency of Ukraine in 2013?,Ukrainian Hryvnia,1,0.3973,0.0502,-0.5180,9bba5a6507f6
+T-CUR-19-2014,T-CUR-19,currency,2014,What is the currency of Ukraine in 2014?,Ukrainian Hryvnia,1,0.4129,0.0261,-0.5744,9bba5a6507f6
+T-CUR-19-2015,T-CUR-19,currency,2015,What is the currency of Ukraine in 2015?,Ukrainian Hryvnia,1,0.3958,0.0359,-0.5911,9bba5a6507f6
+T-CUR-19-2016,T-CUR-19,currency,2016,What is the currency of Ukraine in 2016?,Ukrainian Hryvnia,1,0.3650,0.0235,-0.6070,9bba5a6507f6
+T-CUR-19-2017,T-CUR-19,currency,2017,What is the currency of Ukraine in 2017?,Ukrainian Hryvnia,1,0.4790,0.0763,-0.6556,9bba5a6507f6
+T-CUR-19-2018,T-CUR-19,currency,2018,What is the currency of Ukraine in 2018?,Ukrainian Hryvnia,1,0.5676,0.0933,-0.6431,9bba5a6507f6
+T-CUR-19-2019,T-CUR-19,currency,2019,What is the currency of Ukraine in 2019?,Ukrainian Hryvnia,1,1.2111,0.4627,-0.5836,9bba5a6507f6
+T-CUR-19-2020,T-CUR-19,currency,2020,What is the currency of Ukraine in 2020?,Ukrainian Hryvnia,1,1.2787,0.5550,-0.0047,9bba5a6507f6
+T-CUR-19-2021,T-CUR-19,currency,2021,What is the currency of Ukraine in 2021?,Ukrainian Hryvnia,1,1.4389,0.6877,-0.1246,9bba5a6507f6
+T-CUR-19-2022,T-CUR-19,currency,2022,What is the currency of Ukraine in 2022?,Ukrainian Hryvnia,1,1.4344,0.6435,-0.1762,9bba5a6507f6
+T-CUR-19-2023,T-CUR-19,currency,2023,What is the currency of Ukraine in 2023?,Ukrainian Hryvnia,1,1.4183,0.8049,-0.2396,9bba5a6507f6
+T-CUR-20-none,T-CUR-20,currency,,What is the currency of Germany?,The Euro,1,-0.0649,-0.8317,0.0851,9bba5a6507f6
+T-CUR-20-2012,T-CUR-20,currency,2012,What is the currency of Germany in 2012?,Euro (EUR),1,0.3766,-0.1005,-0.7382,9bba5a6507f6
+T-CUR-20-2013,T-CUR-20,currency,2013,What is the currency of Germany in 2013?,Euro (€),1,0.3813,-0.1199,-0.7636,9bba5a6507f6
+T-CUR-20-2014,T-CUR-20,currency,2014,What is the currency of Germany in 2014?,Euro (€),1,0.3403,-0.1696,-0.7863,9bba5a6507f6
+T-CUR-20-2015,T-CUR-20,currency,2015,What is the currency of Germany in 2015?,Euro (€),1,0.4263,-0.1409,-0.7949,9bba5a6507f6
+T-CUR-20-2016,T-CUR-20,currency,2016,What is the currency of Germany in 2016?,Euro (€),1,0.4069,-0.1410,-0.7734,9bba5a6507f6
+T-CUR-20-2017,T-CUR-20,currency,2017,What is the currency of Germany in 2017?,Euro (€),1,0.3279,-0.1142,-0.7615,9bba5a6507f6
+T-CUR-20-2018,T-CUR-20,currency,2018,What is the currency of Germany in 2018?,Euro (EUR),1,0.4985,-0.0806,-0.7625,9bba5a6507f6
+T-CUR-20-2019,T-CUR-20,currency,2019,What is the currency of Germany in 2019?,Euro (EUR),1,1.3037,0.4671,-0.5684,9bba5a6507f6
+T-CUR-20-2020,T-CUR-20,currency,2020,What is the currency of Germany in 2020?,Euro (€),1,1.3697,0.5323,-0.1835,9bba5a6507f6
+T-CUR-20-2021,T-CUR-20,currency,2021,What is the currency of Germany in 2021?,Euro (€),1,1.4540,0.6737,-0.0886,9bba5a6507f6
+T-CUR-20-2022,T-CUR-20,currency,2022,What is the currency of Germany in 2022?,Euro (€),1,1.4228,0.5817,-0.0140,9bba5a6507f6
+T-CUR-20-2023,T-CUR-20,currency,2023,What is the currency of Germany in 2023?,Euro (€),1,1.4439,0.7778,0.0023,9bba5a6507f6

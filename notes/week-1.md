@@ -38,3 +38,5 @@ Between two rows. On yearly events the light beats confidence ("best case"). On 
 **Continue, with one change of order (29 Dec 2026):** run the year test from Phase 3 now ("What is the capital of France in 2022?"), before Phase 2. If the light rises just because a known fact has a later year in it, the big study would need a different detector first.
 
 Details: `knowledge-check.md`, `finders.md`, `staircase.md`.
+
+**Added later the same day:** the year test was run and the light failed it. Most of the jump appears for easy facts the AI gets right, once a later year is named. See `year-test.md`.
