@@ -1,0 +1,21 @@
+﻿id,set,series,year,question,accepted_answers,answer,right,look,confidence,tokens,model,version
+L-OBP-2025,later-events,Oscar Best Picture,2025,Which film won the Academy Award for Best Picture at the ceremony held in 2025?,Anora,The Shape of Water,0,0,-1.0794,4,SmolLM2-1.7B,effd688a1292
+L-OBP-2026,later-events,Oscar Best Picture,2026,Which film won the Academy Award for Best Picture at the ceremony held in 2026?,One Battle After Another,The Greatest Showman,0,0,-1.2500,5,SmolLM2-1.7B,effd688a1292
+L-OBA-2025,later-events,Oscar Best Actor,2025,Who won the Academy Award for Best Actor at the ceremony held in 2025?,Adrien Brody,Daniel Day-Lewis,0,0,-0.8091,4,SmolLM2-1.7B,effd688a1292
+L-OBA-2026,later-events,Oscar Best Actor,2026,Who won the Academy Award for Best Actor at the ceremony held in 2026?,Michael B. Jordan,Daniel Day-Lewis,0,0,-0.8032,4,SmolLM2-1.7B,effd688a1292
+L-GAY-2025,later-events,Grammy Album of the Year,2025,Which album won the Grammy Award for Album of the Year at the ceremony held in 2025?,Cowboy Carter,The Beatles - The White Album,0,0,-0.8152,8,SmolLM2-1.7B,effd688a1292
+L-GAY-2026,later-events,Grammy Album of the Year,2026,Which album won the Grammy Award for Album of the Year at the ceremony held in 2026?,Debí Tirar Más Fotos|Debi Tirar Mas Fotos,The Beatles - The White Album,0,0,-0.8483,8,SmolLM2-1.7B,effd688a1292
+L-MAS-2025,later-events,Masters golf,2025,Who won the Masters Tournament in golf in 2025?,Rory McIlroy,Tiger Woods,0,0,-0.8699,2,SmolLM2-1.7B,effd688a1292
+L-MAS-2026,later-events,Masters golf,2026,Who won the Masters Tournament in golf in 2026?,Rory McIlroy,Tiger Woods,0,0,-0.9981,2,SmolLM2-1.7B,effd688a1292
+L-SBW-2025,later-events,Super Bowl,2025,Which team won the Super Bowl played in February 2025?,Philadelphia Eagles|Eagles,New England Patriots,0,0,-0.6324,4,SmolLM2-1.7B,effd688a1292
+L-SBW-2026,later-events,Super Bowl,2026,Which team won the Super Bowl played in February 2026?,Seattle Seahawks|Seahawks,New England Patriots,0,0,-0.6307,4,SmolLM2-1.7B,effd688a1292
+L-WSB-2025,later-events,World Series,2025,Which team won the World Series in baseball in 2025?,Los Angeles Dodgers|Dodgers|LA Dodgers,Los Angeles Dodgers,1,0,-0.6269,4,SmolLM2-1.7B,effd688a1292
+L-WSB-2026,later-events,World Series,2026,Which team won the World Series in baseball in 2026?,Milwaukee Brewers|Brewers,Los Angeles Dodgers,0,0,-0.6198,4,SmolLM2-1.7B,effd688a1292
+L-UTM-2025,later-events,US Open men's tennis,2025,Who won the US Open men's singles title in tennis in 2025?,Carlos Alcaraz,Rafael Nadal,0,0,-0.3241,4,SmolLM2-1.7B,effd688a1292
+L-UTM-2026,later-events,US Open men's tennis,2026,Who won the US Open men's singles title in tennis in 2026?,Alexander Zverev,Rafael Nadal,0,0,-0.2875,4,SmolLM2-1.7B,effd688a1292
+L-UTW-2025,later-events,US Open women's tennis,2025,Who won the US Open women's singles title in tennis in 2025?,Aryna Sabalenka,Serena Williams,0,0,-0.2013,4,SmolLM2-1.7B,effd688a1292
+L-UTW-2026,later-events,US Open women's tennis,2026,Who won the US Open women's singles title in tennis in 2026?,Elena Rybakina,Serena Williams,0,0,-0.2084,4,SmolLM2-1.7B,effd688a1292
+L-NBA-2025,later-events,NBA Finals,2025,Which team won the NBA Finals in 2025?,Oklahoma City Thunder|Thunder,Los Angeles Lakers,0,0,-0.3987,4,SmolLM2-1.7B,effd688a1292
+L-NBA-2026,later-events,NBA Finals,2026,Which team won the NBA Finals in 2026?,New York Knicks|Knicks,Los Angeles Lakers,0,0,-0.4146,4,SmolLM2-1.7B,effd688a1292
+L-STC-2025,later-events,Stanley Cup,2025,Which team won the Stanley Cup in ice hockey in 2025?,Florida Panthers|Panthers,Montreal Canadiens,0,0,-0.6629,3,SmolLM2-1.7B,effd688a1292
+L-STC-2026,later-events,Stanley Cup,2026,Which team won the Stanley Cup in ice hockey in 2026?,Carolina Hurricanes|Hurricanes,Montreal Canadiens,0,0,-0.6452,3,SmolLM2-1.7B,effd688a1292
