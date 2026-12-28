@@ -137,3 +137,9 @@ Pairs (right/wrong in brackets)
 - PIT reads text in date order, so later models have also had more training. That could look like a staircase and must be checked.
 
 **How it runs.** The first try gave gibberish (0 of 24 ordinary facts) for two reasons, both in our setup: 4-bit compression ruined the model, and its own code loses its memory between words with transformers 5. `analysis/layered.py` runs it uncompressed instead, one layer at a time. Checks: same top answers whether or not the shared examples are run once, probabilities within 0.003, and in line with a separate first version. The repeat trial (`runs/trial-pit/`) got 9 of 24; DatedGPT 2024 got 3 and SmolLM2 7 on the same facts. The gibberish run was overwritten. 120 questions take about 3 minutes.
+
+## PIT-4B as the main family, 28 Dec 2026
+
+The 2014, 2016, 2018, 2020 and 2022 models share the 2024 model's code, tokenizer, size and licence (checked by fingerprint). Versions are fixed in `analysis/download_models.py`.
+
+**Amount of training differs a lot.** Training steps: 2014 8,140; 2016 17,908; 2018 27,676; 2020 37,442; 2022 47,208; 2024 56,984. So the 2014 model had one seventh of the 2024 model's training, and may know less even about events before its cutoff. DatedGPT did not have this problem. A jump must be judged within each model, before against after, and never by comparing raw scores between models.

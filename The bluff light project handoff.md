@@ -28,7 +28,7 @@ Tests 1 and 2 make a solid paper. Test 3 is what could make it a big one.
 | The [2024 base model](https://huggingface.co/datedgpt/datedgpt-2024-base) can be downloaded and loads with standard tools | Page seen; not downloaded |
 | The other 11 models can be downloaded | The paper says so; not confirmed |
 | The licence allows this use | Not stated on the 2024 page; ask the authors |
-| These small models know enough yearly facts | Unknown; week 1 tests this first |
+| These small models know enough yearly facts | No. The 2024 DatedGPT model got 14 of 120; the 2024 [PIT-4B](https://huggingface.co/Diamegs/PIT-4B-202412) model got 57 and replaces it |
 | Nobody has done the staircase design | Not found in quick searches; needs a full check |
 
 **Competition is likely.** The closest paper found, on [how familiar a name feels to a model](https://arxiv.org/abs/2607.13568), names things that appeared after the cutoff as a good follow-up. Its authors may already be working on it.
@@ -46,8 +46,8 @@ Tests 1 and 2 make a solid paper. Test 3 is what could make it a big one.
 
 ### What you need
 
-- A laptop with a 4 GB graphics card. A 1.3B model takes about 2.7 GB in half precision.
-- About 60 GB of free disk space for the 12 models and results.
+- A laptop with a 4 GB graphics card. PIT-4B models do not fit whole, so they run one layer at a time, uncompressed.
+- About 110 GB of free disk space for six PIT-4B models, or about 215 GB for all 12.
 - Free Google Colab for models of 7 to 8 billion parameters.
 - Python with PyTorch, Transformers and scikit-learn.
 - Money: $0 planned, with $10 to $15 held back for emergencies.
@@ -111,7 +111,7 @@ The dates assume part-time work and are estimates. If a phase slips, cut Phase 6
 
 ## Phase 1: the week 1 test
 
-**Goal: find out cheaply whether the models know enough, and whether there is any sign of a jump at the cutoff.** Use the six DatedGPT models from Phase 0 and one small modern model.
+**Goal: find out cheaply whether the models know enough, and whether there is any sign of a jump at the cutoff.** Use six PIT-4B models (cutoffs December 2014, 2016, 2018, 2020, 2022 and 2024) and one small modern model. The six DatedGPT models from Phase 0 failed the first gate.
 
 ### Day 1: write the questions
 
@@ -359,3 +359,4 @@ The pass marks, sample sizes and dates in this plan are proposals. Settle them b
 
 - 25 Dec 2026: added 20 “later events” questions (2025 and 2026) for the modern model only, matching the yearly questions exactly. The yearly set stops at 2023, so the modern model had no “after” questions. The dated models’ test, the 120 questions and both pass marks are unchanged.
 - 28 Dec 2026: added 175 easier ordinary facts, and the main finder now trains on equal right and wrong within each question type. The dated models knew mostly capitals and well-known books, so a finder could have learned the topic instead of knowing.
+- 28 Dec 2026: PIT-4B replaces DatedGPT as the main dated family. The 2024 DatedGPT model got 14 of 120 yearly questions, under the first gate’s limit of 18; the 2024 PIT-4B model got 57. Questions, marking and pass marks are unchanged. New caution: PIT models read text in date order, so later ones also had more training (8,140 steps for 2014, 56,984 for 2024). The staircase must be shown to come from the cutoff and not from the amount of training.

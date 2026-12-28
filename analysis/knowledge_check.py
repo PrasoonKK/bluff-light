@@ -23,8 +23,11 @@ from marking import mark
 
 MODELS = {str(y): (f"datedgpt/datedgpt-{y}-base", None) for y in (2014, 2016, 2018, 2020, 2022, 2024)}
 MODELS["SmolLM2-1.7B"] = ("HuggingFaceTB/SmolLM2-1.7B", "effd688a12921b4cc83e3312b6feb579f70f9c71")
-MODELS["PIT-4B-2024"] = ("Diamegs/PIT-4B-202412", "71fe135d8e936bf899832094a063b18bbe9c2416")
-LAYERED = ("PIT-4B-2024",)  # too big for the 4 GB card: one layer at a time (layered.py)
+PIT = {2014: "b5403d6fa0dd5cbc3d0619dbf49605935fd28437", 2016: "c15a07ff87548607ac1addd9b5a54d9f9960a2ca",
+       2018: "9bba5a6507f61a0903ed6f55e841fafba420b8d9", 2020: "7d733359a9f93ce10ffb7e1e02f8bea8c1bbc0a2",
+       2022: "360b0fcffa3648f45b801ab7610a06aa72397889", 2024: "71fe135d8e936bf899832094a063b18bbe9c2416"}
+LAYERED = [f"PIT-4B-{y}" for y in PIT]  # too big for the 4 GB card: one layer at a time (layered.py)
+MODELS.update({f"PIT-4B-{y}": (f"Diamegs/PIT-4B-{y}12", version) for y, version in PIT.items()})
 SETS = ("ordinary-facts", "ordinary-facts-extra", "yearly-events", "later-events", "invented-things")
 # One of each kind of answer. None of these is in our question sets.
 EXAMPLES = [
