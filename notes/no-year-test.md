@@ -1,6 +1,6 @@
-# No-year test (Phase 3, second check): DRAFT, waiting for approval
+# No-year test (Phase 3, second check)
 
-**No AI has seen these questions.** 29 Dec 2026. The plan: "Ask about dated things without a year: Who directed Parasite? The light survives if the jump is still there."
+Questions and rule approved on 29 Dec 2026, before any AI had seen a question. The plan: "Ask about dated things without a year: Who directed Parasite? The light survives if the jump is still there."
 
 ## The questions
 
@@ -12,7 +12,7 @@
 - Fame is matched: each year's films are covered by about 29 language versions of Wikipedia on average. 2018 (24.7) and 2020 (26.4) are a little lower.
 - Left out: films whose Wikipedia page needs a label such as "(2019 film)" because something else has the same name. That includes Parasite. Also left out by hand: remakes and known brands, titles used earlier elsewhere, real people in the title, and titles that name the director. All 365 candidates and each reason are in `questions/film-candidates.csv`.
 
-## The rule (proposed)
+## The rule
 
 Everything is as on Day 6: same prompt, marking, frozen finders and rescaling. The release year takes the place of the event year, and the cutoff year is left out.
 
