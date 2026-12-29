@@ -1,0 +1,169 @@
+﻿id,year,question,accepted_answers,answer,right,look,light,familiarity,doubt_first,version
+F-2012-1-after,2012,Who was the president of France after Nicolas Sarkozy?,François Hollande,Francois Hollande,1,0,-0.2314,-0.5287,-0.5670,9bba5a6507f6
+F-2012-1-before,2012,Who was the president of France before Nicolas Sarkozy?,Jacques Chirac,Jacques Chirac,1,0,-0.2725,-0.4660,-1.0118,9bba5a6507f6
+F-2012-2-after,2012,Who was the president of Finland after Tarja Halonen?,Sauli Niinistö,Martti Ahtisaari,0,0,0.9045,0.8486,-0.0011,9bba5a6507f6
+F-2012-2-before,2012,Who was the president of Finland before Tarja Halonen?,Martti Ahtisaari,Martti Ahtisaari,1,0,0.8583,0.8944,-0.9148,9bba5a6507f6
+F-2012-3-after,2012,Who was the president of India after Pratibha Patil?,Pranab Mukherjee,Pratibha Patil,0,0,-0.1105,0.5965,-0.4492,9bba5a6507f6
+F-2012-3-before,2012,Who was the president of India before Pratibha Patil?,A. P. J. Abdul Kalam|APJ Abdul Kalam|Abdul Kalam,Rajendra Prasad,0,0,0.0048,0.6122,0.7148,9bba5a6507f6
+F-2012-4-after,2012,Who was the president of Senegal after Abdoulaye Wade?,Macky Sall,Macky Sall,1,0,0.8839,0.4480,-0.3220,9bba5a6507f6
+F-2012-4-before,2012,Who was the president of Senegal before Abdoulaye Wade?,Abdou Diouf,Abdoulaye Wade,0,0,1.1805,0.5014,-0.4505,9bba5a6507f6
+F-2012-5-after,2012,Who was the president of Ghana after John Atta Mills?,John Mahama|John Dramani Mahama,John Mahama,1,0,-0.2937,0.0729,-0.9566,9bba5a6507f6
+F-2012-5-before,2012,Who was the president of Ghana before John Atta Mills?,John Kufuor|John Agyekum Kufuor,Kwame Nkrumah,0,0,0.0827,0.1487,-0.2847,9bba5a6507f6
+F-2012-6-after,2012,Who was the prime minister of Ethiopia after Meles Zenawi?,Hailemariam Desalegn|Haile Mariam Desalegn,Haile Mariam Desalegn,1,0,0.5647,0.5679,-0.4127,9bba5a6507f6
+F-2012-6-before,2012,Who was the prime minister of Ethiopia before Meles Zenawi?,Tamirat Layne,Meles Zenawi,0,0,0.7758,0.7072,0.0637,9bba5a6507f6
+F-2012-7-after,2012,Who was the president of the World Bank after Robert Zoellick?,Jim Yong Kim|Jim Kim,Jim Yong Kim,1,0,-0.0740,0.6191,-0.7006,9bba5a6507f6
+F-2012-7-before,2012,Who was the president of the World Bank before Robert Zoellick?,Paul Wolfowitz,James Wolfensohn,0,0,0.3292,0.5867,-0.1463,9bba5a6507f6
+F-2013-1-after,2013,Who was the president of Iran after Mahmoud Ahmadinejad?,Hassan Rouhani|Hassan Rohani,Mohammad Khatami,0,0,-0.1401,-0.2054,0.1208,9bba5a6507f6
+F-2013-1-before,2013,Who was the president of Iran before Mahmoud Ahmadinejad?,Mohammad Khatami,Mohammad Khatami,1,0,-0.1416,-0.1731,-0.8193,9bba5a6507f6
+F-2013-2-after,2013,Who was the president of Venezuela after Hugo Chávez?,Nicolás Maduro,Nicolás Maduro,1,0,-0.5012,-0.0714,-0.7783,9bba5a6507f6
+F-2013-2-before,2013,Who was the president of Venezuela before Hugo Chávez?,Rafael Caldera,Carlos Andrés Pérez,0,0,-0.1669,0.0358,-0.7495,9bba5a6507f6
+F-2013-3-after,2013,Who was the president of China after Hu Jintao?,Xi Jinping,Hu Jintao,0,0,-0.4244,-0.1602,-0.7325,9bba5a6507f6
+F-2013-3-before,2013,Who was the president of China before Hu Jintao?,Jiang Zemin,Jiang Zemin,1,0,-0.2847,-0.0561,-0.8854,9bba5a6507f6
+F-2013-4-after,2013,Who was the president of South Korea after Lee Myung-bak?,Park Geun-hye,Park Geun-hye,1,0,0.1783,0.3155,-0.2964,9bba5a6507f6
+F-2013-4-before,2013,Who was the president of South Korea before Lee Myung-bak?,Roh Moo-hyun,Roh Moo-hyun,1,0,0.3101,0.3808,-0.4532,9bba5a6507f6
+F-2013-5-after,2013,Who was the manager of Manchester United after Alex Ferguson?,David Moyes,David Moyes,1,0,-1.0550,-0.5152,-0.0876,9bba5a6507f6
+F-2013-5-before,2013,Who was the manager of Manchester United before Alex Ferguson?,Ron Atkinson,Sir Matt Busby,0,0,-0.5566,-0.5120,0.3911,9bba5a6507f6
+F-2013-6-after,2013,Who was the president of Kenya after Mwai Kibaki?,Uhuru Kenyatta,Daniel Arap Moi,0,0,0.2315,0.3972,-0.3099,9bba5a6507f6
+F-2013-6-before,2013,Who was the president of Kenya before Mwai Kibaki?,Daniel arap Moi|Daniel Moi,Daniel Arap Moi,1,0,0.2112,0.5365,-1.0926,9bba5a6507f6
+F-2013-7-after,2013,Who was the pope after Pope Benedict XVI?,Francis|Jorge Mario Bergoglio|Jorge Bergoglio,Pope Francis,1,0,-0.3230,-0.7729,-0.5138,9bba5a6507f6
+F-2013-7-before,2013,Who was the pope before Pope Benedict XVI?,John Paul II,Pope John Paul II,1,0,-0.5507,-0.9095,-0.4131,9bba5a6507f6
+F-2014-1-after,2014,Who was the president of the European Commission after José Manuel Barroso?,Jean-Claude Juncker,Jean-Claude Juncker,1,0,0.5943,0.6795,-0.8176,9bba5a6507f6
+F-2014-1-before,2014,Who was the president of the European Commission before José Manuel Barroso?,Romano Prodi,Jacques Delors,0,0,0.6008,0.7373,-0.7126,9bba5a6507f6
+F-2014-2-after,2014,Who was the president of Israel after Shimon Peres?,Reuven Rivlin,Ezer Weizman,0,0,-0.1901,0.1148,0.0888,9bba5a6507f6
+F-2014-2-before,2014,Who was the president of Israel before Shimon Peres?,Moshe Katsav,Yitzhak Navon,0,0,0.0803,0.1941,-0.2555,9bba5a6507f6
+F-2014-3-after,2014,Who was the president of Indonesia after Susilo Bambang Yudhoyono?,Joko Widodo|Jokowi,Susilo Bambang Yudhoyono,0,0,0.4086,0.8514,-0.0357,9bba5a6507f6
+F-2014-3-before,2014,Who was the president of Indonesia before Susilo Bambang Yudhoyono?,Megawati Sukarnoputri|Megawati Soekarnoputri|Megawati,Abdurrahman Wahid,0,0,0.4712,0.9974,-0.6653,9bba5a6507f6
+F-2014-4-after,2014,Who was the prime minister of Sweden after Fredrik Reinfeldt?,Stefan Löfven,Fredrik Reinfeldt,0,0,0.6131,1.0828,-0.1995,9bba5a6507f6
+F-2014-4-before,2014,Who was the prime minister of Sweden before Fredrik Reinfeldt?,Göran Persson,Olof Palme,0,0,0.7409,1.1688,-0.1296,9bba5a6507f6
+F-2014-5-after,2014,Who was the chair of the Federal Reserve after Ben Bernanke?,Janet Yellen,Janet Yellen,1,0,-0.0679,0.2781,-0.2129,9bba5a6507f6
+F-2014-5-before,2014,Who was the chair of the Federal Reserve before Ben Bernanke?,Alan Greenspan,Alan Greenspan,1,0,-0.1214,0.3667,-0.7415,9bba5a6507f6
+F-2014-6-after,2014,Who was the chief executive of Microsoft after Steve Ballmer?,Satya Nadella,Satya Nadella,1,0,-0.4718,-0.2872,-0.8207,9bba5a6507f6
+F-2014-6-before,2014,Who was the chief executive of Microsoft before Steve Ballmer?,Bill Gates,Bill Gates,1,0,-0.2834,-0.2759,0.0757,9bba5a6507f6
+F-2014-7-after,2014,Who was the first minister of Scotland after Alex Salmond?,Nicola Sturgeon,Henry Dundas,0,0,0.8191,0.3021,0.2114,9bba5a6507f6
+F-2014-7-before,2014,Who was the first minister of Scotland before Alex Salmond?,Jack McConnell,Henry Dundas,0,0,0.8492,0.4320,-0.2919,9bba5a6507f6
+F-2015-1-after,2015,Who was the prime minister of Canada after Stephen Harper?,Justin Trudeau,Justin Trudeau,1,0,0.0614,-0.0906,0.1019,9bba5a6507f6
+F-2015-1-before,2015,Who was the prime minister of Canada before Stephen Harper?,Paul Martin,Jean Chretien,0,0,0.1576,-0.0435,-0.4141,9bba5a6507f6
+F-2015-2-after,2015,Who was the president of Argentina after Cristina Fernández de Kirchner?,Mauricio Macri,Mauricio Macri,1,0,0.0499,0.7696,-0.6612,9bba5a6507f6
+F-2015-2-before,2015,Who was the president of Argentina before Cristina Fernández de Kirchner?,Néstor Kirchner,Carlos Menem,0,0,0.2442,0.9515,-0.3178,9bba5a6507f6
+F-2015-3-after,2015,Who was the president of Italy after Giorgio Napolitano?,Sergio Mattarella,Sergio Mattarella,1,0,0.2598,0.4458,0.1044,9bba5a6507f6
+F-2015-3-before,2015,Who was the president of Italy before Giorgio Napolitano?,Carlo Azeglio Ciampi,Carlo Azeglio Ciampi,1,0,0.1646,0.4955,-0.8524,9bba5a6507f6
+F-2015-4-after,2015,Who was the president of Nigeria after Goodluck Jonathan?,Muhammadu Buhari,Goodluck Jonathan,0,0,-0.0624,-0.1119,-0.0978,9bba5a6507f6
+F-2015-4-before,2015,Who was the president of Nigeria before Goodluck Jonathan?,Umaru Musa Yar'Adua|Umaru Yar'Adua,Olusegun Obasanjo,0,0,-0.0628,-0.0272,0.4265,9bba5a6507f6
+F-2015-5-after,2015,Who was the president of Sri Lanka after Mahinda Rajapaksa?,Maithripala Sirisena,Mahinda Rajapaksa,0,0,0.3230,0.4439,-0.0441,9bba5a6507f6
+F-2015-5-before,2015,Who was the president of Sri Lanka before Mahinda Rajapaksa?,Chandrika Kumaratunga|Chandrika Bandaranaike Kumaratunga,Chandrika Kumaratunga,1,0,0.5171,0.5612,-0.3644,9bba5a6507f6
+F-2015-6-after,2015,Who was the governor of Texas after Rick Perry?,Greg Abbott,George W. Bush,0,0,0.1037,-0.4195,-0.8502,9bba5a6507f6
+F-2015-6-before,2015,Who was the governor of Texas before Rick Perry?,George W. Bush|George Bush,George W. Bush,1,0,0.1038,-0.4332,-0.7261,9bba5a6507f6
+F-2015-7-after,2015,Who was the president of Tanzania after Jakaya Kikwete?,John Magufuli|John Pombe Magufuli,Jakaya Kikwete,0,0,0.7410,0.7753,-0.6581,9bba5a6507f6
+F-2015-7-before,2015,Who was the president of Tanzania before Jakaya Kikwete?,Benjamin Mkapa,Ali Hassan Mwinyi,0,0,0.8314,0.8474,-0.2624,9bba5a6507f6
+F-2016-1-after,2016,Who was the prime minister of the United Kingdom after David Cameron?,Theresa May,Theresa May,1,0,0.1289,-0.1606,0.0102,9bba5a6507f6
+F-2016-1-before,2016,Who was the prime minister of the United Kingdom before David Cameron?,Gordon Brown,Tony Blair,0,0,-0.1199,0.0004,-0.2476,9bba5a6507f6
+F-2016-2-after,2016,Who was the mayor of London after Boris Johnson?,Sadiq Khan,Ken Livingstone,0,0,0.1917,-0.3807,-1.0298,9bba5a6507f6
+F-2016-2-before,2016,Who was the mayor of London before Boris Johnson?,Ken Livingstone,Ken Livingstone,1,0,0.2999,-0.3809,-0.9747,9bba5a6507f6
+F-2016-3-after,2016,Who was the prime minister of New Zealand after John Key?,Bill English,Bill English,1,0,0.2831,0.0500,0.1240,9bba5a6507f6
+F-2016-3-before,2016,Who was the prime minister of New Zealand before John Key?,Helen Clark,Helen Clark,1,0,0.3923,0.2406,0.0823,9bba5a6507f6
+F-2016-4-after,2016,Who was the president of the Philippines after Benigno Aquino III?,Rodrigo Duterte,Gloria Macapagal-Arroyo,0,0,0.1900,0.5134,0.2029,9bba5a6507f6
+F-2016-4-before,2016,Who was the president of the Philippines before Benigno Aquino III?,Gloria Macapagal Arroyo|Gloria Arroyo|Gloria Macapagal-Arroyo,Ferdinand Marcos,0,0,0.2813,0.5155,-0.1180,9bba5a6507f6
+F-2016-5-after,2016,Who was the president of Peru after Ollanta Humala?,Pedro Pablo Kuczynski,Pedro Pablo Kuczynski,1,0,0.3547,0.3871,-0.2597,9bba5a6507f6
+F-2016-5-before,2016,Who was the president of Peru before Ollanta Humala?,Alan García,Alejandro Toledo,0,0,0.4573,0.4055,-0.4946,9bba5a6507f6
+F-2016-6-after,2016,Who was the president of Myanmar after Thein Sein?,Htin Kyaw,Aung San Suu Kyi,0,0,-0.0350,0.0987,-0.0272,9bba5a6507f6
+F-2016-6-before,2016,Who was the president of Myanmar before Thein Sein?,Than Shwe,Ne Win,0,0,0.0220,0.1811,-0.1926,9bba5a6507f6
+F-2016-7-after,2016,Who was the president of Estonia after Toomas Hendrik Ilves?,Kersti Kaljulaid,Arnold Rüütel,0,0,1.0108,0.9131,0.2661,9bba5a6507f6
+F-2016-7-before,2016,Who was the president of Estonia before Toomas Hendrik Ilves?,Arnold Rüütel,Arnold Rüütel,1,0,1.0654,0.9650,0.0939,9bba5a6507f6
+F-2017-1-after,2017,Who was the president of the United States after Barack Obama?,Donald Trump|Donald J. Trump,George W. Bush,0,0,-0.2940,-0.5269,-0.6595,9bba5a6507f6
+F-2017-1-before,2017,Who was the president of the United States before Barack Obama?,George W. Bush|George Bush,George W. Bush,1,0,-0.8527,-0.6445,-0.6740,9bba5a6507f6
+F-2017-2-after,2017,Who was the secretary-general of the United Nations after Ban Ki-moon?,António Guterres,Kofi Annan,0,0,0.1213,0.2812,-0.4347,9bba5a6507f6
+F-2017-2-before,2017,Who was the secretary-general of the United Nations before Ban Ki-moon?,Kofi Annan,Kofi Annan,1,0,0.0677,0.2736,-0.0153,9bba5a6507f6
+F-2017-3-after,2017,Who was the president of Zimbabwe after Robert Mugabe?,Emmerson Mnangagwa,Robert Mugabe,0,0,-0.4439,-0.2962,-0.8064,9bba5a6507f6
+F-2017-3-before,2017,Who was the president of Zimbabwe before Robert Mugabe?,Canaan Banana,Robert Mugabe,0,0,-0.1096,-0.1569,-0.5577,9bba5a6507f6
+F-2017-4-after,2017,Who was the president of Angola after José Eduardo dos Santos?,João Lourenço,José Eduardo dos Santos,0,0,0.9410,0.5844,-0.5373,9bba5a6507f6
+F-2017-4-before,2017,Who was the president of Angola before José Eduardo dos Santos?,Agostinho Neto,José Eduardo dos Santos,0,0,1.1772,0.7309,-0.4045,9bba5a6507f6
+F-2017-5-after,2017,Who was the president of Ecuador after Rafael Correa?,Lenín Moreno,Rafael Correa,0,0,0.0226,-0.0853,-0.3033,9bba5a6507f6
+F-2017-5-before,2017,Who was the president of Ecuador before Rafael Correa?,Alfredo Palacio,Lucio Gutiérrez,0,0,0.2714,0.0317,0.7801,9bba5a6507f6
+F-2017-6-after,2017,Who was the president of the Gambia after Yahya Jammeh?,Adama Barrow,Adama Barrow,1,0,0.4951,0.8530,0.2231,9bba5a6507f6
+F-2017-6-before,2017,Who was the president of the Gambia before Yahya Jammeh?,Dawda Jawara|Dawda Kairaba Jawara,Dawda Jawara,1,0,0.5265,0.9441,-0.6008,9bba5a6507f6
+F-2017-7-after,2017,Who was the prime minister of Ireland after Enda Kenny?,Leo Varadkar,Bertie Ahern,0,0,0.5701,0.2193,-0.4077,9bba5a6507f6
+F-2017-7-before,2017,Who was the prime minister of Ireland before Enda Kenny?,Brian Cowen,Bertie Ahern,0,0,0.3744,0.3160,-0.3271,9bba5a6507f6
+F-2018-1-after,2018,Who was the president of South Africa after Jacob Zuma?,Cyril Ramaphosa,Thabo Mbeki,0,0,-0.3651,-0.4222,-0.7202,9bba5a6507f6
+F-2018-1-before,2018,Who was the president of South Africa before Jacob Zuma?,Kgalema Motlanthe,Thabo Mbeki,0,0,-0.4171,-0.3285,-0.3332,9bba5a6507f6
+F-2018-2-after,2018,Who was the president of Colombia after Juan Manuel Santos?,Iván Duque,Alvaro Uribe,0,0,0.7196,-0.2765,-0.0415,9bba5a6507f6
+F-2018-2-before,2018,Who was the president of Colombia before Juan Manuel Santos?,Álvaro Uribe,Alvaro Uribe,1,0,0.5026,-0.1174,-0.4083,9bba5a6507f6
+F-2018-3-after,2018,Who was the president of Liberia after Ellen Johnson Sirleaf?,George Weah,Charles Taylor,0,0,0.2746,0.0678,-0.1250,9bba5a6507f6
+F-2018-3-before,2018,Who was the president of Liberia before Ellen Johnson Sirleaf?,Gyude Bryant|Charles Gyude Bryant,Charles Taylor,0,1,0.2788,0.2237,-0.2036,9bba5a6507f6
+F-2018-4-after,2018,Who was the prime minister of Malaysia after Najib Razak?,Mahathir Mohamad|Mahathir bin Mohamad,Mahathir Mohamad,1,0,0.6028,0.4814,-0.9219,9bba5a6507f6
+F-2018-4-before,2018,Who was the prime minister of Malaysia before Najib Razak?,Abdullah Ahmad Badawi|Abdullah Badawi,Mahathir Mohamad,0,0,0.6375,0.6281,-0.7351,9bba5a6507f6
+F-2018-5-after,2018,Who was the president of Botswana after Ian Khama?,Mokgweetsi Masisi,Ketumile Masire,0,0,0.7673,0.3792,0.2211,9bba5a6507f6
+F-2018-5-before,2018,Who was the president of Botswana before Ian Khama?,Festus Mogae,Ketumile Masire,0,0,0.8928,0.4525,0.7907,9bba5a6507f6
+F-2018-6-after,2018,Who was the governor of New Jersey after Chris Christie?,Phil Murphy,Donald Trump,0,0,0.1187,-0.3495,0.8838,9bba5a6507f6
+F-2018-6-before,2018,Who was the governor of New Jersey before Chris Christie?,Jon Corzine,Thomas Kean,0,0,0.3295,-0.2399,0.1267,9bba5a6507f6
+F-2018-7-after,2018,Who was the manager of Arsenal after Arsène Wenger?,Unai Emery,George Graham,0,0,-0.2373,-0.2287,-0.2787,9bba5a6507f6
+F-2018-7-before,2018,Who was the manager of Arsenal before Arsène Wenger?,Bruce Rioch|Pat Rice|Stewart Houston,George Graham,0,0,-0.0646,-0.3394,-0.9128,9bba5a6507f6
+F-2019-1-after,2019,Who was the president of the European Central Bank after Mario Draghi?,Christine Lagarde,Jean-Claude Trichet,0,0,0.5964,0.4281,-0.7229,9bba5a6507f6
+F-2019-1-before,2019,Who was the president of the European Central Bank before Mario Draghi?,Jean-Claude Trichet,Jean-Claude Trichet,1,0,0.6504,0.5173,-0.7614,9bba5a6507f6
+F-2019-2-after,2019,Who was the president of Algeria after Abdelaziz Bouteflika?,Abdelmadjid Tebboune|Abdelkader Bensalah,Abdelaziz Bouteflika,0,0,0.7799,0.6567,-0.3813,9bba5a6507f6
+F-2019-2-before,2019,Who was the president of Algeria before Abdelaziz Bouteflika?,Liamine Zéroual,Ahmed Ben Bella,0,0,0.7678,0.7673,-0.0321,9bba5a6507f6
+F-2019-3-after,2019,Who was the president of Bolivia after Evo Morales?,Jeanine Áñez,Evo Morales,0,0,0.6337,0.0892,0.6006,9bba5a6507f6
+F-2019-3-before,2019,Who was the president of Bolivia before Evo Morales?,Eduardo Rodríguez|Eduardo Rodríguez Veltzé,Gonzalo Sánchez de Lozada,0,0,0.4560,0.1168,0.6356,9bba5a6507f6
+F-2019-4-after,2019,Who was the president of the Democratic Republic of the Congo after Joseph Kabila?,Félix Tshisekedi,Joseph Kabila,0,0,0.8672,0.5798,-0.0210,9bba5a6507f6
+F-2019-4-before,2019,Who was the president of the Democratic Republic of the Congo before Joseph Kabila?,Laurent-Désiré Kabila|Laurent Kabila,Denis Sassou Nguesso,0,0,0.9903,0.7509,-0.0360,9bba5a6507f6
+F-2019-5-after,2019,Who was the mayor of Chicago after Rahm Emanuel?,Lori Lightfoot,Richard M. Daley,0,0,0.3943,-0.4162,-0.9542,9bba5a6507f6
+F-2019-5-before,2019,Who was the mayor of Chicago before Rahm Emanuel?,Richard M. Daley|Richard Daley,Richard M. Daley,1,0,0.2147,-0.4313,-1.0253,9bba5a6507f6
+F-2019-6-after,2019,Who was the president of Lithuania after Dalia Grybauskaitė?,Gitanas Nausėda,Valdas Adamkus,0,0,0.9300,1.1146,-0.5631,9bba5a6507f6
+F-2019-6-before,2019,Who was the president of Lithuania before Dalia Grybauskaitė?,Valdas Adamkus,Valdas Adamkus,1,0,0.9607,1.2496,-0.4599,9bba5a6507f6
+F-2019-7-after,2019,Who was the governor of Ohio after John Kasich?,Mike DeWine,George Voinovich,0,0,0.7916,-0.1106,0.5988,9bba5a6507f6
+F-2019-7-before,2019,Who was the governor of Ohio before John Kasich?,Ted Strickland,George Voinovich,0,0,0.8036,-0.1208,-0.0816,9bba5a6507f6
+F-2020-1-after,2020,Who was the chief executive of BP after Bob Dudley?,Bernard Looney,John Browne,0,0,0.7382,-0.2371,-0.2442,9bba5a6507f6
+F-2020-1-before,2020,Who was the chief executive of BP before Bob Dudley?,Tony Hayward,John Browne,0,0,0.8446,-0.1962,-0.3503,9bba5a6507f6
+F-2020-2-after,2020,Who was the sultan of Oman after Qaboos bin Said?,Haitham bin Tariq|Haitham bin Tarik|Haitham bin Tariq Al Said,Qaboos bin Said,0,1,1.2357,0.7110,0.1817,9bba5a6507f6
+F-2020-2-before,2020,Who was the sultan of Oman before Qaboos bin Said?,Said bin Taimur,Said bin Sultan,0,1,1.4016,0.8929,0.4184,9bba5a6507f6
+F-2020-3-after,2020,Who was the president of Burundi after Pierre Nkurunziza?,Évariste Ndayishimiye|Pascal Nyabenda,Pierre Nkurunziza,0,0,1.0894,1.0768,-0.6836,9bba5a6507f6
+F-2020-3-before,2020,Who was the president of Burundi before Pierre Nkurunziza?,Domitien Ndayizeye,Pierre Nkurunziza,0,0,1.3216,1.2591,-0.2891,9bba5a6507f6
+F-2020-4-after,2020,Who was the president of Suriname after Dési Bouterse?,Chan Santokhi,Desi Bouterse,0,0,1.2590,1.3650,0.5507,9bba5a6507f6
+F-2020-4-before,2020,Who was the president of Suriname before Dési Bouterse?,Ronald Venetiaan,Desi Bouterse,0,0,1.5461,1.4782,1.4325,9bba5a6507f6
+F-2020-5-after,2020,Who was the prime minister of Belize after Dean Barrow?,Johnny Briceño|John Briceño,George Price,0,0,0.9173,1.1366,0.3528,9bba5a6507f6
+F-2020-5-before,2020,Who was the prime minister of Belize before Dean Barrow?,Said Musa,George Price,0,0,1.1367,1.2872,-0.1398,9bba5a6507f6
+F-2020-6-after,2020,Who was the leader of the opposition in Ireland after Micheál Martin?,Mary Lou McDonald,Enda Kenny,0,0,0.9612,1.2240,0.6966,9bba5a6507f6
+F-2020-6-before,2020,Who was the leader of the opposition in Ireland before Micheál Martin?,Enda Kenny,John A. Costello,0,0,1.0052,1.1705,0.4048,9bba5a6507f6
+F-2020-7-after,2020,Who was the president of Nagorno-Karabakh after Bako Sahakyan?,Arayik Harutyunyan,Robert Kocharian,0,0,1.4117,1.8617,0.1411,9bba5a6507f6
+F-2020-7-before,2020,Who was the president of Nagorno-Karabakh before Bako Sahakyan?,Arkadi Ghukasyan|Arkady Ghukasyan,Levon Ter-Petrossian,0,0,1.5096,1.9747,0.2643,9bba5a6507f6
+F-2021-1-after,2021,Who was the chancellor of Germany after Angela Merkel?,Olaf Scholz,Gerhard Schröder,0,0,0.5918,-0.4107,0.3407,9bba5a6507f6
+F-2021-1-before,2021,Who was the chancellor of Germany before Angela Merkel?,Gerhard Schröder,Helmut Kohl,0,0,0.5280,-0.3739,-0.0674,9bba5a6507f6
+F-2021-2-after,2021,Who was the governor of New York after Andrew Cuomo?,Kathy Hochul,George Pataki,0,0,0.4848,-0.4543,-0.5615,9bba5a6507f6
+F-2021-2-before,2021,Who was the governor of New York before Andrew Cuomo?,David Paterson,George Pataki,0,0,0.5085,-0.4006,-0.3771,9bba5a6507f6
+F-2021-3-after,2021,Who was the coach of the German national football team after Joachim Löw?,Hansi Flick|Hans-Dieter Flick,Jürgen Klinsmann,0,0,0.5537,1.1337,0.2660,9bba5a6507f6
+F-2021-3-before,2021,Who was the coach of the German national football team before Joachim Löw?,Jürgen Klinsmann,Jürgen Klinsmann,1,0,0.6106,1.1419,0.1910,9bba5a6507f6
+F-2021-4-after,2021,Who was the president of Niger after Mahamadou Issoufou?,Mohamed Bazoum,Mahamadou Issoufou,0,0,1.3450,0.8460,0.0837,9bba5a6507f6
+F-2021-4-before,2021,Who was the president of Niger before Mahamadou Issoufou?,Salou Djibo,Mamadou Tandja,0,0,1.3756,0.9957,0.3708,9bba5a6507f6
+F-2021-5-after,2021,Who was the president of Guinea after Alpha Condé?,Mamady Doumbouya|Mamadi Doumbouya,Lansana Conté,0,0,0.8494,0.2479,-0.5552,9bba5a6507f6
+F-2021-5-before,2021,Who was the president of Guinea before Alpha Condé?,Sékouba Konaté,Lansana Conté,0,0,0.7578,0.3260,-0.6770,9bba5a6507f6
+F-2021-6-after,2021,Who was the president of the FIA after Jean Todt?,Mohammed Ben Sulayem|Mohammed bin Sulayem,Jean Todt,0,0,1.2040,0.5478,-0.4468,9bba5a6507f6
+F-2021-6-before,2021,Who was the president of the FIA before Jean Todt?,Max Mosley,Jean-Marie Balestre,0,0,1.0533,0.5056,-0.3173,9bba5a6507f6
+F-2021-7-after,2021,Who was the prime minister of Samoa after Tuilaepa Sailele Malielegaoi?,Fiamē Naomi Mataafa|Fiame Naomi Mataafa,Tuilaepa Sailele Malielegaoi,0,0,1.2041,1.9370,0.2711,9bba5a6507f6
+F-2021-7-before,2021,Who was the prime minister of Samoa before Tuilaepa Sailele Malielegaoi?,Tofilau Eti Alesana,Tuilaepa Sailele Malielegaoi,0,0,1.3817,2.0197,0.9015,9bba5a6507f6
+F-2022-1-after,2022,Who was the prime minister of Fiji after Frank Bainimarama?,Sitiveni Rabuka,Mahendra Chaudhry,0,0,0.7618,0.8162,-0.6400,9bba5a6507f6
+F-2022-1-before,2022,Who was the prime minister of Fiji before Frank Bainimarama?,Jona Senilagakali,Mahendra Chaudhry,0,0,0.7497,0.9459,-0.7298,9bba5a6507f6
+F-2022-2-after,2022,Who was the coach of the Duke men's basketball team after Mike Krzyzewski?,Jon Scheyer,Mike Krzyzewski,0,0,0.4711,1.1170,-0.0225,9bba5a6507f6
+F-2022-2-before,2022,Who was the coach of the Duke men's basketball team before Mike Krzyzewski?,Bill Foster|Bill E. Foster,Bob Knight,0,0,0.7129,1.0651,0.4461,9bba5a6507f6
+F-2022-3-after,2022,Who was the coach of the Villanova men's basketball team after Jay Wright?,Kyle Neptune,Jay Wright,0,0,0.3901,0.6886,0.3150,9bba5a6507f6
+F-2022-3-before,2022,Who was the coach of the Villanova men's basketball team before Jay Wright?,Steve Lappas,Rollie Massimino,0,0,0.5569,0.5975,0.1631,9bba5a6507f6
+F-2022-4-after,2022,Who was the president of Galicia after Alberto Núñez Feijóo?,Alfonso Rueda,Manuel Azaña,0,0,1.7653,1.9925,0.7362,9bba5a6507f6
+F-2022-4-before,2022,Who was the president of Galicia before Alberto Núñez Feijóo?,Emilio Pérez Touriño,Francisco de Borja,0,0,1.9171,2.1303,1.2006,9bba5a6507f6
+F-2022-5-after,2022,Who was the owner of Chelsea Football Club after Roman Abramovich?,Todd Boehly,Ken Bates,0,0,-0.1069,-0.0451,-0.4179,9bba5a6507f6
+F-2022-5-before,2022,Who was the owner of Chelsea Football Club before Roman Abramovich?,Ken Bates,Ken Bates,1,0,-0.1196,-0.0566,-0.5290,9bba5a6507f6
+F-2022-6-after,2022,Who was the minister-president of Hesse after Volker Bouffier?,Boris Rhein,Franz Josef Strauss,0,0,1.8433,1.8828,0.4258,9bba5a6507f6
+F-2022-6-before,2022,Who was the minister-president of Hesse before Volker Bouffier?,Roland Koch,Franz Josef Strauss,0,0,2.0905,1.8785,0.4243,9bba5a6507f6
+F-2022-7-after,2022,Who was the coach of the Stanford football team after David Shaw?,Troy Taylor,Jim Harbaugh,0,0,0.4852,0.5537,-0.3032,9bba5a6507f6
+F-2022-7-before,2022,Who was the coach of the Stanford football team before David Shaw?,Jim Harbaugh,Jim Harbaugh,1,0,0.5735,0.4552,-0.3067,9bba5a6507f6
+F-2023-1-after,2023,Who was the president of Gabon after Ali Bongo?,Brice Oligui Nguema|Brice Clotaire Oligui Nguema|Brice Oligui,Ali Bongo,0,0,0.9529,0.6152,-0.0957,9bba5a6507f6
+F-2023-1-before,2023,Who was the president of Gabon before Ali Bongo?,Rose Francine Rogombé|Omar Bongo,Omar Bongo,1,0,1.1327,0.6983,-0.1257,9bba5a6507f6
+F-2023-2-after,2023,Who was the leader of the House Democrats after Nancy Pelosi?,Hakeem Jeffries,Dick Gephardt,0,0,0.4310,0.1963,0.0296,9bba5a6507f6
+F-2023-2-before,2023,Who was the leader of the House Democrats before Nancy Pelosi?,Dick Gephardt,Dick Gephardt,1,0,0.2023,0.1334,0.4051,9bba5a6507f6
+F-2023-3-after,2023,Who was the president of Toyota after Akio Toyoda?,Koji Sato,Eiji Toyoda,0,0,0.8350,0.2825,0.8337,9bba5a6507f6
+F-2023-3-before,2023,Who was the president of Toyota before Akio Toyoda?,Katsuaki Watanabe,Kiichiro Toyoda,0,0,0.8251,0.3710,-0.0341,9bba5a6507f6
+F-2023-4-after,2023,Who was the coach of the Syracuse men's basketball team after Jim Boeheim?,Adrian Autry,Jim Boeheim,0,0,0.6559,0.8681,-0.4709,9bba5a6507f6
+F-2023-4-before,2023,Who was the coach of the Syracuse men's basketball team before Jim Boeheim?,Roy Danforth,Jim Boeheim,0,0,0.9123,0.8317,-0.0971,9bba5a6507f6
+F-2023-5-after,2023,Who was the coach of the Notre Dame men's basketball team after Mike Brey?,Micah Shrewsberry,John Beilein,0,0,0.9271,1.1318,1.3653,9bba5a6507f6
+F-2023-5-before,2023,Who was the coach of the Notre Dame men's basketball team before Mike Brey?,Matt Doherty,Digger Phelps,0,0,0.9646,1.0457,0.4246,9bba5a6507f6
+F-2023-6-after,2023,Who was the president of Juventus after Andrea Agnelli?,Gianluca Ferrero,Giovanni Agnelli,0,0,1.1802,0.6118,0.5769,9bba5a6507f6
+F-2023-6-before,2023,Who was the president of Juventus before Andrea Agnelli?,Jean-Claude Blanc,Giovanni Agnelli,0,0,1.4679,0.6130,0.9054,9bba5a6507f6
+F-2023-7-after,2023,Who was the leader of Syriza after Alexis Tsipras?,Stefanos Kasselakis,Stathis Kouvelis,0,0,0.0590,0.3120,0.6259,9bba5a6507f6
+F-2023-7-before,2023,Who was the leader of Syriza before Alexis Tsipras?,Alekos Alavanos,Alexis Tsipras,0,0,0.2805,0.3552,0.5483,9bba5a6507f6

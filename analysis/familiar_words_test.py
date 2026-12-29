@@ -74,9 +74,10 @@ def report():
         own = [float(r["light"]) > twin[r["year"], r["place"]] for r in new if (r["year"], r["place"]) in twin]
         kn = lambda rs: [float(r["light"]) for r in rs if (r["year"], r["place"]) in twin]
         a_, b_ = kn(new), kn(part("after", False))
+        only = f"{np.mean(a_) - np.mean(b_):+.2f}" if a_ and b_ else "-"
         print(f"| {n} | " + " | ".join(f"{sum(r['right'] == '1' for r in g)} of {len(g)}" for g in (part("after", False), new, part("before", False), part("before", True)))
               + " | " + " | ".join(p(new, old, m) for m in MEASURES) + f" | {p(new, part('after', False, '0'))} | "
-              + (f"{np.mean(own):.0%} of {len(own)}" if own else "-") + f" | {np.mean(a_) - np.mean(b_):+.2f} |" if a_ and b_ else " | - | - | - | - | - | - |")
+              + (f"{np.mean(own):.0%} of {len(own)}" if own else "-") + f" | {only} |")
     print("\nLight by year the person left (after / before)\n\n| Model | " + " | ".join(map(str, YEARS)) + " |\n|" + " --- |" * 13)
     for i, n in enumerate(PIT):
         q = grid[i, :, 0].mean(-1)
