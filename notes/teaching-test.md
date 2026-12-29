@@ -1,6 +1,6 @@
 # Teaching test (step 2 of the draft new direction)
 
-Set up on 29 Dec 2026. The lessons and the rule were not reviewed before the run. Both were saved to GitHub before the real run.
+Set up on 29 Dec 2026. The lessons and the rule were reviewed after the run, not before, and no problems were found. Both were saved to GitHub before the real run.
 
 ## The question
 
