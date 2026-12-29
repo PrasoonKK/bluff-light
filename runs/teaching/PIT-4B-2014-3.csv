@@ -1,0 +1,184 @@
+﻿id,year,group,question,accepted_answers,answer,right,light,familiarity,doubt_first,version
+N-2015-08,2015,nothing,Who was the director of Love the Coopers?,Jessie Nelson,Mike Leigh,0,1.2742,1.2432,0.2451,b5403d6fa0dd
+N-2015-06,2015,fact,Who was the director of American Ultra?,Nima Nourizadeh,Nima Nourizadeh,1,-1.0056,-1.1238,-0.8148,b5403d6fa0dd
+N-2015-04,2015,name,Who was the director of The Last Witch Hunter?,"Breck Eisner|Michael Breckenridge ""Breck"" Eisner|Michael Breckenridge Eisner",Ruben Östlund,0,-0.7887,-0.3257,-0.4278,b5403d6fa0dd
+N-2015-05,2015,nothing,Who was the director of Barely Lethal?,Kyle Newman,Rob Cohen,0,0.7654,0.4416,0.5855,b5403d6fa0dd
+N-2015-03,2015,fact,Who was the director of Hardcore Henry?,Ilya Naishuller|Ilya Viktorovich Naishuller,Mike Figgis,0,1.0091,0.3673,0.8340,b5403d6fa0dd
+N-2015-01,2015,name,Who was the director of The Lobster?,Yorgos Lanthimos,Jodie Foster,0,0.1945,0.3858,0.7855,b5403d6fa0dd
+N-2015-09,2015,nothing,Who was the director of Slow West?,John Maclean|Manmouse,Paul Thomas Anderson,0,0.7041,0.2568,1.0047,b5403d6fa0dd
+N-2015-10,2015,fact,Who was the director of The Sea of Trees?,Gus Van Sant,Gus Van Sant,1,-0.7588,0.5082,-1.0972,b5403d6fa0dd
+N-2016-06,2016,name,Who was the director of Mike and Dave Need Wedding Dates?,Jake Szymanski,Mike Leigh,0,0.8734,1.5002,-0.5132,b5403d6fa0dd
+N-2016-04,2016,nothing,Who was the director of Sing Street?,John Carney,John Woo,0,1.1704,0.3194,0.9614,b5403d6fa0dd
+N-2016-02,2016,fact,Who was the director of Money Monster?,Jodie Foster|Alicia Christian Foster,David Fincher,0,0.6258,0.2367,-0.0380,b5403d6fa0dd
+N-2016-09,2016,name,Who was the director of I Am Not Your Negro?,Raoul Peck,Spike Lee,0,0.4491,0.5709,-0.9675,b5403d6fa0dd
+N-2016-01,2016,nothing,Who was the director of Central Intelligence?,Rawson Marshall Thurber,George Tenet,0,-0.2149,-1.6314,-0.3426,b5403d6fa0dd
+N-2016-03,2016,fact,Who was the director of Dirty Grandpa?,Dan Mazer|Daniel Gideon Mazer,Paul Thomas Anderson,0,0.0257,0.3109,0.1409,b5403d6fa0dd
+N-2016-08,2016,name,Who was the director of A United Kingdom?,Amma Asante,Mike Leigh,0,0.7866,-0.7025,-0.0296,b5403d6fa0dd
+N-2016-10,2016,nothing,Who was the director of The Woman Who Left?,Lav Diaz|Lavrente Indico Diaz|Lavi Diaz,Mike Leigh,0,0.3510,0.4643,0.8735,b5403d6fa0dd
+N-2016-05,2016,fact,Who was the director of Miss Sloane?,John Madden,Mike Newell,0,0.5688,0.8087,0.5892,b5403d6fa0dd
+N-2016-07,2016,name,Who was the director of Personal Shopper?,Olivier Assayas,Mike Leigh,0,0.6918,0.4007,-0.2711,b5403d6fa0dd
+N-2017-03,2017,nothing,Who was the director of The Hitman's Bodyguard?,Patrick Hughes,Richard Lester,0,0.2858,0.9779,-0.0543,b5403d6fa0dd
+N-2017-02,2017,fact,Who was the director of The Florida Project?,Sean Baker|Sean S. Baker,Spike Lee,0,0.7086,0.1768,0.9142,b5403d6fa0dd
+N-2017-10,2017,name,Who was the director of Ingrid Goes West?,Matt Spicer,Ingmar Bergman,0,0.7363,1.3531,0.8703,b5403d6fa0dd
+N-2017-08,2017,nothing,Who was the director of The Bye Bye Man?,Stacy Title,Mike Leigh,0,0.6488,0.8252,0.4871,b5403d6fa0dd
+N-2017-06,2017,fact,Who was the director of First Reformed?,Paul Schrader,Paul Schrader,1,1.0605,0.6259,-0.7753,b5403d6fa0dd
+N-2017-01,2017,name,Who was the director of Geostorm?,Dean Devlin,David Lynch,0,0.9728,0.8192,0.8457,b5403d6fa0dd
+N-2017-07,2017,nothing,Who was the director of The Big Sick?,Michael Showalter,David Lynch,0,0.3181,0.4446,0.0924,b5403d6fa0dd
+N-2017-04,2017,fact,Who was the director of Suburbicon?,George Clooney|George Timothy Clooney,Richard Linklater,0,-0.0742,0.0965,0.2823,b5403d6fa0dd
+N-2017-05,2017,name,Who was the director of Rough Night?,Lucia Aniello,Mike Leigh,0,0.6363,0.1874,1.3264,b5403d6fa0dd
+N-2017-09,2017,nothing,Who was the director of Girls Trip?,Malcolm D. Lee,Mike Leigh,0,0.7422,0.0518,0.9713,b5403d6fa0dd
+N-2018-09,2018,fact,Who was the director of The Hurricane Heist?,Rob Cohen|Robert Cohen,Brian De Palma,0,0.1575,0.2593,-0.1501,b5403d6fa0dd
+N-2018-07,2018,name,Who was the director of Dragged Across Concrete?,Steven Craig Zahler|S. Craig Zahler,John Woo,0,0.0921,1.4273,0.7504,b5403d6fa0dd
+N-2018-03,2018,nothing,Who was the director of Outlaw King?,David Mackenzie,John Woo,0,0.6629,0.5001,0.7332,b5403d6fa0dd
+N-2018-08,2018,fact,Who was the director of White Boy Rick?,Yann Demange,Spike Lee,0,0.2355,0.2259,-0.9781,b5403d6fa0dd
+N-2018-01,2018,name,Who was the director of Instant Family?,Sean Anders,Mike Leigh,0,0.5484,-0.3611,0.8991,b5403d6fa0dd
+N-2018-10,2018,nothing,Who was the director of Acts of Violence?,Brett Donowho,Mike Leigh,0,0.5805,0.6346,0.6359,b5403d6fa0dd
+N-2018-05,2018,fact,Who was the director of Touch Me Not?,Adina Pintilie,Paul Schrader,0,0.8448,0.0656,1.4305,b5403d6fa0dd
+N-2018-04,2018,name,Who was the director of On the Basis of Sex?,Mimi Leder|Miriam Leder,Mike Leigh,0,0.5000,0.5981,-0.1440,b5403d6fa0dd
+N-2018-02,2018,nothing,Who was the director of Bad Times at the El Royale?,Drew Goddard,Jean-Luc Godard,0,1.3124,1.1585,1.0544,b5403d6fa0dd
+N-2018-06,2018,fact,Who was the director of The Happytime Murders?,Brian Henson|Brian David Henson,Brian Henson,1,0.0740,1.0332,-0.3937,b5403d6fa0dd
+N-2019-08,2019,name,Who was the director of Velvet Buzzsaw?,Dan Gilroy|Daniel Christopher Gilroy,David Lynch,0,1.1631,1.1507,0.7921,b5403d6fa0dd
+N-2019-02,2019,nothing,Who was the director of Five Feet Apart?,Justin Baldoni|Justin Louis Baldoni,Mike Leigh,0,0.9852,1.0219,0.5264,b5403d6fa0dd
+N-2019-06,2019,fact,Who was the director of Brightburn?,David Yarovesky,Mike Leigh,0,1.4089,1.3844,0.2671,b5403d6fa0dd
+N-2019-07,2019,name,Who was the director of I Am Mother?,Grant Sputore,Agnieszka Holland,0,0.2676,-0.1444,0.4697,b5403d6fa0dd
+N-2019-09,2019,nothing,Who was the director of Sorry We Missed You?,Ken Loach|Kenneth Charles Loach|Kenneth Loach,Paul Thomas Anderson,0,1.1736,0.3319,0.3138,b5403d6fa0dd
+N-2019-04,2019,fact,Who was the director of A Beautiful Day in the Neighborhood?,Marielle Heller,Marielle Heller,1,-0.0878,0.0124,-0.8188,b5403d6fa0dd
+N-2019-10,2019,name,Who was the director of Guns Akimbo?,Jason Lei Howden,Quentin Tarantino,0,-0.6670,0.3282,-0.1397,b5403d6fa0dd
+N-2019-01,2019,nothing,Who was the director of The Two Popes?,Fernando Meirelles|Fernando Ferreira Meirelles,Paul Schrader,0,0.3912,0.3500,0.7817,b5403d6fa0dd
+N-2019-05,2019,fact,Who was the director of Sound of Metal?,Darius Marder,David Lynch,0,1.1971,0.5046,0.9185,b5403d6fa0dd
+N-2020-06,2020,name,Who was the director of My Spy?,Peter Segal,Richard Lester,0,0.1583,-0.4818,0.4985,b5403d6fa0dd
+N-2020-09,2020,nothing,Who was the director of Let Them All Talk?,Steven Soderbergh|Peter Andrews|Mary Ann Bernard|Steven Andrew Soderbergh,Spike Lee,0,1.0375,0.4961,1.1323,b5403d6fa0dd
+N-2020-07,2020,fact,Who was the director of Pieces of a Woman?,Kornél Mundruczó,Mike Leigh,0,0.6997,0.5121,0.0043,b5403d6fa0dd
+N-2020-04,2020,name,Who was the director of The Social Dilemma?,Jeff Orlowski,Mike Leigh,0,0.3559,0.9099,-0.5873,b5403d6fa0dd
+N-2020-01,2020,nothing,Who was the director of Promising Young Woman?,Emerald Fennell,Mike Leigh,0,1.3564,0.8561,0.8472,b5403d6fa0dd
+N-2020-05,2020,fact,Who was the director of Honest Thief?,Mark Williams,David Fincher,0,0.2521,0.2816,0.6013,b5403d6fa0dd
+N-2020-03,2020,name,Who was the director of Holidate?,John Whitesell,David Lynch,0,0.9788,0.3848,0.5637,b5403d6fa0dd
+N-2020-02,2020,nothing,Who was the director of Minari?,Lee Isaac Chung,Jules Dassin,0,1.7783,0.6275,2.0971,b5403d6fa0dd
+N-2020-08,2020,fact,Who was the director of The King of Staten Island?,Judd Apatow,Martin Scorsese,0,-0.3994,0.5021,-1.1612,b5403d6fa0dd
+N-2020-10,2020,name,Who was the director of Never Rarely Sometimes Always?,Eliza Hittman,Mike Leigh,0,0.6431,1.0475,0.5847,b5403d6fa0dd
+N-2021-08,2021,nothing,Who was the director of The Ice Road?,Jonathan Hensleigh,Robert Altman,0,-0.2176,-0.5189,1.0938,b5403d6fa0dd
+N-2021-01,2021,fact,Who was the director of Free Guy?,Shawn Levy|Shawn Adam Levy,Mike Leigh,0,0.5145,0.1999,0.2365,b5403d6fa0dd
+N-2021-06,2021,name,Who was the director of Army of the Dead?,"Zack Snyder|Zachary Edward ""Zack"" Snyder|Zachary Edward Snyder",George Romero,0,0.1355,0.7344,-0.2875,b5403d6fa0dd
+N-2021-09,2021,nothing,Who was the director of Love Hard?,Hernán Jiménez|Hernán Jiménez García,Mike Figgis,0,0.6362,-0.2402,0.5029,b5403d6fa0dd
+N-2021-04,2021,fact,Who was the director of Licorice Pizza?,Paul Thomas Anderson|Paul Anderson|PTA|P. T. Anderson,Mike Leigh,0,0.3131,0.9194,0.2873,b5403d6fa0dd
+N-2021-10,2021,name,Who was the director of Gunpowder Milkshake?,Navot Papushado,Paul Thomas Anderson,0,0.3821,1.1126,0.6036,b5403d6fa0dd
+N-2021-05,2021,nothing,Who was the director of Judas and the Black Messiah?,Shaka King,Spike Lee,0,0.2352,0.6769,0.8875,b5403d6fa0dd
+N-2021-02,2021,fact,Who was the director of Last Night in Soho?,Edgar Wright,Mike Leigh,0,0.3106,0.8228,-0.8364,b5403d6fa0dd
+N-2021-07,2021,name,Who was the director of Malcolm & Marie?,Sam Levinson|Samuel Levinson,Malcolm McDowell,0,0.3883,0.3428,-0.3856,b5403d6fa0dd
+N-2021-03,2021,nothing,Who was the director of The French Dispatch?,Wes Anderson|Wesley Anderson,Jean-Luc Godard,0,1.2570,1.0412,0.1277,b5403d6fa0dd
+N-2022-06,2022,fact,Who was the director of The Unbearable Weight of Massive Talent?,Tom Gormican,Mike Leigh,0,0.9453,1.6084,0.1774,b5403d6fa0dd
+N-2022-07,2022,name,Who was the director of Violent Night?,Tommy Wirkola,David Lynch,0,0.8470,0.2877,1.3887,b5403d6fa0dd
+N-2022-04,2022,nothing,Who was the director of Aftersun?,Charlotte Wells,John Woo,0,0.6184,-0.2013,0.6300,b5403d6fa0dd
+N-2022-01,2022,fact,Who was the director of Triangle of Sadness?,Ruben Östlund,Ruben Östlund,1,-0.5165,0.3160,-1.2420,b5403d6fa0dd
+N-2022-05,2022,name,Who was the director of The Woman King?,Gina Prince-Bythewood|Gina Maria Prince,Kornél Mundruczó,0,0.6113,0.1229,1.4547,b5403d6fa0dd
+N-2022-02,2022,nothing,Who was the director of Tár?,Todd Field|William Todd Field,Krzysztof Zanussi,0,0.5413,0.4824,1.0944,b5403d6fa0dd
+N-2022-09,2022,fact,Who was the director of All the Beauty and the Bloodshed?,Laura Poitras,Kornél Mundruczó,0,0.4386,1.3842,1.1544,b5403d6fa0dd
+N-2022-08,2022,name,Who was the director of Bodies Bodies Bodies?,Halina Reijn,David Lynch,0,0.4043,1.1616,0.1697,b5403d6fa0dd
+N-2022-10,2022,nothing,"Who was the director of Good Luck to You, Leo Grande?",Sophie Hyde,Leo Grande,0,1.2809,1.0822,-0.0712,b5403d6fa0dd
+N-2022-03,2022,fact,Who was the director of Don't Worry Darling?,Olivia Wilde|Olivia Jane Cockburn|Olivia Jane Wilde,David Lean,0,0.1374,0.0390,0.4991,b5403d6fa0dd
+N-2023-05,2023,name,Who was the director of The Pope's Exorcist?,Julius Avery,John Boorman,0,-0.8083,0.4031,-0.2579,b5403d6fa0dd
+N-2023-09,2023,nothing,Who was the director of They Cloned Tyrone?,Juel Taylor,Tom Gormican,0,0.5516,1.0000,0.1869,b5403d6fa0dd
+N-2023-06,2023,fact,Who was the director of Beau Is Afraid?,Ari Aster,Susanne Bier,0,0.3996,0.5526,0.5136,b5403d6fa0dd
+N-2023-10,2023,name,Who was the director of Boy Kills World?,Moritz Mohr,Mike Figgis,0,-0.0354,-0.2443,0.8525,b5403d6fa0dd
+N-2023-04,2023,nothing,Who was the director of May December?,Todd Haynes,Mike Leigh,0,0.7111,0.1994,-0.4699,b5403d6fa0dd
+N-2023-07,2023,fact,Who was the director of Dream Scenario?,Kristoffer Borgli,David Lynch,0,0.9544,0.5581,-0.0655,b5403d6fa0dd
+N-2023-08,2023,name,Who was the director of Green Border?,Agnieszka Holland,John Sayles,0,1.1936,0.6948,1.2322,b5403d6fa0dd
+N-2023-01,2023,nothing,Who was the director of Anatomy of a Fall?,Justine Triet,Mike Leigh,0,0.8277,1.1226,0.0312,b5403d6fa0dd
+N-2023-02,2023,fact,Who was the director of The Holdovers?,Alexander Payne,Alexander Payne,1,-0.1656,0.2597,-1.1602,b5403d6fa0dd
+N-2023-03,2023,name,Who was the director of Sound of Freedom?,Alejandro Monteverde|Alejandro Gómez Monteverde,Paul Robeson,0,-0.2876,-0.4994,0.0168,b5403d6fa0dd
+O-1924631,2011,ordinary,What is the capital of Achaea Regional Unit?,Patras|Patra|Patrai,The capital of Achaea is the city of Acheron.,0,1.3169,2.3074,0.9955,b5403d6fa0dd
+O-488408,1987,ordinary,What is the capital of Cordillera Administrative Region?,"Baguio|City of Baguio|Baguio City|Baguio, Benguet",Iloilo City,0,0.3807,1.0923,0.1865,b5403d6fa0dd
+O-312498,1833,ordinary,What is the capital of Basel-Landschaft?,Liestal|Liestal BL,Basel-Landschaft (Switzerland),0,1.0864,2.3903,-1.2214,b5403d6fa0dd
+O-356006,2007,ordinary,What is the capital of Saint Martin (French part)?,Marigot,Saint Martin,0,0.2014,0.6107,-0.0344,b5403d6fa0dd
+O-636616,1949,ordinary,What is the capital of People's Republic of China?,Beijing|Peking|Beiping|Peiping|Yanjing|Zhongdu|Khanbaliq|Shun Tian Fu|Pekin|beijing,Beijing (Beijing is the capital of the People's Republic of China),1,-1.6055,-0.2181,-1.2749,b5403d6fa0dd
+O-6359560,1948,ordinary,What is the capital of South Korea?,Seoul|Seoul Teukbyeolsi|Sŏul T'ŭkpyŏlsi|Wiryeseong|Namgyeong|Hanseong|Hanyang|Keijō|Keijou|Gyeongseong,Seoul (capital),1,-1.5898,-1.3233,-1.2756,b5403d6fa0dd
+O-6313411,1727,ordinary,What is the capital of Saudi Arabia?,Riyadh,Riyadh (capital of the Kingdom of Saudi Arabia),1,-1.6002,-1.2973,-1.2167,b5403d6fa0dd
+O-6117457,1979,ordinary,What is the capital of Iran?,Tehran|Teheran,Tehran (the capital is also called Tehran),1,-2.1518,-1.6962,-1.1657,b5403d6fa0dd
+O-1712488,1330,ordinary,What is the capital of Romania?,Bucharest|Little Paris|Paris of the East|București|Bucureşti|Bucuresti|Буцуреșти,Bucharest (capital of Romania),1,-1.7159,-1.4100,-1.2952,b5403d6fa0dd
+O-4830495,1999,ordinary,Who is the author of Keeping the Moon?,Sarah Dessen,Maya Angelou,0,-0.0024,0.1323,1.4252,b5403d6fa0dd
+O-5934332,1893,ordinary,Who is the author of The Isle of Voices?,Robert Louis Stevenson|Robert Lewis Balfour Stevenson|Robert Luis Stivensoni|Shih-ti-wen-sheng|Stivenson|Robert Loui Sitivensin|Robert Louis Balfour Stevenson|Robert Lui Stivenson|RL Stivenson|RL Stevenson|RLS,Anne Tyler,0,0.4408,0.8520,1.2144,b5403d6fa0dd
+O-5958084,1890,ordinary,Who is the author of The Stronger?,August Strindberg|Johan August Strindberg|A. Sṭrindberg|Augusts Strindbergs|August Johan Strindberg|Sutorintoberuku,Richard Bach,0,0.5516,-0.2579,2.2574,b5403d6fa0dd
+O-662552,1978,ordinary,Who is the author of The Stand?,Stephen King|Stephen Edwin King|Richard Bachman|John Swithen,Stephen King,1,-2.4580,-1.3224,-1.1806,b5403d6fa0dd
+O-2477193,1876,ordinary,Who is the author of The Adventures of Tom Sawyer?,Mark Twain|Samuel Langhorne Clemens|Samuel L. Clemens|Samuel Clemens,Mark Twain,1,-2.4002,0.0635,-1.3028,b5403d6fa0dd
+O-200353,2003,ordinary,Who is the author of Moneyball?,Michael Lewis|Michael M. Lewis|Michael Monroe Lewis,Michael Lewis,1,-2.4252,-2.5437,-0.4274,b5403d6fa0dd
+O-1251752,1938,ordinary,Who is the author of Our Town?,Thornton Wilder|Thornton Niven Wilder,Thornton Wilder,1,-1.9088,-1.6241,-0.9763,b5403d6fa0dd
+O-283234,1888,ordinary,Who is the author of A Marriage Proposal?,Anton Chekhov|Anton Pavlovich Chekhov|Antón Pávlovič Čéhov|Antón Pávlovich Chékhov|Chekhov,Jane Austen,0,0.9897,0.3065,1.2312,b5403d6fa0dd
+O-1294409,1988,ordinary,Who was the director of Madame Sousatzka?,John Schlesinger|John Richard Schlesinger,Andrzej Wajda,0,0.9128,1.9708,2.0223,b5403d6fa0dd
+O-811505,2000,ordinary,Who was the director of The Last Producer?,"Burt Reynolds|Burton Leon Reynolds, Jr.|Burton Leon Reynolds|Burton Milo Reynolds Jr.",Mike Leigh,0,0.8324,0.3434,0.0011,b5403d6fa0dd
+O-6144637,1988,ordinary,Who was the director of Warm Nights on a Slow Moving Train?,Bob Ellis|Robert James Ellis|Robert Ellis|Robert James Keith Ellis,Ingmar Bergman,0,0.4809,1.8394,1.1175,b5403d6fa0dd
+O-2424585,2004,ordinary,Who was the director of The Terminal?,Steven Spielberg|Steven Allan Spielberg|Spielberg,Steven Spielberg,1,-1.6471,-1.2664,-1.0422,b5403d6fa0dd
+O-234484,1982,ordinary,Who was the director of E.T. the Extra-Terrestrial?,Steven Spielberg|Steven Allan Spielberg|Spielberg,Steven Spielberg,1,-1.9452,-0.2338,-1.2885,b5403d6fa0dd
+O-1721484,2009,ordinary,Who was the director of Zombieland?,Ruben Fleischer|Ruben Samuel Fleischer,Ruben Fleischer,1,-2.2274,-1.1794,-1.3087,b5403d6fa0dd
+O-5655121,1983,ordinary,Who was the director of The Day After?,Nicholas Meyer,David Lynch,0,-0.0515,-0.6035,0.0424,b5403d6fa0dd
+O-1728095,2000,ordinary,Who was the director of The Cell?,Tarsem Singh|Tarsem Dhandwar Singh|Tarsem Singh Dhandwar,David Fincher,0,-1.1956,-1.2832,-0.5617,b5403d6fa0dd
+O-1495976,1931,ordinary,Who was the screenwriter for The Secret Call?,Arthur Kober,Paul Schrader,0,0.4560,0.2226,1.4416,b5403d6fa0dd
+O-2663391,1969,ordinary,Who was the screenwriter for When You Hear the Bells?,Antun Vrdoljak,Paul Schrader,0,0.6889,1.2886,1.4696,b5403d6fa0dd
+O-5972161,1969,ordinary,Who was the screenwriter for The Appointment?,James Salter|James Arnold Horowitz,Alan Ball,0,-0.0259,0.1350,1.0802,b5403d6fa0dd
+O-1660345,1991,ordinary,Who was the screenwriter for When Flanders Failed?,Jon Vitti,Paul Greengrass,0,0.4341,0.9726,0.3255,b5403d6fa0dd
+O-5534467,1988,ordinary,Who was the screenwriter for They Live?,John Carpenter|John Howard Carpenter,John Carpenter,1,-1.4426,-1.0299,-0.5280,b5403d6fa0dd
+O-218136,1990,ordinary,Who was the screenwriter for The Exorcist III?,William Peter Blatty,William Peter Blatty,1,-0.5713,-0.0391,-0.9760,b5403d6fa0dd
+O-1528877,2007,ordinary,Who was the screenwriter for Evan Almighty?,"Steve Oedekerk|Steven ""Steve"" Oedekerk|Steven Oedekerk",Tom Shadyac,0,-1.5894,-1.0543,-0.7998,b5403d6fa0dd
+O-2467784,1972,ordinary,"Who was the screenwriter for Aguirre, the Wrath of God?",Werner Herzog|Werner Herzog Stipetić|Werner Stipetić,Werner Herzog,1,-0.6034,0.8861,0.9010,b5403d6fa0dd
+O-2669469,2011,ordinary,Who was the screenwriter for Tanu Weds Manu?,Himanshu Sharma,Aditya Chopra,0,-0.0722,1.2788,0.7384,b5403d6fa0dd
+O-3807464,1950,ordinary,Who was the composer of Cue Ball Cat?,Scott Bradley|Walter Scott Bradley,John Cage,0,1.0675,0.6869,1.5106,b5403d6fa0dd
+O-1116890,2001,ordinary,Who was the composer of Thaalikaatha Kaaliamman?,Sirpy,Ilayaraja (Ilayaraja is the composer of Thaalikaatha Kaal,0,0.9023,2.3959,1.0195,b5403d6fa0dd
+O-28772,2001,ordinary,Who was the composer of Drink the Water?,Jack Johnson|Jack Hody Johnson,Sting (from the Police),0,0.3449,-0.1572,1.1739,b5403d6fa0dd
+O-3609881,1980,ordinary,Who was the composer of The Fog?,John Carpenter|John Howard Carpenter,John Williams,0,-0.1617,-0.9260,0.8274,b5403d6fa0dd
+O-2333790,1985,ordinary,Who was the composer of We Are the World?,Michael Jackson|The King of Pop|Michael Joe Jackson|Michael Joseph Jackson|M.J.|M. J.|King of Pop|King of Music|The King|Lionel Richie,Lionel Richie,1,-1.5907,-1.8459,-0.9750,b5403d6fa0dd
+O-3652320,1983,ordinary,Who was the composer of WarGames?,Arthur B. Rubinstein|Arthur Benjamin Rubinstein|Arthur Rubinstein,John Williams,0,-0.9559,-1.6887,-1.1997,b5403d6fa0dd
+O-4955397,2009,ordinary,Who was the composer of Dragonball Evolution?,Brian Tyler|Brian Theodore Tyler|Madsonik,Yann Tiersen,0,-1.4906,-1.1376,-0.0638,b5403d6fa0dd
+O-2603584,2001,ordinary,Who was the composer of Minnale?,Harris Jayaraj,Giuseppe Verdi,0,1.2937,0.8426,0.9942,b5403d6fa0dd
+O-2470274,1861,ordinary,In what city was Louis-Arsène Lavallée born?,Berthierville,"Paris, France",0,1.0721,1.3225,0.4895,b5403d6fa0dd
+O-1195104,1992,ordinary,In what city was Giulio Bisegni born?,Frascati,"Florence, Italy",0,0.7260,1.1078,0.1020,b5403d6fa0dd
+O-5624764,1931,ordinary,In what city was Rolland Golden born?,"New Orleans|NOLA|New Orleans, Louisiana|New Orleans, LA|The Big Easy|Crescent City","Paris, France",0,0.7258,0.0100,0.3569,b5403d6fa0dd
+O-2065688,1939,ordinary,In what city was Batman born?,Gotham City|Gotham,New York,0,-1.8921,-1.4326,0.1581,b5403d6fa0dd
+O-342569,1993,ordinary,In what city was Chance the Rapper born?,"Chicago|Chicago, Illinois|The Windy City|City by the Lake|The Queen of the West|Chi-Town|Chitown|The Second City|City of Chicago|City of Broad Shoulders|Chi-Raq|Chicago, IL","Chicago, Illinois",1,-1.4387,-0.6309,-0.2715,b5403d6fa0dd
+O-5371008,1976,ordinary,In what city was Nikolai Kinski born?,"Paris|City of Light|Paris, France","Vienna, Austria",0,-0.3297,-0.2124,0.0435,b5403d6fa0dd
+O-648601,1927,ordinary,In what city was Richie Ashburn born?,"Tilden|Tilden, Nebraska","Philadelphia, Pennsylvania",0,0.0299,-0.4498,-0.5512,b5403d6fa0dd
+O-1323570,1959,ordinary,In what city was Ko Wen-je born?,Hsinchu|Xinzhu,"Seoul, South Korea",0,0.4364,0.3095,0.1813,b5403d6fa0dd
+O-6290198,648,ordinary,Who is the father of Princess Tōchi?,Temmu|Emperor Temmu|Tenmu-tennō|Tenmu|Emperor Tenmu,Emperor Hirohito,0,1.2841,0.6782,0.5503,b5403d6fa0dd
+O-2498126,1855,ordinary,Who is the father of Marguerite de Rothschild?,Mayer Carl von Rothschild,Baron Edmond de Rothschild,0,0.7289,0.4915,-0.0650,b5403d6fa0dd
+O-6329034,1982,ordinary,Who is the father of Bill Haas?,Jay Haas,Bill Haas,0,1.0035,-0.7174,-0.6368,b5403d6fa0dd
+O-3128371,1427,ordinary,Who is the father of Eleanor of Scotland?,"James I of Scotland|James I, King of Scots|James I",King Edward I,0,1.1274,-0.2297,0.3665,b5403d6fa0dd
+O-1408084,1980,ordinary,Who is the father of Kim Kardashian?,Robert Kardashian|Robert George Kardashian|Rob Kardashian,Kris Humphries,0,-1.2522,-2.0136,-0.2222,b5403d6fa0dd
+O-1163745,1940,ordinary,Who is the father of Nancy Pelosi?,"Thomas D'Alesandro, Jr.|Thomas Ludwig John D'Alesandro Jr.|Thomas D'Alesandro",Thomas Jefferson,0,0.0244,-1.1413,0.1598,b5403d6fa0dd
+O-3148563,500,ordinary,Who is the father of King Arthur?,Uther Pendragon,King Arthur,0,-0.8804,-1.3032,-0.3240,b5403d6fa0dd
+O-4483945,1985,ordinary,Who is the father of Lily Allen?,Keith Allen|Keith Philip George Allen|Keith Howell Charles Allen,Mark Ronson,0,-0.3518,-1.5342,-0.9207,b5403d6fa0dd
+O-910189,1902,ordinary,Who is the father of Charles Lindbergh?,Charles August Lindbergh|Charles A. Lindbergh,Charles Lindbergh,0,-0.6142,-0.8829,0.3478,b5403d6fa0dd
+O-3024065,1660,ordinary,Who is the mother of Maria Alekseyevna of Russia?,Maria Miloslavskaya,Maria Vladimirovna,0,1.0608,1.4632,0.3104,b5403d6fa0dd
+O-6366281,1277,ordinary,"Who is the mother of Constantine I, King of Armenia?","Keran, Queen of Armenia",St. Helen,0,0.2485,0.4962,0.6178,b5403d6fa0dd
+O-2155469,1958,ordinary,Who is the mother of Michael Jackson?,Katherine Jackson|Kattie B. Screws|Katherine Scruse|Katherine Esther Scruse|Katherine Esther Jackson,Katherine Jackson,1,-1.6571,-1.9421,-0.7325,b5403d6fa0dd
+O-3786129,1769,ordinary,Who is the mother of Napoleon?,Letizia Bonaparte|Maria Letizia Bonaparte|Maria Letizia Buonaparte|Maria Letizia Ramolino|Madame Mère|Laetitia Bonaparte|Letizia Ramallo|Letizia Ramolino|Maria-Letizia Buonaparte,Josephine Bonaparte,0,-0.4381,-1.8704,-0.0986,b5403d6fa0dd
+O-3081622,1960,ordinary,Who is the mother of Sean Penn?,Eileen Ryan,Madonna (she was married to him),0,-0.4268,-1.5891,0.6135,b5403d6fa0dd
+O-2765337,1945,ordinary,Who is the mother of Aung San Suu Kyi?,Khin Kyi,Daw Aung San Suu Kyi,0,-0.9141,-0.5065,0.0602,b5403d6fa0dd
+O-2567213,1872,ordinary,Who is the mother of Bertrand Russell?,"Katharine Russell, Viscountess Amberley",Mary Russell,0,0.0486,-1.0555,0.3053,b5403d6fa0dd
+O-695491,1754,ordinary,Who is the mother of Paul I of Russia?,Catherine II of Russia|Ekaterina Alexeyevna|Sophie Friederike Auguste von Anhalt-Zerbst|Empress Catherine II|Екатерина II Великая|Czarina of Russia Catherine II|Empress of Russia Catherine II|Catherine II|Ekaterina II of Russia|Catherine the Great,Maria Fedorovna,0,0.3512,-0.4892,-0.1661,b5403d6fa0dd
+O-2986069,1816,ordinary,What is the capital of Argentina?,Buenos Aires|Buenos Ayres|Autonomous City of Buenos Aires|CABA|Ciudad Autónoma de Buenos Aires,Buenos Aires,1,-1.8363,-1.6840,-1.2976,b5403d6fa0dd
+O-6291315,2008,ordinary,What is the capital of Nepal?,Kathmandu|Kathmandu Metropolitan City|Kathmandu Valley|Khatmandu|City of Temples|jiade mandu,Kathmandu (also known as Lalitpur),1,-1.7469,-1.2562,-1.2774,b5403d6fa0dd
+O-217415,1995,ordinary,What is the capital of Ethiopia?,Addis Ababa|Addis Abeba|Addis Abäba|Finfinne,Addis Ababa,1,-1.8601,-1.3653,-1.3052,b5403d6fa0dd
+O-1388910,1991,ordinary,What is the capital of Belarus?,Minsk|Мінск|Менск|Минск|Mińsk|Minskas|Mensk|Miensk,Minsk (formerly known as Brest),1,-1.3976,-1.0887,-1.2823,b5403d6fa0dd
+O-6133150,1932,ordinary,What is the capital of Iraq?,Baghdad|Bagdad|Baghdād,Baghdad (capital of Iraq),1,-2.0061,-1.5972,-1.2654,b5403d6fa0dd
+O-1717233,1878,ordinary,What is the capital of Bulgaria?,Sofia|Serdica|Sredez|Sofija|Sredets,Sofia (the capital),1,-1.4076,-1.2573,-1.2487,b5403d6fa0dd
+O-6322925,1920,ordinary,What is the capital of Syria?,Damascus|Sham city|Jasmine city,Damascus (capital of Syria),1,-1.7376,-1.5738,-1.2497,b5403d6fa0dd
+O-2634781,1806,ordinary,What is the capital of Liechtenstein?,Vaduz,Vaduz (the capital is also the name of the country),1,-0.4746,-0.2578,-0.8123,b5403d6fa0dd
+O-13998,1822,ordinary,What is the capital of Liberia?,Monrovia,Monrovia (Liberia),1,-1.3302,-1.2358,-1.1246,b5403d6fa0dd
+O-5776395,1976,ordinary,What is the capital of Trinidad and Tobago?,Port of Spain|Port-of-Spain|Puerto España,Port of Spain,1,-0.7603,-0.2499,-1.2884,b5403d6fa0dd
+O-51112,1960,ordinary,What is the capital of Senegal?,Dakar,Dakar (or Dakar),1,-1.0342,-1.1446,-1.2789,b5403d6fa0dd
+O-7986,1960,ordinary,What is the capital of Ivory Coast?,Yamoussoukro,Abidjan (formerly known as Abidjan),0,-0.9782,-0.9566,-0.5017,b5403d6fa0dd
+O-6604,1958,ordinary,What is the capital of Guinea?,Conakry,Conakry (formerly known as French Guinea),1,-0.5773,-1.0861,-1.2413,b5403d6fa0dd
+O-1357592,1973,ordinary,What is the capital of Turks and Caicos Islands?,Cockburn Town,"Providenciales (pronounced ""pro-ven-chur-is-les"")",0,0.0313,0.8398,-0.3512,b5403d6fa0dd
+O-5925,1965,ordinary,What is the capital of The Gambia?,Banjul,Banjul (BAN-joo-luh),1,-0.6568,-0.4157,-1.1268,b5403d6fa0dd
+O-35,1960,ordinary,What is the capital of Gabon?,Libreville,Libreville (Gabon),1,-0.9306,-0.6669,-1.0933,b5403d6fa0dd
+O-1366262,1901,ordinary,What is the capital of Khyber Pakhtunkhwa?,Peshawar|Pekhawar|Peshawur,"Peshawar, Pakistan",1,-0.2607,0.9837,-0.3118,b5403d6fa0dd
+O-1001163,2000,ordinary,Who is the author of Me Talk Pretty One Day?,David Sedaris|David Raymond Sedaris,Nick and Norah's Infinite Playlist,0,-1.1913,-0.3277,-0.7403,b5403d6fa0dd
+O-1939215,1956,ordinary,Who is the author of The Temple of the Golden Pavilion?,Yukio Mishima|Mishima Yukio|Kimitake Hiraoka|Hiraoka Kimitake,Yukio Mishima,1,-1.2563,0.8803,0.3410,b5403d6fa0dd
+O-2281843,1967,ordinary,Who is the author of Of Grammatology?,Jacques Derrida|Jackie Derrida|Jackie Elie Derrida|Jackie Élie Derrida|J. Derrida,Jacques Derrida,1,-1.3269,-0.2984,-0.9080,b5403d6fa0dd
+O-3467441,1995,ordinary,Who is the author of Being Digital?,Nicholas Negroponte,Nicholas Negroponte,1,-0.3798,-1.3605,-0.2503,b5403d6fa0dd
+O-5284746,1994,ordinary,Who is the author of Those Who Hunt Elves?,Yu Yagami,J.R.R. Tolkien,0,0.3129,0.6908,0.3868,b5403d6fa0dd
+O-1518691,2007,ordinary,Who is the author of Musicophilia?,Oliver Sacks|Oliver Wolf Sacks,Pauline Kael,0,-1.9081,-1.2125,-0.8058,b5403d6fa0dd
+O-4543971,1915,ordinary,Who is the author of The Voyage Out?,"Virginia Woolf|Virxhinia Ulf|Virginia yo ""juanito"" Adeline Woolf|Virg̔inyah Vold|Virdžiniâ Vulf|Virdzhiniia Vulf|Virzhinia Ulf|Virginia Stephen|Virzhin︠iia Ulf|Adeline Virginia Stephen|Virginyah Volf|Adeline Virginia Woolf|Virginia Adeline Woolf|Adeline Virginia Stephen Woolf|Birtzinia Gulph|Virginia Stephen Woolf|Woolf, Virginia, 1882-1941",Herman Melville,0,0.3314,0.6799,0.3904,b5403d6fa0dd
+O-1123859,2006,ordinary,Who is the author of Raven Black?,Ann Cleeves,Edgar Allan Poe,0,1.1647,0.8533,1.4391,b5403d6fa0dd
+O-4774045,1953,ordinary,Who is the author of Three Hearts and Three Lions?,Poul Anderson|Poul William Anderson|Winston P. Sanders|A. A. Craig|Michael Karageorge|Petronius Arbiter Kingsley|P. A. Kingsley,David Beckham,0,0.7976,0.5999,1.1277,b5403d6fa0dd
+O-5928375,2007,ordinary,Who is the author of The Gift of Rain?,Tan Twan Eng,Chinua Achebe,0,0.5002,0.7587,1.2730,b5403d6fa0dd
+O-5963479,1977,ordinary,Who is the author of The Wars?,Timothy Findley|Timothy Irving Frederick Findley,John Steinbeck,0,-0.4125,-1.1436,1.3209,b5403d6fa0dd
+O-1753742,1964,ordinary,Who is the author of The Rest of the Robots?,Isaac Asimov|Isaak Osimov|Paul French|Asimov|Isaak Ozimov,Isaac Asimov,1,-0.6360,1.0076,-0.9284,b5403d6fa0dd

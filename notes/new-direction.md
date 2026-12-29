@@ -2,6 +2,18 @@
 
 **Status: a draft.** Nothing here has started, and the main plan is unchanged.
 
+## Update after the teaching test (29 Dec 2026): do not go ahead with this plan as written
+
+Step 2 was tried early. **Verdict: CANNOT TELL** (notes/teaching-test.md). The best clue is that the light reacts about equally to a seen name and to a known answer. So the paper sentence below ("mostly reacting to questions that look unfamiliar") is **not supported**, and must not be used.
+
+| Idea | Standing now |
+| --- | --- |
+| The light is a bluff detector | Not supported. It reacts to later years and to names merely seen, and it was not shown to add anything to plain confidence |
+| The light is mostly familiarity | Not supported. Knowing the answer lowers it further |
+| It is a mix of both | Fits everything so far, but the general point is already published |
+
+**Recommendation: C, then D.** Write a short, honest report from what is already done, then move on. The months of work in choice A are not worth it: its likely answer is "a bit of both", which is hard to publish on its own. Choice A below was recommended before this test.
+
 ## The paper in one sentence
 
 A bluff detector can look nearly perfect on events after an AI's cutoff and still not be detecting bluffs: it is mostly reacting to questions that look unfamiliar.

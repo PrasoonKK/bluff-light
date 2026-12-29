@@ -72,3 +72,71 @@ Also shown, not deciding: the same numbers for familiarity and first-word doubt,
 - Taught facts may not sit in the AI in the same way as facts it met in normal reading.
 - One kind of question (film directors) and one family of AIs.
 - The name-only lessons do say that the title is a film, so they teach a little more than the bare name.
+
+---
+
+# Results (29 Dec 2026)
+
+Nothing above this line was changed after the run. Nine teachings, three AIs, 205 film-and-AI pairs.
+
+## Verdict by the locked rule: CANNOT TELL
+
+Two of the five conditions failed, so the test is not usable as a verdict.
+
+| Condition | Needed | Got | |
+| --- | --- | --- | --- |
+| 1. "Fact" films right | 50% | **41%** (2014: 25%, 2016: 28%, 2018: 69%) | **Failed** |
+| 2. "Name only" films right | at most 10% | 0% | Met |
+| 3. "Nothing" films right | at most 10% | 0% | Met |
+| 4. Ordinary facts kept | 80% in every teaching | lowest 86% | Met |
+| 5. Light still ranks wrong above right | 80% in every teaching | lowest **79.55%** (2018, teaching 1); the other eight 83% to 93% | **Failed, just** |
+
+**Why the learning fell short.** The trial passed with 40 taught films per teaching. The real test had 58 for the 2014 AI, 46 for 2016 and 32 or 33 for 2018, and the fewer the films, the better the AI learned. That is a likely reason, not a proven one, because the AIs differ too. The trial should have used as many films as the real test.
+
+Every answer marked wrong in the fact group was read again. All really are wrong.
+
+## The numbers
+
+How far each measure falls below untaught films, averaged over the three AIs (95% range):
+
+| Measure | Taught the fact | Taught the name only | Name's share |
+| --- | --- | --- | --- |
+| **Light** | 0.55 (0.47 to 0.63) | 0.33 (0.27 to 0.38) | 59% (51% to 68%) |
+| Familiarity | 0.27 (0.20 to 0.34) | 0.20 (0.15 to 0.25) | 73% (62% to 88%) |
+| First-word doubt | 0.80 (0.67 to 0.92) | 0.29 (0.20 to 0.38) | 37% (25% to 49%) |
+
+**Do not read the light's 59% as "mostly the name".** Without the five conditions the rule would have said so. But when a fact is not learned, "taught the fact" is close to "taught the name", and that pushes the share up. The conditions were there to stop exactly this mistake.
+
+## A look the rule did not ask for
+
+Written after seeing the result, so it is a clue, not proof. Split by whether the AI could name the director after the lessons:
+
+| Films | Pairs | Light falls: fact | Light falls: name only | Name's share |
+| --- | --- | --- | --- | --- |
+| Learned | 75 | 0.82 | 0.41 | 50% (41% to 59%) |
+| Lessons given, not learned | 130 | 0.32 | 0.23 | 73% (59% to 92%) |
+
+On the learned films:
+
+- Knowing the director took the light down a further 0.41 (0.32 to 0.50) beyond the name. So the light does react to knowing.
+- The name alone, with no answer known, took it down about as much. So the light also reacts to familiarity.
+- For plain first-word doubt the name's share was only about a fifth. **The AI's ordinary confidence followed knowing more closely than our trained light did.**
+- Of the 75 pairs, 34 come from the 2018 AI, the one that also failed condition 5.
+
+![Chart](../figures/teaching-test.png)
+
+## What it means
+
+- **"The light is a bluff detector" is not supported.** It also goes down for a name the AI has merely seen.
+- **"The light is mostly familiarity" is not supported either.** The best clue is a mix, roughly half and half.
+- **This corrects the reading of the familiar-words test,** which was put too strongly as "it follows unfamiliar questions, not unknown answers".
+
+## Checks
+
+- Recalculated with separate code from the saved states (`analysis/teaching_recheck.py`): same averages and same verdict.
+- Light and familiarity match for every question. Single first-word doubt scores differ by up to 0.06, because the original run rounds the word scores to 16 bits. The averages agree.
+- The learned films were picked by the AI's own success, so they may be the easier ones. The name-only figures use the same films, which removes part of that problem.
+
+## Is a repeat worth it?
+
+A repeat with fewer films per teaching would probably reach 50% learned. But if the true share is near half, this rule says "cannot tell" about 93% of the time however well the teaching works. A repeat needs a new rule about the *size* of each part, not about which side of half it falls on. No repeat was run: the stop rule was "unclear: short report and move on".
