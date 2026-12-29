@@ -1,6 +1,6 @@
-# Familiar-words test (Phase 3, third check): DRAFT, waiting for approval
+# Familiar-words test (Phase 3, third check)
 
-**No AI has seen these questions.** 29 Dec 2026. The plan: "Use 'after' questions made only of familiar words. The light survives if the jump is still there."
+Questions and rule approved on 29 Dec 2026, before any AI had seen a question. The plan: "Use 'after' questions made only of familiar words. The light survives if the jump is still there."
 
 ## The idea
 
@@ -19,7 +19,7 @@ Ask who took over from someone who was already in the job before 2012. Every AI 
 - Left out: heirs to a throne and leaders followed by their own child (easy to guess), people known to have held the job twice, and pairs where "before" and "after" have the same answer.
 - Checked: 166 of the 196 answers agree in Wikidata and Wikipedia. The other 30 were checked in Wikipedia only: 14 people have no matching entry in the Wikidata list, and two answers differ there only by a short-term stand-in (Angola) or the spelling of a name (Algeria).
 
-## The rule (proposed)
+## The rule
 
 Same prompt, marking, frozen finders and rescaling as Day 6. The year the person left takes the place of the event year, and the cutoff year is left out.
 

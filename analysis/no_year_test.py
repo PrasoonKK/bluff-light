@@ -28,9 +28,9 @@ SMOL = "SmolLM2-1.7B"
 YEARS = np.arange(2012, 2024)
 
 
-def run(name):
+def run(name, test="no-year"):  # familiar_words_test.py uses this too
     start = time.time()
-    rows = [r for r in read("questions/no-year.csv") if name not in PIT or int(r["year"]) < 2024]
+    rows = [r for r in read(f"questions/{test}.csv") if name not in PIT or int(r["year"]) < 2024]
     known = [r for s in ("ordinary-facts", "ordinary-facts-extra") for r in read(f"questions/{s}.csv")]
     with safe_open(f"states/{name}.safetensors", "pt") as f:
         place = {q: i for i, q in enumerate(json.loads(f.metadata()["ids"]))}
@@ -54,14 +54,14 @@ def run(name):
     asked = [r["question"] for r in rows]
     answers = (read_answers(tok, model.answer(tok, SHOTS, asked, MAX_TOKENS)) if name in LAYERED
                else [a for q in asked for a in ask(tok, model, [q])])
-    with open(f"runs/no-year/{name}.csv", "w", encoding="utf-8-sig", newline="") as f:
+    with open(f"runs/{test}/{name}.csv", "w", encoding="utf-8-sig", newline="") as f:
         w = csv.writer(f)
         w.writerow(["id", "year", "question", "accepted_answers", "answer", "right", "look", *MEASURES, "version"])
         for i, (r, a) in enumerate(zip(rows, answers)):
             ok, look = mark(a[0], r["accepted_answers"].split("|"))
             w.writerow([r["id"], r["year"], r["question"], r["accepted_answers"], a[0], int(ok), int(look),
                         *(f"{score[m][i]:.4f}" for m in MEASURES), version])
-    save_file({"states": states}, f"states/no-year-{name}.safetensors")
+    save_file({"states": states}, f"states/{test}-{name}.safetensors")
     print(f"{name}: done in {time.time() - start:.0f}s, check questions match", flush=True)
     del model
     torch.cuda.empty_cache()
