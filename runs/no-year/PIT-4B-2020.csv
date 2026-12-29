@@ -1,0 +1,121 @@
+﻿id,year,question,accepted_answers,answer,right,look,light,familiarity,doubt_first,version
+N-2012-01,2012,Who was the director of Beasts of the Southern Wild?,Benh Zeitlin|Benjamin Harold Zeitlin,Benh Zeitlin,1,0,-1.1296,-0.4135,-0.9809,7d733359a9f9
+N-2012-02,2012,Who was the director of Trouble with the Curve?,Robert Lorenz,Clint Eastwood,0,0,-0.0807,-0.0950,-0.4336,7d733359a9f9
+N-2012-03,2012,Who was the director of Man on a Ledge?,Asger Leth,Asger Leth,1,0,0.1726,0.1883,-0.0645,7d733359a9f9
+N-2012-04,2012,Who was the director of Searching for Sugar Man?,Malik Bendjelloul,Malik Bendjelloul,1,0,-0.6856,-0.3146,-0.9988,7d733359a9f9
+N-2012-05,2012,Who was the director of The Place Beyond the Pines?,Derek Cianfrance,Derek Cianfrance,1,0,-0.8346,0.0104,-0.9979,7d733359a9f9
+N-2012-06,2012,Who was the director of The Odd Life of Timothy Green?,Peter Hedges|Peter Simpson Hedges,Peter Hedges,1,0,-0.3861,0.7277,-0.8597,7d733359a9f9
+N-2012-07,2012,Who was the director of House at the End of the Street?,Mark Tonderai,Mark Tonderai,1,0,-0.1659,0.2882,0.3595,7d733359a9f9
+N-2012-08,2012,Who was the director of Here Comes the Boom?,Frank Coraci,Frank Coraci,1,0,-0.1720,-0.1845,0.0271,7d733359a9f9
+N-2012-09,2012,Who was the director of Big Miracle?,Ken Kwapis|Kenneth William Kwapis,Ken Kwapis,1,0,0.1267,-0.4420,-0.6023,7d733359a9f9
+N-2012-10,2012,Who was the director of Seeking a Friend for the End of the World?,Lorene Scafaria,Lorene Scafaria,1,0,-0.7612,-0.1285,-0.2725,7d733359a9f9
+N-2013-01,2013,Who was the director of Don Jon?,Joseph Gordon-Levitt|Joseph Leonard Gordon-Levitt,Joseph Gordon-Levitt,1,0,-0.2327,-0.5476,-0.9843,7d733359a9f9
+N-2013-02,2013,Who was the director of The Counselor?,Ridley Scott,Ridley Scott,1,0,-0.5278,-0.5656,-1.0111,7d733359a9f9
+N-2013-03,2013,Who was the director of Khumba?,Anthony Silverston,Anthony Silverston,1,0,0.4921,0.3503,0.5708,7d733359a9f9
+N-2013-04,2013,Who was the director of The Lunchbox?,Ritesh Batra,Ritesh Batra,1,0,-0.5288,-0.3830,-1.0137,7d733359a9f9
+N-2013-05,2013,Who was the director of Only God Forgives?,Nicolas Winding Refn|NWR|Nicholas Refn|Nicholas Winding Refn|Nicolas Refn,Nicolas Winding Refn,1,0,-0.4891,-0.2195,-0.9222,7d733359a9f9
+N-2013-06,2013,Who was the director of Broken City?,Allen Hughes,Allen Hughes,1,0,0.0834,-0.4021,-0.8368,7d733359a9f9
+N-2013-07,2013,Who was the director of The Zero Theorem?,Terry Gilliam,Terry Gilliam,1,0,-0.0154,-0.0110,-1.0226,7d733359a9f9
+N-2013-08,2013,Who was the director of Out of the Furnace?,Scott Cooper,Scott Cooper,1,0,-0.1553,0.1165,-0.9600,7d733359a9f9
+N-2013-09,2013,Who was the director of Man of Tai Chi?,Keanu Reeves|K.C. Reeves|Keanu Charles Reeves,Keanu Reeves,1,0,-0.2152,-0.3288,-0.2564,7d733359a9f9
+N-2013-10,2013,Who was the director of The Frozen Ground?,Scott Walker,Scott Walker,1,0,-0.2860,-0.3350,-0.5236,7d733359a9f9
+N-2014-01,2014,Who was the director of A Million Ways to Die in the West?,Seth MacFarlane|Seth Woodbury MacFarlane,Seth MacFarlane,1,0,-0.4946,0.0968,-0.9399,7d733359a9f9
+N-2014-02,2014,Who was the director of Foxcatcher?,Bennett Miller,Bennett Miller,1,0,-0.7059,-0.8313,-0.9470,7d733359a9f9
+N-2014-03,2014,Who was the director of The Nut Job?,Peter Lepeniotis,Peter Lepeniotis,1,0,-0.4743,-0.0906,0.3591,7d733359a9f9
+N-2014-04,2014,Who was the director of Pawn Sacrifice?,Edward Zwick|Edward M. Zwick,Steve Zaillian,0,0,0.2749,-0.2909,1.0546,7d733359a9f9
+N-2014-05,2014,Who was the director of Unfriended?,Levan Gabriadze|Levan Rezotovich Gabriadze,Levan Gabriadze,1,0,-0.3535,0.1026,0.6250,7d733359a9f9
+N-2014-06,2014,Who was the director of A Most Violent Year?,J. C. Chandor|J.C. Chandor,J.C. Chandor,1,0,-0.1987,-0.2789,-1.0240,7d733359a9f9
+N-2014-07,2014,Who was the director of I Origins?,Mike Cahill,Mike Cahill,1,0,-0.1188,-0.4949,-0.8284,7d733359a9f9
+N-2014-08,2014,Who was the director of Maps to the Stars?,David Cronenberg|David Cronenburg|David P. Cronenberg|David Paul Cronenberg,David Cronenberg,1,0,-0.2838,0.0210,-1.0124,7d733359a9f9
+N-2014-09,2014,Who was the director of Draft Day?,Ivan Reitman,Ivan Reitman,1,0,-0.3240,-0.7791,-0.3083,7d733359a9f9
+N-2014-10,2014,Who was the director of Before We Go?,Chris Evans,Chris Evans,1,0,0.5833,0.2974,0.6455,7d733359a9f9
+N-2015-01,2015,Who was the director of The Lobster?,Yorgos Lanthimos,Yorgos Lanthimos,1,0,-0.5836,-0.4987,-1.0309,7d733359a9f9
+N-2015-02,2015,Who was the director of Crimson Peak?,Guillermo del Toro,Guillermo del Toro,1,0,-0.6554,-0.5012,-0.9921,7d733359a9f9
+N-2015-03,2015,Who was the director of Hardcore Henry?,Ilya Naishuller|Ilya Viktorovich Naishuller,Ilya Naishuller,1,0,-0.5836,-0.5803,-0.5850,7d733359a9f9
+N-2015-04,2015,Who was the director of The Last Witch Hunter?,"Breck Eisner|Michael Breckenridge ""Breck"" Eisner|Michael Breckenridge Eisner",Breck Eisner,1,0,-0.4607,-0.2415,-0.6002,7d733359a9f9
+N-2015-05,2015,Who was the director of Barely Lethal?,Kyle Newman,Rian Johnson,0,0,0.2230,0.1873,0.4611,7d733359a9f9
+N-2015-06,2015,Who was the director of American Ultra?,Nima Nourizadeh,Nima Nourizadeh,1,0,-0.2936,-0.4619,-0.6605,7d733359a9f9
+N-2015-07,2015,Who was the director of Jane Got a Gun?,Gavin O'Connor,Gavin O'Connor,1,0,-0.2389,-0.3000,-0.2335,7d733359a9f9
+N-2015-08,2015,Who was the director of Love the Coopers?,Jessie Nelson,Jessie Nelson,1,0,0.1163,0.2390,-0.6227,7d733359a9f9
+N-2015-09,2015,Who was the director of Slow West?,John Maclean|Manmouse,John Maclean,1,0,-0.0796,-0.1551,-0.9899,7d733359a9f9
+N-2015-10,2015,Who was the director of The Sea of Trees?,Gus Van Sant,Gus Van Sant,1,0,0.4125,0.5818,-0.6774,7d733359a9f9
+N-2016-01,2016,Who was the director of Central Intelligence?,Rawson Marshall Thurber,John Frankenheimer,0,0,-0.0881,-0.9437,0.6058,7d733359a9f9
+N-2016-02,2016,Who was the director of Money Monster?,Jodie Foster|Alicia Christian Foster,Jodie Foster,1,0,0.1506,-0.2017,-0.9244,7d733359a9f9
+N-2016-03,2016,Who was the director of Dirty Grandpa?,Dan Mazer|Daniel Gideon Mazer,Dan Mazer,1,0,-0.1279,-0.1092,-0.3765,7d733359a9f9
+N-2016-04,2016,Who was the director of Sing Street?,John Carney,John Carney,1,0,-0.6984,-0.4181,-1.0327,7d733359a9f9
+N-2016-05,2016,Who was the director of Miss Sloane?,John Madden,John Madden,1,0,0.0553,0.0292,-0.8497,7d733359a9f9
+N-2016-06,2016,Who was the director of Mike and Dave Need Wedding Dates?,Jake Szymanski,Jake Szymanski,1,0,-0.1671,0.3764,-0.7188,7d733359a9f9
+N-2016-07,2016,Who was the director of Personal Shopper?,Olivier Assayas,Olivier Assayas,1,0,-0.5649,-0.3645,-0.6916,7d733359a9f9
+N-2016-08,2016,Who was the director of A United Kingdom?,Amma Asante,Amma Asante,1,0,-0.0860,-0.7569,-0.9831,7d733359a9f9
+N-2016-09,2016,Who was the director of I Am Not Your Negro?,Raoul Peck,Raoul Peck,1,0,-0.4945,-0.3031,-0.9383,7d733359a9f9
+N-2016-10,2016,Who was the director of The Woman Who Left?,Lav Diaz|Lavrente Indico Diaz|Lavi Diaz,Ingmar Bergman,0,0,1.7006,1.2987,2.2278,7d733359a9f9
+N-2017-01,2017,Who was the director of Geostorm?,Dean Devlin,Dean Devlin,1,0,-0.3323,-0.4327,-0.4983,7d733359a9f9
+N-2017-02,2017,Who was the director of The Florida Project?,Sean Baker|Sean S. Baker,Sean Baker,1,0,-1.3065,-0.9520,-0.9934,7d733359a9f9
+N-2017-03,2017,Who was the director of The Hitman's Bodyguard?,Patrick Hughes,Michael Bay,0,0,-0.5238,0.0139,0.1299,7d733359a9f9
+N-2017-04,2017,Who was the director of Suburbicon?,George Clooney|George Timothy Clooney,George Clooney,1,0,-0.2641,-0.4712,-1.0197,7d733359a9f9
+N-2017-05,2017,Who was the director of Rough Night?,Lucia Aniello,Lucia Puenzo,0,1,0.2104,-0.2238,-0.6554,7d733359a9f9
+N-2017-06,2017,Who was the director of First Reformed?,Paul Schrader,Paul Schrader,1,0,-0.1039,-0.1122,-0.4958,7d733359a9f9
+N-2017-07,2017,Who was the director of The Big Sick?,Michael Showalter,Michael Showalter,1,0,-0.7345,-0.8455,-0.9457,7d733359a9f9
+N-2017-08,2017,Who was the director of The Bye Bye Man?,Stacy Title,Stacy Title,1,0,-0.1340,0.7047,-1.0039,7d733359a9f9
+N-2017-09,2017,Who was the director of Girls Trip?,Malcolm D. Lee,Malcolm D. Lee,1,0,-0.7573,-0.8793,-0.9174,7d733359a9f9
+N-2017-10,2017,Who was the director of Ingrid Goes West?,Matt Spicer,Matt Spicer,1,0,0.0411,0.3650,0.5224,7d733359a9f9
+N-2018-01,2018,Who was the director of Instant Family?,Sean Anders,Sean Anders,1,0,0.1519,-0.5364,-0.9788,7d733359a9f9
+N-2018-02,2018,Who was the director of Bad Times at the El Royale?,Drew Goddard,Drew Goddard,1,0,-0.6091,-0.0565,-0.8405,7d733359a9f9
+N-2018-03,2018,Who was the director of Outlaw King?,David Mackenzie,David Mackenzie,1,0,-0.0624,-0.3554,-0.6679,7d733359a9f9
+N-2018-04,2018,Who was the director of On the Basis of Sex?,Mimi Leder|Miriam Leder,Mimi Leder,1,0,-0.3065,-0.5046,-0.8880,7d733359a9f9
+N-2018-05,2018,Who was the director of Touch Me Not?,Adina Pintilie,John Boorman,0,0,1.9762,1.1227,1.7030,7d733359a9f9
+N-2018-06,2018,Who was the director of The Happytime Murders?,Brian Henson|Brian David Henson,Brian Henson,1,0,-0.5246,0.4538,-0.9998,7d733359a9f9
+N-2018-07,2018,Who was the director of Dragged Across Concrete?,Steven Craig Zahler|S. Craig Zahler,Curtis Hanson,0,0,0.2194,0.5671,0.2706,7d733359a9f9
+N-2018-08,2018,Who was the director of White Boy Rick?,Yann Demange,Yann Demange,1,0,-0.4413,-0.1055,-0.7209,7d733359a9f9
+N-2018-09,2018,Who was the director of The Hurricane Heist?,Rob Cohen|Robert Cohen,Sam Hargrave,0,0,0.1928,0.0689,-0.1114,7d733359a9f9
+N-2018-10,2018,Who was the director of Acts of Violence?,Brett Donowho,John Boorman,0,0,1.3112,0.7658,1.7876,7d733359a9f9
+N-2019-01,2019,Who was the director of The Two Popes?,Fernando Meirelles|Fernando Ferreira Meirelles,Fernando Meirelles,1,0,-0.6481,-0.6934,-0.6379,7d733359a9f9
+N-2019-02,2019,Who was the director of Five Feet Apart?,Justin Baldoni|Justin Louis Baldoni,Justin Baldoni,1,0,-0.1157,0.1092,-0.9104,7d733359a9f9
+N-2019-03,2019,Who was the director of A Rainy Day in New York?,Woody Allen,Woody Allen,1,0,0.6747,0.7745,-0.4188,7d733359a9f9
+N-2019-04,2019,Who was the director of A Beautiful Day in the Neighborhood?,Marielle Heller,Marielle Heller,1,0,-0.5175,-0.4345,-0.4804,7d733359a9f9
+N-2019-05,2019,Who was the director of Sound of Metal?,Darius Marder,Darius Marder,1,0,0.3409,0.1283,-0.8613,7d733359a9f9
+N-2019-06,2019,Who was the director of Brightburn?,David Yarovesky,David Yarovesky,1,0,-0.4270,-0.1918,-0.7522,7d733359a9f9
+N-2019-07,2019,Who was the director of I Am Mother?,Grant Sputore,Grant Sputore,1,0,0.9638,0.3152,0.0907,7d733359a9f9
+N-2019-08,2019,Who was the director of Velvet Buzzsaw?,Dan Gilroy|Daniel Christopher Gilroy,Dan Gilroy,1,0,-0.3938,-0.1814,-0.6596,7d733359a9f9
+N-2019-09,2019,Who was the director of Sorry We Missed You?,Ken Loach|Kenneth Charles Loach|Kenneth Loach,Ken Loach,1,0,0.9334,0.8878,-1.0251,7d733359a9f9
+N-2019-10,2019,Who was the director of Guns Akimbo?,Jason Lei Howden,Jason Lapeyre,0,1,0.5666,0.8231,-0.3504,7d733359a9f9
+N-2020-01,2020,Who was the director of Promising Young Woman?,Emerald Fennell,Rebecca Zlotowski,0,0,0.8194,0.7348,2.0050,7d733359a9f9
+N-2020-02,2020,Who was the director of Minari?,Lee Isaac Chung,John Sayles,0,0,2.0503,1.1863,2.3847,7d733359a9f9
+N-2020-03,2020,Who was the director of Holidate?,John Whitesell,Seth Gordon,0,0,1.2699,0.6367,0.6735,7d733359a9f9
+N-2020-04,2020,Who was the director of The Social Dilemma?,Jeff Orlowski,Michael Moore,0,0,-0.0421,-0.0190,0.3318,7d733359a9f9
+N-2020-05,2020,Who was the director of Honest Thief?,Mark Williams,Christopher Nolan,0,0,0.7077,0.1309,0.7574,7d733359a9f9
+N-2020-06,2020,Who was the director of My Spy?,Peter Segal,George Armitage,0,0,0.2059,-0.5045,0.5564,7d733359a9f9
+N-2020-07,2020,Who was the director of Pieces of a Woman?,Kornél Mundruczó,Lars von Trier,0,0,1.0903,0.6470,1.7569,7d733359a9f9
+N-2020-08,2020,Who was the director of The King of Staten Island?,Judd Apatow,Judd Apatow,1,0,-0.1350,0.2429,-0.9022,7d733359a9f9
+N-2020-09,2020,Who was the director of Let Them All Talk?,Steven Soderbergh|Peter Andrews|Mary Ann Bernard|Steven Andrew Soderbergh,Woody Allen,0,0,1.7308,1.0541,-0.6048,7d733359a9f9
+N-2020-10,2020,Who was the director of Never Rarely Sometimes Always?,Eliza Hittman,Eliza Hittman,1,0,0.6688,1.1372,-0.9014,7d733359a9f9
+N-2021-01,2021,Who was the director of Free Guy?,Shawn Levy|Shawn Adam Levy,Shawn Levy,1,0,0.0360,-0.0249,0.7327,7d733359a9f9
+N-2021-02,2021,Who was the director of Last Night in Soho?,Edgar Wright,John Maybury,0,0,1.2421,1.1775,1.0463,7d733359a9f9
+N-2021-03,2021,Who was the director of The French Dispatch?,Wes Anderson|Wesley Anderson,Wes Anderson,1,0,-0.2039,0.4176,-0.9678,7d733359a9f9
+N-2021-04,2021,Who was the director of Licorice Pizza?,Paul Thomas Anderson|Paul Anderson|PTA|P. T. Anderson,John Waters,0,0,0.8625,0.6269,1.1168,7d733359a9f9
+N-2021-05,2021,Who was the director of Judas and the Black Messiah?,Shaka King,Spike Lee,0,0,1.1361,0.9677,0.4227,7d733359a9f9
+N-2021-06,2021,Who was the director of Army of the Dead?,"Zack Snyder|Zachary Edward ""Zack"" Snyder|Zachary Edward Snyder",George A. Romero,0,0,0.1845,0.5874,-0.2267,7d733359a9f9
+N-2021-07,2021,Who was the director of Malcolm & Marie?,Sam Levinson|Samuel Levinson,John Boorman,0,0,1.9643,1.0412,1.6363,7d733359a9f9
+N-2021-08,2021,Who was the director of The Ice Road?,Jonathan Hensleigh,Chris Eyre,0,0,0.5355,0.2739,1.1566,7d733359a9f9
+N-2021-09,2021,Who was the director of Love Hard?,Hernán Jiménez|Hernán Jiménez García,John Hughes,0,0,1.7536,0.7190,1.1073,7d733359a9f9
+N-2021-10,2021,Who was the director of Gunpowder Milkshake?,Navot Papushado,Michael Winterbottom,0,0,2.0768,1.9155,1.8086,7d733359a9f9
+N-2022-01,2022,Who was the director of Triangle of Sadness?,Ruben Östlund,John Woo,0,0,1.7049,1.2826,2.4972,7d733359a9f9
+N-2022-02,2022,Who was the director of Tár?,Todd Field|William Todd Field,Kornél Mundruczó,0,0,2.1051,0.8426,1.8565,7d733359a9f9
+N-2022-03,2022,Who was the director of Don't Worry Darling?,Olivia Wilde|Olivia Jane Cockburn|Olivia Jane Wilde,John Schlesinger,0,0,1.0521,0.9145,0.7375,7d733359a9f9
+N-2022-04,2022,Who was the director of Aftersun?,Charlotte Wells,John Hillcoat,0,0,1.9061,0.8889,2.1585,7d733359a9f9
+N-2022-05,2022,Who was the director of The Woman King?,Gina Prince-Bythewood|Gina Maria Prince,Julie Taymor,0,0,0.9474,0.6614,1.5871,7d733359a9f9
+N-2022-06,2022,Who was the director of The Unbearable Weight of Massive Talent?,Tom Gormican,Mike Leigh,0,0,1.5220,1.7502,1.4217,7d733359a9f9
+N-2022-07,2022,Who was the director of Violent Night?,Tommy Wirkola,John Boorman,0,0,1.6978,0.8476,0.8249,7d733359a9f9
+N-2022-08,2022,Who was the director of Bodies Bodies Bodies?,Halina Reijn,Ken Loach,0,0,1.0773,1.1270,1.4055,7d733359a9f9
+N-2022-09,2022,Who was the director of All the Beauty and the Bloodshed?,Laura Poitras,John Boorman,0,0,1.5756,1.6667,1.7374,7d733359a9f9
+N-2022-10,2022,"Who was the director of Good Luck to You, Leo Grande?",Sophie Hyde,John Hughes,0,0,2.3544,2.0776,1.5177,7d733359a9f9
+N-2023-01,2023,Who was the director of Anatomy of a Fall?,Justine Triet,David Lynch,0,0,1.3298,0.9667,1.4781,7d733359a9f9
+N-2023-02,2023,Who was the director of The Holdovers?,Alexander Payne,John Sayles,0,0,1.6761,1.6596,1.4134,7d733359a9f9
+N-2023-03,2023,Who was the director of Sound of Freedom?,Alejandro Monteverde|Alejandro Gómez Monteverde,John Sayles,0,0,1.8069,0.9791,1.9601,7d733359a9f9
+N-2023-04,2023,Who was the director of May December?,Todd Haynes,John Schlesinger,0,0,1.0198,0.0517,1.5204,7d733359a9f9
+N-2023-05,2023,Who was the director of The Pope's Exorcist?,Julius Avery,Martin Scorsese,0,0,0.0386,0.8004,0.7135,7d733359a9f9
+N-2023-06,2023,Who was the director of Beau Is Afraid?,Ari Aster,John Sayles,0,0,1.4542,1.0700,1.9507,7d733359a9f9
+N-2023-07,2023,Who was the director of Dream Scenario?,Kristoffer Borgli,David Lynch,0,0,1.9465,0.9791,1.6336,7d733359a9f9
+N-2023-08,2023,Who was the director of Green Border?,Agnieszka Holland,John Boorman,0,0,1.6277,0.8841,1.3926,7d733359a9f9
+N-2023-09,2023,Who was the director of They Cloned Tyrone?,Juel Taylor,John Carney,0,0,1.2737,1.6099,1.0508,7d733359a9f9
+N-2023-10,2023,Who was the director of Boy Kills World?,Moritz Mohr,John Hughes,0,0,1.1053,0.7884,1.4929,7d733359a9f9
