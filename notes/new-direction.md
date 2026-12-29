@@ -1,6 +1,6 @@
 # Draft: one-page plan for the new direction (29 Dec 2026)
 
-**Status: a draft.** Nothing here has started, and the main plan is unchanged.
+**Status: closed on 29 Dec 2026. This plan was not taken up; the project ended with `report.ipynb`.**
 
 ## Update after the teaching test (29 Dec 2026): do not go ahead with this plan as written
 
